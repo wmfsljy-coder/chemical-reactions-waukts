@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 산화·환원 반응과 우리 생활 (화학 반응의 세계 Ⅱ 04)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  table.tb { border-collapse: collapse; font-size: 28px; width: 100%; }
+  table.tb td, table.tb th { border: 2px solid var(--line); padding: 12px 18px; text-align: center; line-height: 1.4; }
+  table.tb th { background: var(--soft); }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #r4-quiz .opt, #r4-check .opt { font-size: 27px; padding: 14px 22px; }
+  .eq { font-size: 36px; font-weight: 900; text-align: center; margin: 6px 0 14px; }
+  .ox { color: #c92a2a; } .re { color: #1864ab; }
+  .c3 .card h3 { font-size: 28px; } .c3 .card p { font-size: 24px; line-height: 1.45; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="r4-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="잎과 녹슨 못, 전지가 나란히 있는 모식도">
+      <path d="M420 380 C 360 260, 440 140, 560 120 C 580 240, 520 340, 420 380 Z" fill="#69db7c" stroke="#2f9e44" stroke-width="6"/>
+      <path d="M430 370 C 470 290, 510 210, 555 130" fill="none" stroke="#2f9e44" stroke-width="5"/>
+      <rect x="760" y="110" width="40" height="260" rx="6" fill="#adb5bd"/><path d="M740 110 L 820 110 L 800 90 L 760 90 Z" fill="#adb5bd"/><path d="M760 370 L 780 410 L 800 370 Z" fill="#adb5bd"/>
+      <g fill="#c2410c" opacity="0.9"><circle cx="772" cy="220" r="14"/><circle cx="790" cy="270" r="12"/><circle cx="770" cy="320" r="10"/></g>
+      <rect x="1020" y="150" width="140" height="230" rx="16" fill="#1c2333" stroke="#ffd43b" stroke-width="6"/><rect x="1065" y="128" width="50" height="22" rx="4" fill="#ffd43b"/>
+      <text x="1090" y="280" font-size="40" font-weight="900" fill="#ffd43b" text-anchor="middle">H₂</text>
+      <text x="1590" y="510" font-size="18" fill="#c9d4ee" text-anchor="end">⚠ 단순하게 그린 모식도</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 반응의 세계 · Ⅱ 산화·환원 반응 · 04</p>
+    <h1>산화·환원 반응과 우리 생활</h1>
+    <p class="sub" data-step="1">숨 쉬고, 녹슬고, 달리는 것</p>
+  </div>
+  <aside class="script">
+    <p>단원 마지막 시간입니다. 지금까지 배운 산화·환원이 우리 몸, 집, 거리에서 어떻게 일어나는지 찾아봅니다. 학습지 빈칸 번호가 화면 번호와 같아요.</p>
+    <p data-at="1">잎, 녹슨 못, 수소 전지. 오늘 볼 세 장면이라고만 말합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 · 첫 추리 -->
+<section class="slide soft" id="r4-hook" data-title="첫 추리 — 어느 못이 녹슬까" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>일주일 뒤, 녹이 슨 못은 ㈐ 하나뿐</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>㈎ 습기를 없앤 마른 공기 속 못</p>
+      <p>㈏ 끓여 식힌 물에 넣고 기름으로 덮은 못</p>
+      <p>㈐ 공기와 물에 함께 닿은 못</p>
+      <p class="mt">㈎에는 물이, ㈏에는 산소가 거의 없다.</p>
+    </div>
+    <div class="card yel">
+      <h3>녹은 무엇일까?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 철이 물에 녹아서 생긴 것</div>
+        <div class="opt">㉡ 철이 산소 · 물과 반응해 산화된 것</div>
+        <div class="opt">㉢ 철 표면에 먼지가 쌓인 것</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>물을 끓이면 녹아 있던 산소가 빠져나가고, 기름막이 공기를 막습니다. 세 못의 차이가 무엇인지 먼저 짚어 줍니다.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="r4-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>광합성 · 세포 호흡</b><span>생명 속 산화 · 환원</span></div>
+    <div class="card"><b>부식</b><span>철이 녹스는 까닭과 막는 법</span></div>
+    <div class="card"><b>표백 · 항산화</b><span>산화제와 환원제의 쓰임</span></div>
+    <div class="card"><b>연료 전지</b><span>수소로 전기를 얻는다</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~14번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 광합성 -->
+<section class="slide" id="r4-photo" data-title="광합성" data-part="① 생명 속 산화·환원">
+  <p class="kicker">① 생명 속 산화·환원 · 식물의 잎</p>
+  <h2>빛 에너지로 이산화 탄소를 환원한다</h2>
+  <p class="eq">6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</p>
+  <table class="tb">
+    <tr><th style="width:24%">원소</th><th>반응 전</th><th>반응 후</th><th style="width:26%">변화</th></tr>
+    <tr data-step="2"><th>C</th><td>CO₂ 에서 +4</td><td>포도당에서 평균 0</td><td class="re">감소 → 환원</td></tr>
+    <tr data-step="3"><th>O</th><td>H₂O 에서 −2</td><td>O₂ 에서 0</td><td class="ox">증가 → 산화</td></tr>
+  </table>
+  <p class="center mt2"><span data-step="1">빛 에너지로 포도당을 만드는 <b class="blank" data-n="1" data-step="1">광합성</b></span><span data-step="2"> · 이산화 탄소는 <b class="blank" data-n="2" data-step="2">환원</b>된다</span></p>
+  <aside class="script">
+    <p>식물의 엽록체에서 일어나는 반응의 전체 식입니다. 실제로는 여러 단계를 거치지만 처음과 끝만 봅니다.</p>
+    <p data-at="1">빈칸 1번, 광합성. 빛 에너지를 흡수해 이산화 탄소와 물로 포도당과 산소를 만듭니다.</p>
+    <p data-at="2">빈칸 2번, 환원. 탄소의 산화수를 봅시다. 이산화 탄소에서 +4, 포도당에서는 6x + 12 − 12 = 0 이라 평균 0. 산화수가 줄었으니 이산화 탄소는 환원되었어요.</p>
+    <p data-at="3">대신 물의 산소는 −2에서 0으로 올라가 산화되었습니다. 우리가 마시는 산소는 물에서 나온 거예요.</p>
+  </aside>
+</section>
+
+<!-- 5 세포 호흡 -->
+<section class="slide soft" id="r4-resp" data-title="세포 호흡" data-part="① 생명 속 산화·환원">
+  <p class="kicker">① 생명 속 산화·환원 · 우리 몸의 세포</p>
+  <h2>포도당을 산화해 에너지를 꺼낸다</h2>
+  <p class="eq">C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O</p>
+  <table class="tb">
+    <tr><th style="width:24%">원소</th><th>반응 전</th><th>반응 후</th><th style="width:26%">변화</th></tr>
+    <tr data-step="2"><th>C</th><td>포도당에서 평균 0</td><td>CO₂ 에서 +4</td><td class="ox">증가 → 산화</td></tr>
+    <tr data-step="3"><th>O</th><td>O₂ 에서 0</td><td>H₂O 에서 −2</td><td class="re">감소 → 환원</td></tr>
+  </table>
+  <p class="center mt2"><span data-step="1">세포에서 포도당을 분해하는 <b class="blank" data-n="3" data-step="1">세포 호흡</b></span><span data-step="2"> · 포도당은 <b class="blank" data-n="4" data-step="2">산화</b>된다</span></p>
+  <aside class="script">
+    <p>광합성 식을 거꾸로 쓴 모양이지요. 우리 몸의 세포가 하는 일입니다.</p>
+    <p data-at="1">빈칸 3번, 세포 호흡. 세포의 미토콘드리아 등에서 포도당을 분해해 생명 활동에 쓸 에너지를 얻습니다.</p>
+    <p data-at="2">빈칸 4번, 산화. 탄소의 산화수가 평균 0에서 +4로 올라가니 포도당은 산화돼요.</p>
+    <p data-at="3">산소는 0에서 −2로 내려가 환원되니, 산소가 산화제 역할을 합니다.</p>
+  </aside>
+</section>
+
+<!-- 6 순환 · 산화는 해롭기만 할까 -->
+<section class="slide" id="r4-cycle" data-title="광합성과 세포 호흡의 순환" data-part="① 생명 속 산화·환원">
+  <p class="kicker">① 생명 속 산화·환원 · 산화는 해롭기만 할까</p>
+  <h2>환원으로 저장하고, 산화로 꺼내 쓴다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="이산화 탄소와 물이 광합성으로 포도당과 산소가 되고, 포도당과 산소는 세포 호흡으로 다시 이산화 탄소와 물이 되는 순환. 광합성은 빛 에너지를 흡수하고 세포 호흡은 에너지를 내놓는다">
+    <defs><marker id="r4-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2f9e44"/></marker>
+      <marker id="r4-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c92a2a"/></marker></defs>
+    <rect x="160" y="100" width="300" height="90" rx="18" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="310" y="155" font-size="28" font-weight="900" fill="#1864ab" text-anchor="middle">CO₂ + H₂O</text>
+    <rect x="940" y="100" width="300" height="90" rx="18" fill="#fff3bf" stroke="#f08c00" stroke-width="4"/><text x="1090" y="155" font-size="28" font-weight="900" fill="#e67700" text-anchor="middle">포도당 + O₂</text>
+    <path d="M470 110 C 620 60, 780 60, 930 110" fill="none" stroke="#2f9e44" stroke-width="8" marker-end="url(#r4-ab)"/>
+    <g font-size="24" font-weight="900" fill="#2f9e44" text-anchor="middle"><text x="700" y="28">광합성 : CO₂ 환원</text><text x="700" y="58" font-size="22">빛 에너지를 흡수</text></g>
+    <g data-step="1"><path d="M930 180 C 780 240, 620 240, 470 180" fill="none" stroke="#c92a2a" stroke-width="8" marker-end="url(#r4-ar)"/>
+      <g font-size="24" font-weight="900" fill="#c92a2a" text-anchor="middle"><text x="700" y="260">세포 호흡 : 포도당 산화</text><text x="700" y="288" font-size="22">에너지를 내놓는다</text></g></g>
+    <text x="1395" y="296" font-size="18" fill="#7b8598" text-anchor="end">⚠ 물질의 흐름만 나타낸 순환도</text>
+  </svg>
+  <p class="center"><span data-step="1">산화가 있어야 생명 활동에 필요한 <b class="blank" data-n="5" data-step="1">에너지</b>를 얻는다</span><span data-step="2"> · 쓸모 있는 산화 : 손난로(철 가루), 연료의 연소</span></p>
+  <aside class="script">
+    <p>광합성은 빛 에너지를 흡수해 이산화 탄소를 환원하고, 그 에너지를 포도당에 저장합니다.</p>
+    <p data-at="1">빈칸 5번, 에너지. 세포 호흡은 그 포도당을 산화해 에너지를 꺼냅니다. 산화가 없다면 우리는 살 수 없어요.</p>
+    <p data-at="2">산화를 녹이나 노화처럼 나쁜 것으로만 떠올리기 쉽지만, 일회용 손난로는 철 가루가 산화될 때 나오는 열을 쓰고, 연료의 연소도 산화입니다. 산화가 늘 해로운 것은 아니에요.</p>
+  </aside>
+</section>
+
+<!-- 7 철의 부식 -->
+<section class="slide soft" id="r4-rust" data-title="철의 부식" data-part="② 금속의 부식">
+  <p class="kicker">② 금속의 부식 · 첫 추리의 답</p>
+  <h2>녹은 철이 산소 · 물과 반응한 산화물</h2>
+  <svg viewBox="0 0 1400 280" width="1400" height="280" aria-label="철 표면 위의 물방울. 물방울 가운데 아래에서는 철이 전자를 잃고 철 이온이 되며, 물방울 가장자리에서는 산소와 물이 그 전자를 얻어 수산화 이온이 된다. 이것들이 반응해 녹이 생긴다">
+    <defs><marker id="r4-ae" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e67700"/></marker></defs>
+    <rect x="200" y="200" width="1000" height="70" fill="#adb5bd" stroke="#868e96" stroke-width="3"/><text x="1180" y="245" font-size="24" font-weight="900" fill="#495057" text-anchor="end">철 (Fe)</text>
+    <path d="M360 200 C 380 70, 1020 70, 1040 200 Z" fill="#a5d8ff" opacity="0.8" stroke="#4dabf7" stroke-width="4"/>
+    <text x="700" y="130" font-size="22" font-weight="800" fill="#1864ab" text-anchor="middle">물방울 (산소가 녹아 있음)</text>
+    <g data-step="1"><text x="700" y="190" font-size="24" font-weight="900" fill="#c92a2a" text-anchor="middle">Fe → Fe²⁺ + 2e⁻ (산화)</text>
+      <path d="M640 208 L 640 240 L 500 240 L 500 205" fill="none" stroke="#e67700" stroke-width="5" marker-end="url(#r4-ae)"/><path d="M760 208 L 760 240 L 900 240 L 900 205" fill="none" stroke="#e67700" stroke-width="5" marker-end="url(#r4-ae)"/>
+      <text x="570" y="232" font-size="24" font-weight="900" fill="#e67700" text-anchor="middle">e⁻</text><text x="830" y="232" font-size="24" font-weight="900" fill="#e67700" text-anchor="middle">e⁻</text></g>
+    <g data-step="2" font-size="22" font-weight="900" fill="#1864ab" text-anchor="middle"><text x="250" y="60">가장자리 : O₂ + 2H₂O + 4e⁻ → 4OH⁻ (환원)</text></g>
+    <g data-step="2" stroke="#1864ab" stroke-width="3" fill="none"><line x1="300" y1="70" x2="410" y2="170"/></g>
+    <g data-step="3"><g fill="#c2410c"><ellipse cx="450" cy="196" rx="34" ry="9"/><ellipse cx="950" cy="196" rx="34" ry="9"/></g><text x="1180" y="60" font-size="22" font-weight="900" fill="#c2410c" text-anchor="end">→ 붉은 녹 (산화 철 수화물)</text></g>
+    <text x="1395" y="278" font-size="18" fill="#7b8598" text-anchor="end">⚠ 단순하게 그린 모식도</text>
+  </svg>
+  <p class="center"><span data-step="1">금속이 산화되어 닳는 <b class="blank" data-n="6" data-step="1">부식</b></span><span data-step="2"> · 철이 녹슬려면 산소와 <b class="blank" data-n="7" data-step="2">물</b>이 함께 필요</span><span data-step="3"> · 첫 추리의 답은 <b>㉡</b></span></p>
+  <aside class="script">
+    <p>철 위에 물방울이 맺혀 있다고 해 봅시다.</p>
+    <p data-at="1">빈칸 6번, 부식. 물방울 아래에서 철이 전자를 잃고 철 이온이 됩니다. 산화예요. 전자는 철 속을 지나 물방울 가장자리로 갑니다.</p>
+    <p data-at="2">빈칸 7번, 물. 공기와 가까운 가장자리에서는 산소와 물이 그 전자를 받아 수산화 이온이 됩니다. 그래서 ㈎처럼 물이 없거나 ㈏처럼 산소가 없으면 잘 녹슬지 않아요. 소금물에서는 이온이 많아 더 빨리 녹습니다.</p>
+    <p data-at="3">철 이온과 수산화 이온이 산소와 더 반응해 붉은 녹이 됩니다. 첫 추리의 답은 ㉡. 녹은 철이 녹아 사라진 것이 아니라 산화되어 다른 물질이 된 거예요.</p>
+  </aside>
+</section>
+
+<!-- 8 부식 막기 -->
+<section class="slide" id="r4-protect" data-title="부식을 막는 방법" data-part="② 금속의 부식">
+  <p class="kicker">② 금속의 부식 · 산소와 물을 막아라</p>
+  <h2>부식을 막는 여러 방법</h2>
+  <div class="cols c3" style="grid-template-columns:repeat(3,1fr)">
+    <div class="card" data-step="1"><h3>칠하기 · 기름칠</h3><p>페인트나 기름으로 덮어 산소와 물이 닿지 않게 한다</p><p class="small mt">예: 철교, 자전거 체인</p></div>
+    <div class="card" data-step="2"><h3>다른 금속 입히기</h3><p>철 표면에 아연이나 주석 같은 다른 금속을 얇게 입힌다</p><p class="small mt">예: 함석(아연), 양철(주석)</p></div>
+    <div class="card" data-step="3"><h3>합금 만들기</h3><p>크로뮴 등을 섞으면 표면에 얇고 단단한 산화물 막이 생겨 안쪽을 보호한다</p><p class="small mt">예: 스테인리스강</p></div>
+  </div>
+  <p class="center mt2" data-step="2">금속 표면에 다른 금속을 얇게 입히는 <b class="blank" data-n="8" data-step="2">도금</b> (지난 시간의 전기 도금)</p>
+  <aside class="script">
+    <p>녹이 슬려면 산소와 물이 필요하니, 둘을 막으면 됩니다.</p>
+    <p data-at="1">가장 쉬운 방법은 칠하거나 기름을 발라 덮는 것입니다.</p>
+    <p data-at="2">빈칸 8번, 도금. 지붕에 쓰던 함석은 철에 아연을, 통조림 깡통의 양철은 철에 주석을 입힌 것입니다. 지난 시간의 전기 도금이 여기서 쓰여요.</p>
+    <p data-at="3">스테인리스강은 철에 크로뮴 등을 섞은 합금으로, 표면의 얇은 산화물 막이 안쪽을 지킵니다. 산화로 산화를 막는 셈이에요.</p>
+  </aside>
+</section>
+
+<!-- 9 희생 금속 -->
+<section class="slide soft" id="r4-sacrifice" data-title="희생 금속" data-part="② 금속의 부식">
+  <p class="kicker">② 금속의 부식 · 대신 산화되는 금속</p>
+  <h2>더 산화되기 쉬운 금속을 붙여 둔다</h2>
+  <svg viewBox="0 0 1400 280" width="1400" height="280" aria-label="바닷물에 잠긴 철로 된 배 바닥에 아연 덩어리를 붙여 두면 아연이 먼저 산화되어 전자를 철에 공급하므로 철은 산화되지 않는다">
+    <defs><marker id="r4-ae2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e67700"/></marker></defs>
+    <rect x="0" y="60" width="1400" height="200" fill="#d0ebff"/><text x="1380" y="250" font-size="22" font-weight="800" fill="#1864ab" text-anchor="end">바닷물</text>
+    <path d="M250 20 L 1150 20 L 1050 150 L 350 150 Z" fill="#adb5bd" stroke="#495057" stroke-width="4"/><text x="700" y="80" font-size="28" font-weight="900" fill="#212529" text-anchor="middle">철로 된 배 바닥</text>
+    <rect x="620" y="150" width="160" height="50" rx="8" fill="#dee2e6" stroke="#495057" stroke-width="4"/><text x="700" y="184" font-size="26" font-weight="900" fill="#212529" text-anchor="middle">아연</text>
+    <g data-step="1"><text x="820" y="190" font-size="24" font-weight="900" fill="#c92a2a">Zn → Zn²⁺ + 2e⁻ (아연이 산화)</text>
+      <path d="M640 150 L 600 112" fill="none" stroke="#e67700" stroke-width="5" marker-end="url(#r4-ae2)"/><text x="580" y="140" font-size="22" font-weight="900" fill="#e67700" text-anchor="end">e⁻ → 철</text></g>
+    <g data-step="2" font-size="22" font-weight="800" fill="#495057"><text x="40" y="200">E° : Zn²⁺/Zn −0.76 V &lt; Fe²⁺/Fe −0.44 V</text></g>
+    <text x="1395" y="276" font-size="18" fill="#7b8598" text-anchor="end">⚠ 단순하게 그린 모식도</text>
+  </svg>
+  <p class="center"><span data-step="1">철 대신 산화되어 철을 지키는 <b class="blank" data-n="9" data-step="1">희생 금속</b></span><span data-step="2"> · 철보다 표준 환원 전위가 작은 <b class="blank" data-n="10" data-step="2">아연</b>이나 마그네슘</span></p>
+  <aside class="script">
+    <p>배 바닥처럼 칠이 벗겨지기 쉬운 곳에는 다른 방법을 씁니다.</p>
+    <p data-at="1">빈칸 9번, 희생 금속. 아연 덩어리를 붙여 두면 아연이 먼저 산화되어 전자를 내놓고, 그 전자가 철로 가서 철은 산화되지 않습니다. 아연은 닳아 없어지니 주기적으로 갈아 줘요.</p>
+    <p data-at="2">빈칸 10번, 아연. 지난 시간의 표준 환원 전위로 설명됩니다. 아연이 철보다 값이 작아 더 산화되기 쉬워요. 땅속 수도관이나 가스관에는 마그네슘을 쓰기도 합니다. 함석은 흠집이 나도 아연이 이렇게 철을 지켜 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 10 표백과 항산화 -->
+<section class="slide" id="r4-bleach" data-title="표백제와 항산화제" data-part="③ 생활 속 산화제·환원제">
+  <p class="kicker">③ 생활 속 산화제 · 환원제</p>
+  <h2>산화시켜서 지우고, 대신 산화되어 지킨다</h2>
+  <div class="cols">
+    <div class="card" data-step="1" style="border:4px solid #f03e3e">
+      <h3 class="ox">산화제로 쓰는 예</h3>
+      <p>염소계 표백제(차아염소산 나트륨), 과산화 수소는 색소나 세균을 산화시켜 분해한다</p>
+      <p class="mt">→ 옷의 얼룩 지우기 · 소독 = <b class="blank" data-n="11" data-step="1">표백</b></p>
+    </div>
+    <div class="card" data-step="2" style="border:4px solid #1c7ed6">
+      <h3 class="re">환원제로 쓰는 예</h3>
+      <p>비타민 C 는 자신이 먼저 산화되어 다른 물질이 산화되는 것을 막는다</p>
+      <p class="mt">→ 깎은 사과에 레몬즙 = <b class="blank" data-n="12" data-step="2">항산화제</b></p>
+    </div>
+  </div>
+  <p class="center mt2" data-step="3">주의 : 염소계 표백제를 산성 세제와 섞으면 유독한 염소 기체가 생긴다</p>
+  <aside class="script">
+    <p>01 시간에 배운 산화제 · 환원제가 생활에서 어떻게 쓰이는지 봅니다.</p>
+    <p data-at="1">빈칸 11번, 표백. 락스 같은 염소계 표백제나 과산화 수소는 강한 산화제로, 색을 내는 물질이나 세균을 산화시켜 분해합니다.</p>
+    <p data-at="2">빈칸 12번, 항산화제. 깎은 사과가 갈색으로 변하는 것은 사과 속 물질이 산화되기 때문이에요. 레몬즙의 비타민 C 가 대신 산화되어 변색을 늦춥니다. 식품에 넣는 산화 방지제도 같은 원리예요.</p>
+    <p data-at="3">표백제 용기의 '섞지 마시오' 경고는 실제로 위험한 산화 · 환원 반응 때문이라는 점을 꼭 짚어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 11 수소 연료 전지 -->
+<section class="slide soft" id="r4-fuel" data-title="수소 연료 전지" data-part="③ 생활 속 산화제·환원제">
+  <p class="kicker">③ 생활 속 산화 · 환원 · 수소 자동차</p>
+  <h2>수소를 산화하고 산소를 환원해 전기를 얻는다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="수소 연료 전지 단면. 왼쪽 전극으로 수소가 들어가 수소 이온과 전자로 산화되고, 전자는 바깥 도선을 따라 전구를 지나 오른쪽 전극으로 간다. 수소 이온은 가운데 전해질 막을 지나 오른쪽으로 가서 산소, 전자와 만나 물이 된다">
+    <defs><marker id="r4-ae3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e67700"/></marker>
+      <marker id="r4-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#7048e8"/></marker></defs>
+    <rect x="470" y="90" width="80" height="190" fill="#868e96"/><rect x="850" y="90" width="80" height="190" fill="#868e96"/>
+    <rect x="620" y="90" width="160" height="190" fill="#fff3bf" stroke="#f08c00" stroke-width="3"/><text x="700" y="275" font-size="20" font-weight="800" fill="#5c3c00" text-anchor="middle">전해질 막</text>
+    <path d="M510 90 L 510 30 L 890 30 L 890 90" fill="none" stroke="#161b28" stroke-width="4"/>
+    <circle cx="700" cy="30" r="22" fill="#ffe066" stroke="#161b28" stroke-width="4"/>
+    <line x1="560" y1="14" x2="660" y2="14" stroke="#e67700" stroke-width="5" marker-end="url(#r4-ae3)"/><line x1="740" y1="14" x2="840" y2="14" stroke="#e67700" stroke-width="5" marker-end="url(#r4-ae3)"/>
+    <text x="545" y="22" font-size="22" font-weight="900" fill="#e67700" text-anchor="end">e⁻</text>
+    <g font-size="26" font-weight="900"><text x="440" y="160" fill="#c92a2a" text-anchor="end">H₂ →</text><text x="960" y="160" fill="#1864ab">← O₂</text></g>
+    <line x1="630" y1="185" x2="770" y2="185" stroke="#7048e8" stroke-width="6" marker-end="url(#r4-ah)"/><text x="700" y="172" font-size="22" font-weight="900" fill="#7048e8" text-anchor="middle">H⁺</text>
+    <g data-step="1" font-size="22" font-weight="900" fill="#c92a2a" text-anchor="end"><text x="440" y="210">(−)극 : 산화</text><text x="440" y="244">2H₂ → 4H⁺ + 4e⁻</text></g>
+    <g data-step="2" font-size="22" font-weight="900" fill="#1864ab"><text x="960" y="210">(+)극 : 환원</text><text x="960" y="244">O₂ + 4H⁺ + 4e⁻ → 2H₂O</text><text x="960" y="280" fill="#0c8599">→ 물이 나간다</text></g>
+    <text x="1395" y="296" font-size="18" fill="#7b8598" text-anchor="end">⚠ 단순하게 그린 단면 모식도</text>
+  </svg>
+  <p class="eq" data-step="3">2H₂ + O₂ → 2H₂O</p>
+  <p class="center"><span data-step="1">연료의 산화 · 환원으로 전기를 계속 얻는 <b class="blank" data-n="13" data-step="1">연료 전지</b></span><span data-step="3"> · 생성물은 <b class="blank" data-n="14" data-step="3">물</b>뿐</span></p>
+  <aside class="script">
+    <p>수소 자동차에 들어가는 수소 연료 전지입니다. 02 시간에 배운 화학 전지와 구조가 같아요.</p>
+    <p data-at="1">빈칸 13번, 연료 전지. 왼쪽 전극에서 수소가 전자를 잃고 수소 이온이 됩니다. 전자는 바깥 도선을 지나며 일을 하고, 수소 이온은 전해질 막을 지나 오른쪽으로 가요. 연료를 계속 넣어 주는 한 전기를 계속 얻습니다.</p>
+    <p data-at="2">오른쪽 전극에서는 산소가 전자와 수소 이온을 받아 물이 됩니다. 환원이에요.</p>
+    <p data-at="3">빈칸 14번, 물. 두 반쪽 반응식을 더하면 수소의 연소와 같은 식이지만, 불꽃 없이 전기로 에너지를 꺼냅니다. 다만 수소를 만드는 과정에서 어떤 에너지를 쓰는지도 함께 따져 봐야 한다고 덧붙입니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="r4-check" data-title="확인 — 산화·환원 찾기" data-part="정리">
+  <p class="kicker">확인</p>
+  <h2>산화 · 환원 반응이 <u>아닌</u> 것은?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 우리 몸의 세포 호흡</div>
+      <div class="opt wrong" data-step="1">㉡ 철로 된 못이 녹스는 것</div>
+      <div class="opt right" data-step="1">㉢ 소금이 물에 녹는 것</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉢입니다. 염화 나트륨이 물에 녹아 Na⁺ 와 Cl⁻ 로 나뉘어도 산화수는 그대로예요. '녹는다'는 말이 같아도 녹이 스는 것과는 전혀 다른 일입니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="r4-summary" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>우리 곁의 산화 · 환원</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>생명</b>: 광합성은 CO₂ 의 환원, 세포 호흡은 포도당의 산화</li>
+    <li data-k="2" data-step="2"><b>부식</b>: 철이 산소 · 물과 산화 → 칠하기 · 도금 · 합금 · 희생 금속</li>
+    <li data-k="3" data-step="3"><b>산화제 · 환원제</b>: 표백제는 산화시키고, 항산화제는 대신 산화된다</li>
+    <li data-k="4" data-step="4"><b>연료 전지</b>: 수소의 산화 + 산소의 환원 → 전기와 물</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 '숨 쉬고, 녹슬고, 달리는 것'을 하나씩 산화 · 환원으로 설명하게 하고 단원을 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="r4-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 철로 된 배 바닥에 아연 덩어리를 붙이는 까닭은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="1">㉠ 아연이 철보다 먼저 산화되어서</div>
+        <div class="opt wrong" data-step="1">㉡ 아연이 바닷물을 밀어내서</div>
+        <div class="opt wrong" data-step="1">㉢ 배를 무겁게 하려고</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 수소 연료 전지에서 산화되는 물질은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 수소</div>
+        <div class="opt wrong" data-step="2">㉡ 산소</div>
+        <div class="opt wrong" data-step="2">㉢ 물</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉠. 아연이 희생 금속이 되어 대신 산화됩니다.</p>
+    <p data-at="2">2번은 ㉠. 수소의 산화수가 0에서 +1로 올라갑니다. 산소는 환원되어 물이 돼요.</p>
+  </aside>
+</section>
+
+<!-- 15 교실 활동·다음 시간 -->
+<section class="slide dark" id="r4-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>산화 · 환원 카드 만들기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동 · 생각해 볼 질문</h3><p>생명 현상이나 전지에서 일어나는 산화 · 환원 반응을 하나 골라 무엇이 산화되고 무엇이 환원되는지, 어떤 물질이 산화제 · 환원제 역할을 하는지 카드로 정리해 보세요. 가장 놀라웠던 산화 · 환원은 무엇인가요?</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · Ⅲ 01 탄소 화합물</h3><p>포도당, 플라스틱, 휘발유는 모두 탄소를 뼈대로 합니다. 탄소는 왜 이렇게 다양한 물질을 만들 수 있을까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>모둠별 카드를 칠판에 붙이고 서로 돌아보며 질문하게 합니다. 이번 단원을 마무리하는 활동이에요.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

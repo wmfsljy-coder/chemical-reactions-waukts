@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 중화 적정 곡선 (화학 반응의 세계 Ⅰ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #a2-quiz .opt, #a2-check .opt { font-size: 27px; padding: 14px 22px; }
+  .slide p.eq { font-size: 40px !important; font-weight: 900; text-align: center; letter-spacing: 1px; margin: 10px 0 6px; }
+  table.ledger.plain td, table.ledger.plain th { text-align: left; }
+  table.ledger.plain td:first-child { font-weight: 900; width: 26%; }
+  table.ledger.num td, table.ledger.num th { text-align: center; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="a2-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="염기를 넣은 부피에 따라 pH가 천천히 오르다 당량점 근처에서 급격히 오르는 중화 적정 곡선">
+      <g transform="translate(330,40) scale(1.25)">
+        <line x1="120" y1="300" x2="830" y2="300" stroke="#7b8598" stroke-width="4"/>
+        <line x1="120" y1="300" x2="120" y2="15" stroke="#7b8598" stroke-width="4"/>
+        <polyline points="120,242.6 134,232.8 155,224.2 190,217.2 260,208.8 295,205.2 365,197.8 400,193.2 435,186.2 456,177.6 468.6,157.2 470,125.6 471.4,94 484,74.2 540,60.8 610,55.6 680,52.8 820,49.6" fill="none" stroke="#69db7c" stroke-width="7" stroke-linejoin="round"/>
+        <circle cx="470" cy="125.6" r="10" fill="#ffd43b"/>
+        <text x="490" y="120" font-size="24" font-weight="900" fill="#ffd43b">당량점</text>
+      </g>
+      <text x="1560" y="510" fill="#7b8598" font-size="18" text-anchor="end">⚠ 약산을 강염기로 적정한 곡선의 모양</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 반응의 세계 · Ⅰ 산 염기 평형 · 02</p>
+    <h1>중화 적정 곡선</h1>
+    <p class="sub" data-step="1">pH 그래프 한 장에서 산의 정체를 읽어 낸다</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간 Ka와 약산의 pH를 배웠습니다. 오늘은 산에 염기를 조금씩 넣으며 pH를 재어 그린 그래프를 해석합니다.</p>
+    <p data-at="1">학습지 빈칸 번호가 화면 번호와 같다는 것을 알려 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="a2-hook" data-title="첫 추리 — 어느 쪽에 염기가 더 필요할까" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>센 산과 약한 산, 중화에 염기가 더 많이 드는 쪽은?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>0.10 M 염산(HCl) 25.0 mL와 0.10 M 아세트산(CH₃COOH) 25.0 mL가 있다.</p>
+      <p class="mt">각각을 완전히 중화하려면 0.10 M NaOH 수용액이 몇 mL씩 필요할까요? 염산은 강산, 아세트산은 약산입니다.</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 강산인 염산이 더 많이 필요하다</div>
+        <div class="opt">㉡ 둘 다 같은 부피가 필요하다</div>
+        <div class="opt">㉢ 약산인 아세트산이 더 많이 필요하다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>지난 시간 같은 농도에서 pH가 1.0과 2.9로 달랐던 것을 떠올리게 합니다.</p>
+    <p data-at="1">두세 명에게 까닭을 묻고, 답은 주지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="a2-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 다섯 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(5,1fr)">
+    <div class="card"><b>중화 적정</b><span>농도를 아는 용액으로 모르는 농도를 구함</span></div>
+    <div class="card"><b>당량점</b><span>산과 염기가 정확히 중화된 점</span></div>
+    <div class="card"><b>반당량점</b><span>당량의 절반을 넣은 점</span></div>
+    <div class="card"><b>pKa</b><span>−log Ka, 반당량점의 pH</span></div>
+    <div class="card"><b>지시약</b><span>pH에 따라 색이 바뀌는 물질</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 다섯 개를 읽어 주기만 합니다.</p>
+  </aside>
+</section>
+
+<!-- 4 적정과 곡선 -->
+<section class="slide" id="a2-def" data-title="중화 적정과 적정 곡선" data-part="① 적정 곡선 읽기">
+  <p class="kicker">① 적정 곡선 읽기 · 무엇을 그리나</p>
+  <h2>염기를 넣은 부피에 따라 pH를 기록한다</h2>
+  <div class="cols">
+    <div class="card"><h3>장치</h3><p>뷰렛: 농도를 아는 NaOH 수용액<br>삼각 플라스크: 산 수용액 25.0 mL<br>pH 미터: 넣을 때마다 pH 측정</p></div>
+    <div class="card yel" data-step="1"><h3>그래프</h3><p>가로축: 넣은 염기의 부피(mL)<br>세로축: 혼합 용액의 pH<br>→ 이 그래프가 <b class="blank" data-n="1" data-step="1">중화 적정 곡선</b></p></div>
+  </div>
+  <p class="big center mt2" data-step="2">산의 H⁺ 양과 넣은 OH⁻ 양이 같아져 정확히 중화된 점 → <b class="blank" data-n="2" data-step="2">당량점</b></p>
+  <p class="small center" data-step="2">당량점에서: (산의 가수) × M<sub>산</sub> × V<sub>산</sub> = (염기의 가수) × M<sub>염기</sub> × V<sub>염기</sub></p>
+  <aside class="script">
+    <p>중화 적정은 농도를 아는 용액으로 농도를 모르는 용액의 농도를 구하는 실험입니다. 오늘은 그 과정의 pH 변화를 봅니다.</p>
+    <p data-at="1">빈칸 1번, 중화 적정 곡선.</p>
+    <p data-at="2">빈칸 2번, 당량점. 화학 1에서 배운 nMV = n′M′V′ 관계가 성립하는 점입니다.</p>
+  </aside>
+</section>
+
+<!-- 5 강산-강염기 곡선 -->
+<section class="slide" id="a2-sa" data-title="강산-강염기 적정 곡선" data-part="① 적정 곡선 읽기">
+  <p class="kicker">① 적정 곡선 읽기 · 강산 + 강염기</p>
+  <h2>0.10 M HCl 25.0 mL에 0.10 M NaOH를 넣으면</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="염산에 수산화 나트륨 수용액을 넣을 때 pH가 1에서 천천히 오르다 25 mL 근처에서 급격히 올라 13 가까이에 이르는 곡선">
+    <line x1="120" y1="300" x2="830" y2="300" stroke="#495057" stroke-width="4"/>
+    <line x1="120" y1="300" x2="120" y2="15" stroke="#495057" stroke-width="4"/>
+    <line x1="120" y1="160" x2="830" y2="160" stroke="#ced4da" stroke-width="2" stroke-dasharray="8 8"/>
+    <line x1="470" y1="300" x2="470" y2="15" stroke="#ced4da" stroke-width="2" stroke-dasharray="8 8"/>
+    <g font-size="18" font-weight="800" fill="#495057"><text x="108" y="306" text-anchor="end">0</text><text x="108" y="166" text-anchor="end">7</text><text x="108" y="26" text-anchor="end">14</text><text x="120" y="324" text-anchor="middle">0</text><text x="470" y="324" text-anchor="middle">25</text><text x="820" y="324" text-anchor="middle">50</text><text x="40" y="26">pH</text><text x="845" y="306">NaOH(mL)</text></g>
+    <polyline points="120,280 260,272.6 330,268 400,261 428,256 456,246.2 468.6,226 470,160 471.4,94 484,74.2 540,60.8 610,55.6 680,52.8 820,49.6" fill="none" stroke="#e03131" stroke-width="6" stroke-linejoin="round"/>
+    <g data-step="2"><circle cx="470" cy="160" r="10" fill="#e03131"/><text x="490" y="168" font-size="22" font-weight="900" fill="#c92a2a">당량점 (25.0 mL, pH 7)</text></g>
+    <g font-size="22" font-weight="900"><text x="1000" y="80" fill="#e03131">── HCl + NaOH</text><text x="1000" y="120" fill="#495057" font-size="20">처음 pH 1.0</text><text x="1000" y="155" fill="#495057" font-size="20">24.9 mL → pH 3.7</text><text x="1000" y="190" fill="#495057" font-size="20">25.1 mL → pH 10.3</text></g>
+    <text x="1395" y="325" font-size="18" fill="#7b8598" text-anchor="end">⚠ 계산값으로 그린 곡선 (25 ℃)</text>
+  </svg>
+  <p class="big" data-step="1">당량점 근처에서는 몇 방울에 pH가 <b class="blank" data-n="3" data-step="1">급격히</b> 변한다 (24.9 → 25.1 mL 사이에 약 6.6)</p>
+  <p class="big" data-step="2">당량점에는 NaCl과 물만 남아 중성 → 강산-강염기 적정의 당량점 pH = <b class="blank" data-n="4" data-step="2">7</b></p>
+  <aside class="script">
+    <p>처음에는 강산이라 pH 1.0에서 시작해 NaOH를 넣어도 천천히 오릅니다. 남은 H⁺가 아직 많기 때문입니다.</p>
+    <p data-at="1">빈칸 3번, 급격히. 24.9 mL와 25.1 mL, 0.2 mL 차이인데 pH가 3.7에서 10.3으로 뛰어오릅니다. 남은 H⁺가 거의 없어지는 순간입니다.</p>
+    <p data-at="2">빈칸 4번, 7. Na⁺와 Cl⁻는 물과 반응하지 않으므로 중성입니다.</p>
+  </aside>
+</section>
+
+<!-- 6 약산-강염기 곡선 -->
+<section class="slide" id="a2-wa" data-title="약산-강염기 적정 곡선" data-part="① 적정 곡선 읽기">
+  <p class="kicker">① 적정 곡선 읽기 · 약산 + 강염기</p>
+  <h2>아세트산으로 바꾸면 곡선이 어떻게 달라질까?</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="아세트산을 적정한 곡선은 염산의 곡선보다 처음 pH가 높고, 급변 구간이 짧으며, 당량점 pH가 7보다 큰 8.7이다">
+    <line x1="120" y1="300" x2="830" y2="300" stroke="#495057" stroke-width="4"/>
+    <line x1="120" y1="300" x2="120" y2="15" stroke="#495057" stroke-width="4"/>
+    <line x1="120" y1="160" x2="830" y2="160" stroke="#ced4da" stroke-width="2" stroke-dasharray="8 8"/>
+    <line x1="470" y1="300" x2="470" y2="15" stroke="#ced4da" stroke-width="2" stroke-dasharray="8 8"/>
+    <g font-size="18" font-weight="800" fill="#495057"><text x="108" y="306" text-anchor="end">0</text><text x="108" y="166" text-anchor="end">7</text><text x="108" y="26" text-anchor="end">14</text><text x="120" y="324" text-anchor="middle">0</text><text x="470" y="324" text-anchor="middle">25</text><text x="820" y="324" text-anchor="middle">50</text><text x="40" y="26">pH</text><text x="845" y="306">NaOH(mL)</text></g>
+    <polyline points="120,280 260,272.6 330,268 400,261 428,256 456,246.2 468.6,226 470,160 471.4,94 484,74.2 540,60.8 610,55.6 680,52.8 820,49.6" fill="none" stroke="#adb5bd" stroke-width="5" stroke-dasharray="10 8" stroke-linejoin="round"/>
+    <polyline points="120,242.6 134,232.8 155,224.2 190,217.2 260,208.8 295,205.2 365,197.8 400,193.2 435,186.2 456,177.6 468.6,157.2 470,125.6 471.4,94 484,74.2 540,60.8 610,55.6 680,52.8 820,49.6" fill="none" stroke="#1c7ed6" stroke-width="6" stroke-linejoin="round"/>
+    <g data-step="2"><circle cx="470" cy="125.6" r="10" fill="#1c7ed6"/><text x="490" y="132" font-size="22" font-weight="900" fill="#1864ab">당량점 (25.0 mL, pH 8.7)</text></g>
+    <g font-size="22" font-weight="900"><text x="1000" y="80" fill="#1c7ed6">── CH₃COOH + NaOH</text><text x="1000" y="120" fill="#868e96">- - HCl + NaOH (비교)</text><text x="1000" y="160" fill="#495057" font-size="20">처음 pH 2.9 (약산)</text><text x="1000" y="195" fill="#495057" font-size="20">급변 구간: 약 7 ~ 10</text></g>
+    <text x="1395" y="325" font-size="18" fill="#7b8598" text-anchor="end">⚠ 계산값으로 그린 곡선 (25 ℃)</text>
+  </svg>
+  <p class="big" data-step="1">약산은 일부만 이온화 → 처음 pH가 더 높고, 당량점 앞 구간은 완만하게 오른다</p>
+  <p class="big" data-step="2">당량점 pH ≈ 8.7 → 생성된 CH₃COO⁻가 물과 반응해 OH⁻를 만든다 (CH₃COOH의 <b class="blank" data-n="5" data-step="2">짝염기</b>)</p>
+  <aside class="script">
+    <p>회색 점선은 앞 장의 염산 곡선입니다. 두 곡선을 비교합니다.</p>
+    <p data-at="1">처음 pH는 지난 시간 계산한 2.9입니다. 당량점 전에는 완만한 구간이 깁니다. 이 구간은 뒤에서 반당량점으로 다시 봅니다.</p>
+    <p data-at="2">빈칸 5번, 짝염기. 당량점에는 CH₃COONa 수용액이 남는데, CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻ 반응으로 약한 염기성을 띱니다. 자세한 내용은 다음 시간 염의 가수 분해입니다.</p>
+  </aside>
+</section>
+
+<!-- 7 오개념 1 -->
+<section class="slide soft" id="a2-myth1" data-title="당량점은 언제나 pH 7?" data-part="① 적정 곡선 읽기">
+  <p class="kicker">① 적정 곡선 읽기 · 흔한 착각</p>
+  <h2>“모든 중화 적정의 당량점은 pH 7이다”?</h2>
+  <div class="cols">
+    <div class="card"><h3>× 착각</h3><p>중화되었으니 산성도 염기성도 아닌 중성, 곧 pH 7이다.</p></div>
+    <div class="card yel" data-step="1"><h3>○ 바른 생각</h3><p>당량점은 ‘양이 같아진 점’이지 ‘중성인 점’이 아니다. 약산-강염기 적정의 당량점은 <b class="blank" data-n="6" data-step="1">염기성</b>(pH &gt; 7)이고, 강산-약염기 적정의 당량점은 산성(pH &lt; 7)이다.</p></div>
+  </div>
+  <aside class="script">
+    <p>‘중화’라는 말 때문에 중성을 떠올리기 쉽습니다.</p>
+    <p data-at="1">빈칸 6번, 염기성. 당량점의 pH는 그때 남은 염이 무엇인지로 정해집니다. 염산을 암모니아수로 적정하면 NH₄⁺ 때문에 산성이 됩니다.</p>
+  </aside>
+</section>
+
+<!-- 8 첫 추리 답 -->
+<section class="slide" id="a2-same" data-title="당량점까지 넣는 부피" data-part="① 적정 곡선 읽기">
+  <p class="kicker">① 적정 곡선 읽기 · 첫 추리의 답</p>
+  <h2>두 곡선 모두 25.0 mL에서 당량점에 이른다</h2>
+  <table class="ledger num">
+    <tr><th>산 (25.0 mL)</th><th>산의 양</th><th>당량점까지 NaOH (0.10 M)</th><th>당량점 pH</th></tr>
+    <tr><td>0.10 M HCl</td><td>2.5 mmol</td><td>25.0 mL</td><td>7.0</td></tr>
+    <tr><td>0.10 M CH₃COOH</td><td>2.5 mmol</td><td>25.0 mL</td><td>8.7</td></tr>
+  </table>
+  <p class="big center mt2" data-step="1">당량점까지 필요한 염기의 부피는 산의 세기가 아니라 산의 <b class="blank" data-n="7" data-step="1">양(mol)</b>으로 정해진다</p>
+  <p class="big center" data-step="2">첫 추리의 답은 ㉡ — 둘 다 25.0 mL</p>
+  <aside class="script">
+    <p>두 산의 양은 0.10 M × 25.0 mL = 2.5 mmol로 같습니다.</p>
+    <p data-at="1">빈칸 7번, 양(mol). 아세트산은 처음에 일부만 이온화해 있지만, OH⁻가 H⁺를 소모하면 평형이 이동해 결국 모두 반응합니다.</p>
+    <p data-at="2">답은 ㉡. 세기는 당량점의 pH와 곡선 모양을 바꾸지만 당량점의 부피는 바꾸지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 9 반당량점 -->
+<section class="slide" id="a2-half" data-title="반당량점에서 pH = pKa" data-part="② 반당량점">
+  <p class="kicker">② 반당량점 · pKa 읽기</p>
+  <h2>당량의 절반을 넣으면 pH가 pKa와 같다</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="아세트산 적정 곡선에서 NaOH 12.5 mL를 넣은 반당량점의 pH가 4.74로 표시된 그림">
+    <line x1="120" y1="300" x2="830" y2="300" stroke="#495057" stroke-width="4"/>
+    <line x1="120" y1="300" x2="120" y2="15" stroke="#495057" stroke-width="4"/>
+    <line x1="120" y1="160" x2="830" y2="160" stroke="#ced4da" stroke-width="2" stroke-dasharray="8 8"/>
+    <line x1="470" y1="300" x2="470" y2="15" stroke="#ced4da" stroke-width="2" stroke-dasharray="8 8"/>
+    <g font-size="18" font-weight="800" fill="#495057"><text x="108" y="306" text-anchor="end">0</text><text x="108" y="166" text-anchor="end">7</text><text x="108" y="26" text-anchor="end">14</text><text x="120" y="324" text-anchor="middle">0</text><text x="470" y="324" text-anchor="middle">25</text><text x="820" y="324" text-anchor="middle">50</text><text x="40" y="26">pH</text><text x="845" y="306">NaOH(mL)</text></g>
+    <polyline points="120,242.6 134,232.8 155,224.2 190,217.2 260,208.8 295,205.2 365,197.8 400,193.2 435,186.2 456,177.6 468.6,157.2 470,125.6 471.4,94 484,74.2 540,60.8 610,55.6 680,52.8 820,49.6" fill="none" stroke="#1c7ed6" stroke-width="6" stroke-linejoin="round"/>
+    <g data-step="1"><line x1="295" y1="300" x2="295" y2="205.2" stroke="#f59f00" stroke-width="3" stroke-dasharray="8 6"/><line x1="120" y1="205.2" x2="295" y2="205.2" stroke="#f59f00" stroke-width="3" stroke-dasharray="8 6"/>
+      <circle cx="295" cy="205.2" r="10" fill="#f59f00"/><text x="315" y="240" font-size="22" font-weight="900" fill="#d9480f">반당량점 (12.5 mL, pH 4.74)</text></g>
+    <g font-size="22" font-weight="900"><text x="1000" y="80" fill="#1c7ed6">── CH₃COOH + NaOH</text><text x="1000" y="120" fill="#495057" font-size="20">12.5 mL = 당량(25.0 mL)의 절반</text></g>
+    <text x="1395" y="325" font-size="18" fill="#7b8598" text-anchor="end">⚠ 계산값으로 그린 곡선 (25 ℃)</text>
+  </svg>
+  <p class="big" data-step="1">염기를 당량의 절반 넣은 점 → <b class="blank" data-n="8" data-step="1">반당량점</b> : [CH₃COOH] = [CH₃COO⁻]</p>
+  <p class="big" data-step="2">Ka = [CH₃COO⁻][H₃O⁺] / [CH₃COOH] = [H₃O⁺] → pH = <b class="blank" data-n="9" data-step="2">pKa</b> (= −log Ka ≈ 4.74)</p>
+  <aside class="script">
+    <p>12.5 mL를 넣으면 아세트산의 절반이 아세트산 이온으로 바뀝니다.</p>
+    <p data-at="1">빈칸 8번, 반당량점. 남은 산과 생긴 짝염기의 농도가 같습니다.</p>
+    <p data-at="2">빈칸 9번, pKa. Ka 식에서 두 농도가 약분되어 [H₃O⁺] = Ka가 됩니다. 양변에 −log를 취하면 pH = pKa입니다.</p>
+  </aside>
+</section>
+
+<!-- 10 pKa로 Ka 구하기 -->
+<section class="slide soft" id="a2-ka" data-title="곡선에서 Ka 구하기" data-part="② 반당량점">
+  <p class="kicker">② 반당량점 · 계산해 보기</p>
+  <h2>적정 곡선 한 장으로 Ka를 구할 수 있다</h2>
+  <table class="ledger plain">
+    <tr><th>단계</th><th>읽기와 계산</th></tr>
+    <tr><td>① 당량점 찾기</td><td>pH가 급변하는 한가운데의 부피: 25.0 mL</td></tr>
+    <tr data-step="1"><td>② 반당량점</td><td>25.0 ÷ 2 = 12.5 mL에서의 pH를 읽는다: 4.74</td></tr>
+    <tr data-step="2"><td>③ Ka</td><td>Ka = 10<sup>−pKa</sup> = 10<sup>−4.74</sup> ≈ 1.8 × 10⁻⁵ (지난 시간 값과 같다)</td></tr>
+  </table>
+  <p class="big center mt2" data-step="2">반당량점의 pH가 작을수록 Ka가 큰, 더 강한 산</p>
+  <aside class="script">
+    <p>모르는 약산이라도 적정 곡선만 있으면 Ka를 구할 수 있습니다. 순서를 같이 밟습니다.</p>
+    <p data-at="1">당량점 부피의 절반에서 pH를 읽습니다.</p>
+    <p data-at="2">계산기로 10의 −4.74 제곱을 구하게 합니다. 지난 시간 표의 1.8 × 10⁻⁵와 같아 확인이 됩니다.</p>
+  </aside>
+</section>
+
+<!-- 11 지시약 -->
+<section class="slide" id="a2-ind" data-title="지시약의 변색 범위" data-part="③ 지시약 고르기">
+  <p class="kicker">③ 지시약 고르기 · 변색 범위</p>
+  <h2>지시약은 정해진 pH 구간에서 색이 바뀐다</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="아세트산 적정 곡선 위에 메틸 오렌지, 브로모티몰 블루, 페놀프탈레인의 변색 범위를 띠로 겹친 그림. 페놀프탈레인 띠만 급변 구간 안에 있다">
+    <rect x="120" y="212" width="710" height="26" fill="#ffd8a8" opacity=".7"/>
+    <rect x="120" y="148" width="710" height="32" fill="#a5d8ff" opacity=".6"/>
+    <rect x="120" y="100" width="710" height="36" fill="#fcc2d7" opacity=".7"/>
+    <line x1="120" y1="300" x2="830" y2="300" stroke="#495057" stroke-width="4"/>
+    <line x1="120" y1="300" x2="120" y2="15" stroke="#495057" stroke-width="4"/>
+    <line x1="120" y1="160" x2="830" y2="160" stroke="#ced4da" stroke-width="2" stroke-dasharray="8 8"/>
+    <line x1="470" y1="300" x2="470" y2="15" stroke="#ced4da" stroke-width="2" stroke-dasharray="8 8"/>
+    <g font-size="18" font-weight="800" fill="#495057"><text x="108" y="306" text-anchor="end">0</text><text x="108" y="166" text-anchor="end">7</text><text x="108" y="26" text-anchor="end">14</text><text x="120" y="324" text-anchor="middle">0</text><text x="470" y="324" text-anchor="middle">25</text><text x="820" y="324" text-anchor="middle">50</text><text x="40" y="26">pH</text><text x="845" y="306">NaOH(mL)</text></g>
+    <polyline points="120,242.6 134,232.8 155,224.2 190,217.2 260,208.8 295,205.2 365,197.8 400,193.2 435,186.2 456,177.6 468.6,157.2 470,125.6 471.4,94 484,74.2 540,60.8 610,55.6 680,52.8 820,49.6" fill="none" stroke="#1c7ed6" stroke-width="6" stroke-linejoin="round"/>
+    <g font-size="21" font-weight="900"><text x="1000" y="125" fill="#c2255c">페놀프탈레인 8.2 ~ 10.0</text><text x="1000" y="170" fill="#1864ab">브로모티몰 블루 6.0 ~ 7.6</text><text x="1000" y="232" fill="#d9480f">메틸 오렌지 3.1 ~ 4.4</text></g>
+    <text x="1395" y="325" font-size="18" fill="#7b8598" text-anchor="end">⚠ 띠 = 변색 범위 (자료마다 조금씩 다를 수 있다)</text>
+  </svg>
+  <p class="big" data-step="1">지시약마다 색이 바뀌는 pH 구간 → <b class="blank" data-n="10" data-step="1">변색 범위</b></p>
+  <p class="big" data-step="2">아세트산(약산)을 NaOH로 적정할 때 알맞은 지시약 → <b class="blank" data-n="11" data-step="2">페놀프탈레인</b></p>
+  <aside class="script">
+    <p>지시약은 그 자체가 약산이어서 pH에 따라 산 모양과 짝염기 모양의 색이 바뀝니다.</p>
+    <p data-at="1">빈칸 10번, 변색 범위. 띠 세 개를 곡선 위에 겹쳐 봅니다.</p>
+    <p data-at="2">빈칸 11번, 페놀프탈레인. 세로로 거의 곧게 오르는 구간과 겹치는 띠는 분홍 띠뿐입니다.</p>
+  </aside>
+</section>
+
+<!-- 12 오개념 2 -->
+<section class="slide soft" id="a2-myth2" data-title="지시약은 아무거나?" data-part="③ 지시약 고르기">
+  <p class="kicker">③ 지시약 고르기 · 흔한 착각</p>
+  <h2>“지시약은 어느 것을 써도 같다”?</h2>
+  <div class="cols">
+    <div class="card"><h3>× 착각</h3><p>색만 바뀌면 되니 집에 있는 지시약 아무거나 써도 당량점을 찾을 수 있다.</p></div>
+    <div class="card yel" data-step="1"><h3>○ 바른 생각</h3><p>아세트산 적정에 메틸 오렌지를 쓰면 pH 4.4 근처, 곧 NaOH를 약 8 mL만 넣었을 때 이미 색이 바뀌어 당량점(25.0 mL)을 크게 잘못 읽는다. 지시약은 당량점 근처 pH <b class="blank" data-n="12" data-step="1">급변 구간</b> 안에서 색이 바뀌는 것을 골라야 한다.</p></div>
+  </div>
+  <p class="big center mt2" data-step="2">강산-강염기는 급변 구간이 넓어(약 4 ~ 10) 페놀프탈레인, 브로모티몰 블루 모두 쓸 수 있다</p>
+  <aside class="script">
+    <p>지시약 선택이 결과를 바꾸는 예를 봅니다.</p>
+    <p data-at="1">빈칸 12번, 급변 구간. 지시약이 색을 바꾸는 점을 종말점이라고 하는데, 종말점이 당량점과 가까워야 합니다.</p>
+    <p data-at="2">염산 곡선은 세로 구간이 길어 선택 폭이 넓다는 점을 앞 장 곡선과 비교합니다.</p>
+  </aside>
+</section>
+
+<!-- 13 데이터 해석 -->
+<section class="slide" id="a2-data" data-title="데이터로 산 판별하기" data-part="③ 지시약 고르기">
+  <p class="kicker">③ 데이터 해석 · 모르는 산 판별</p>
+  <h2>적정 데이터에서 산의 종류와 세기를 추론한다</h2>
+  <table class="ledger num">
+    <tr><th>모르는 산 X 25.0 mL에 NaOH 0.10 M</th><th>측정값</th></tr>
+    <tr><td>처음 pH</td><td>3.0</td></tr>
+    <tr><td>당량점 부피 · pH</td><td>20.0 mL · 8.8</td></tr>
+    <tr data-step="1"><td>10.0 mL를 넣었을 때 pH</td><td>5.0</td></tr>
+  </table>
+  <p class="big" data-step="1">당량점 pH &gt; 7 → 약산 · 10.0 mL는 당량의 절반이므로 pKa = 5.0</p>
+  <p class="big" data-step="2">산 X의 농도: 0.10 M × 20.0 mL = M × 25.0 mL → M = <b class="blank" data-n="13" data-step="2">0.080</b> M</p>
+  <aside class="script">
+    <p>가상의 측정 데이터입니다. 모둠별로 먼저 해석하게 합니다.</p>
+    <p data-at="1">당량점이 염기성이니 약산이고, 반당량점이 10.0 mL이니 그때의 pH가 곧 pKa 5.0입니다. Ka는 1.0 × 10⁻⁵입니다.</p>
+    <p data-at="2">빈칸 13번, 0.080. 일양성자산이라고 보고 몰수 관계로 농도를 구합니다.</p>
+  </aside>
+</section>
+
+<!-- 14 확인 -->
+<section class="slide" id="a2-check" data-title="확인 — 반당량점" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>약산 HA를 NaOH로 적정할 때 반당량점에 대한 설명으로 옳은 것은?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">㉠ pH가 7이다</div>
+    <div class="opt right" data-step="1">㉡ [HA] = [A⁻]이고 pH = pKa이다</div>
+    <div class="opt wrong" data-step="1">㉢ pH가 가장 급격히 변하는 점이다</div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉡입니다. ㉢은 당량점에 대한 설명이고, 반당량점 근처는 오히려 pH 변화가 가장 완만한 구간입니다.</p>
+  </aside>
+</section>
+
+<!-- 15 정리 -->
+<section class="slide soft" id="a2-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>pH 그래프 한 장에서 산의 정체를 읽어 낸다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>중화 적정 곡선</b>: 넣은 염기 부피–pH 그래프 · <b>당량점</b> 근처에서 pH가 <b>급격히</b> 변한다 · 강산-강염기의 당량점 pH = <b>7</b></li>
+    <li data-k="2" data-step="2">약산-강염기: 처음 pH가 높고 당량점 pH &gt; 7 (<b>짝염기</b> 때문, <b>염기성</b>) · 당량점 부피는 산의 <b>양(mol)</b>으로 정해진다</li>
+    <li data-k="3" data-step="3"><b>반당량점</b>: [HA] = [A⁻] → pH = <b>pKa</b> → Ka = 10<sup>−pKa</sup></li>
+    <li data-k="4" data-step="4">지시약은 <b>변색 범위</b>가 <b>급변 구간</b> 안에 드는 것 (약산-강염기 → <b>페놀프탈레인</b>) · 몰수 관계로 농도 계산 (예: <b>0.080</b> M)</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 16 문제 -->
+<section class="slide" id="a2-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 0.10 M CH₃COOH 25.0 mL를 0.10 M NaOH로 적정할 때 당량점의 pH는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 7보다 작다</div>
+        <div class="opt wrong" data-step="1">㉡ 정확히 7이다</div>
+        <div class="opt right" data-step="1">㉢ 7보다 크다</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 어떤 약산 적정에서 반당량점의 pH가 3.8이었다. 이 산의 pKa는?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 3.8</div>
+        <div class="opt wrong" data-step="2">㉡ 7.6</div>
+        <div class="opt wrong" data-step="2">㉢ 1.9</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉢. 짝염기 CH₃COO⁻ 때문입니다.</p>
+    <p data-at="2">2번은 ㉠. 반당량점의 pH가 곧 pKa입니다.</p>
+  </aside>
+</section>
+
+<!-- 17 교실에서 해 보기 · 다음 시간 -->
+<section class="slide dark" id="a2-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>식초의 적정 곡선 그리기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 실험</h3><p>묽힌 식초 25.0 mL에 0.10 M NaOH를 1 mL씩(당량점 근처는 0.2 mL씩) 넣으며 pH 미터로 재어 적정 곡선을 그리고, 당량점에서 식초 속 아세트산의 농도를, 반당량점에서 pKa를 구해 보자.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 03 염의 가수 분해</h3><p>약산-강염기 적정의 당량점은 왜 염기성일까요? 염이 물과 반응하는 과정을 Ka, Kb로 설명합니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>보안경과 장갑을 갖추게 하고, NaOH 수용액이 피부에 닿지 않게 주의시킵니다. 측정한 pKa가 4.74와 다른 까닭(온도, 식초 속 다른 성분, 측정 오차)도 토의하게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

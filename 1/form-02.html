@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>형성평가 · 중화 적정 곡선 (화학 반응의 세계 Ⅰ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<script>
+/* 형성평가 — 화학 반응의 세계 Ⅰ 02 중화 적정 곡선. 값은 칠판 강의 화면(board-02.html)에 맞춘다. ref = 칠판 장면 번호 */
+window.FORMATIVE = {
+  subject: "화학 반응의 세계", unit: "Ⅰ 산 염기 평형", part: "02 중화 적정 곡선",
+  std: ["12반응01-03"], board: "board-02.html", sheet: "sheet-02.html", time: "10분",
+  items: [
+    { lv: "기본", type: "short", ref: 4,
+      q: "중화 적정에서 산의 H⁺ 양과 넣은 염기의 OH⁻ 양이 같아져 정확히 중화된 점을 무엇이라고 할까요?",
+      a: ["당량점"], why: "당량점에서는 nMV = n′M′V′ 관계가 성립하고, 그 근처에서 pH가 급격히 변합니다." },
+    { lv: "기본", type: "mc", ref: 5,
+      q: "0.10 M HCl 25.0 mL를 0.10 M NaOH로 적정할 때에 대한 설명으로 옳은 것은?",
+      opts: ["당량점의 pH는 8.7이다", "당량점은 NaOH 50.0 mL를 넣었을 때이다", "당량점 근처에서 pH가 급격히 변한다", "처음부터 pH가 일정하게 증가한다"],
+      a: 2, why: "강산-강염기 적정의 당량점은 25.0 mL, pH 7이며 당량점 근처 0.2 mL 사이에 pH가 3.7에서 10.3으로 급변합니다." },
+    { lv: "기본", type: "mc", ref: 9,
+      q: "약산 HA를 NaOH로 적정할 때 반당량점에서 성립하는 것은?",
+      opts: ["[HA] = [A⁻], pH = pKa", "[HA] = 0, pH = 7", "[A⁻] = 0, pH = pKa", "[H₃O⁺] = [OH⁻]"],
+      a: 0, why: "당량의 절반을 넣으면 남은 HA와 생긴 A⁻의 농도가 같으므로 Ka = [H₃O⁺], 곧 pH = pKa입니다." },
+    { lv: "발전", type: "mc", ref: 7,
+      q: "같은 농도·같은 부피의 HCl과 CH₃COOH를 같은 NaOH 수용액으로 각각 적정하였다. 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+      box: "ㄱ. 당량점까지 넣은 NaOH의 부피는 같다.<br>ㄴ. 당량점의 pH는 CH₃COOH 쪽이 더 크다.<br>ㄷ. 처음 pH는 CH₃COOH 쪽이 더 작다.",
+      opts: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      a: 2, why: "산의 양이 같으므로 당량점 부피가 같고(ㄱ ○), 짝염기 CH₃COO⁻ 때문에 아세트산 쪽 당량점이 염기성입니다(ㄴ ○). 약산은 일부만 이온화하므로 처음 pH가 더 큽니다(ㄷ ×)." },
+    { lv: "발전", type: "mc", ref: 11,
+      q: "약산을 강염기로 적정하는 실험에서 당량점의 pH가 약 8.7일 때 가장 알맞은 지시약은? (변색 범위: 메틸 오렌지 3.1~4.4, 메틸 레드 4.4~6.2, 브로모티몰 블루 6.0~7.6, 페놀프탈레인 8.2~10.0)",
+      opts: ["메틸 오렌지", "메틸 레드", "브로모티몰 블루", "페놀프탈레인"],
+      a: 3, why: "변색 범위가 당량점 근처의 pH 급변 구간(약 7 ~ 10) 안에 드는 페놀프탈레인이 알맞습니다." },
+    { lv: "발전", type: "short", ref: 13,
+      q: "농도를 모르는 일양성자 약산 25.0 mL를 0.20 M NaOH로 적정했더니 당량점까지 15.0 mL가 들었다. 이 산의 몰 농도는 몇 M일까요? (숫자만)",
+      a: ["0.12", "0.120"], why: "0.20 M × 15.0 mL = M × 25.0 mL이므로 M = 0.12 M입니다." },
+    { lv: "심화", type: "essay", ref: 10,
+      q: "모르는 약산을 NaOH로 적정한 곡선에서 당량점이 30.0 mL, 15.0 mL를 넣었을 때의 pH가 4.2였다. 이 산의 Ka를 구하는 방법을 반당량점의 뜻과 함께 설명하고, 아세트산(pKa 4.74)과 세기를 비교하세요.",
+      model: "15.0 mL는 당량점 30.0 mL의 절반이므로 반당량점이다. 반당량점에서는 [HA] = [A⁻]이므로 Ka = [H₃O⁺], 곧 pH = pKa = 4.2이고 Ka = 10⁻⁴·² ≈ 6.3 × 10⁻⁵이다. pKa가 아세트산(4.74)보다 작아 Ka가 더 크므로 이 산은 아세트산보다 강한 산이다.",
+      rubric: ["15.0 mL가 반당량점이고 [HA] = [A⁻]임을 설명했다", "pH = pKa = 4.2에서 Ka = 10⁻⁴·²(약 6.3 × 10⁻⁵)를 구했다", "pKa가 더 작으므로 아세트산보다 강한 산이라고 비교했다"] }
+  ]
+};
+</script>
+<script src="../assets/formative.js"></script>
+</body>
+</html>
