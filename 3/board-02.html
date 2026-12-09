@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 탄소 화합물의 반응 (화학 반응의 세계 Ⅲ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  table.tb { border-collapse: collapse; font-size: 28px; width: 100%; }
+  table.tb td, table.tb th { border: 2px solid var(--line); padding: 12px 18px; text-align: center; line-height: 1.4; }
+  table.tb th { background: var(--soft); }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #c2-quiz .opt, #c2-check .opt { font-size: 27px; padding: 14px 22px; }
+  #c2-quiz .opt { font-size: 24px; }
+  .eq { font-size: 34px; font-weight: 900; text-align: center; margin: 6px 0 14px; }
+  .fg { color: #c92a2a; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="c2-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="작용기 카드 세 장이 화살표로 이어져 다른 작용기로 바뀌는 모식도">
+      <defs><marker id="c2-a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ffd43b"/></marker></defs>
+      <g font-size="44" font-weight="900" text-anchor="middle">
+        <rect x="400" y="160" width="200" height="140" rx="20" fill="#1c2333" stroke="#74c0fc" stroke-width="6"/><text x="500" y="248" fill="#74c0fc">−OH</text>
+        <rect x="700" y="160" width="200" height="140" rx="20" fill="#1c2333" stroke="#ffd43b" stroke-width="6"/><text x="800" y="248" fill="#ffd43b">−CHO</text>
+        <rect x="1000" y="160" width="200" height="140" rx="20" fill="#1c2333" stroke="#ff8787" stroke-width="6"/><text x="1100" y="248" fill="#ff8787">−COOH</text>
+      </g>
+      <g stroke="#ffd43b" stroke-width="7"><line x1="610" y1="230" x2="690" y2="230" marker-end="url(#c2-a0)"/><line x1="910" y1="230" x2="990" y2="230" marker-end="url(#c2-a0)"/></g>
+      <text x="1590" y="510" font-size="18" fill="#c9d4ee" text-anchor="end">⚠ 단순하게 그린 모식도</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 반응의 세계 · Ⅲ 탄소 화합물과 반응 · 02</p>
+    <h1>탄소 화합물의 반응</h1>
+    <p class="sub" data-step="1">반응이 일어나면 작용기가 바뀐다</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에 작용기에 따라 탄소 화합물을 분류했습니다. 오늘은 반응이 일어날 때 그 작용기가 어떻게 바뀌는지 봅니다. 학습지 빈칸 번호가 화면 번호와 같아요.</p>
+    <p data-at="1">지난 시간 마지막 질문, 과일 향의 정체를 오늘 확인한다고 말합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 · 첫 추리 -->
+<section class="slide soft" id="c2-hook" data-title="첫 추리 — 과일 향이 날 때 물은" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>아세트산과 에탄올에서 과일 향이 날 때, 물은?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>아세트산과 에탄올을 섞고 진한 황산을 몇 방울 넣어 따뜻하게 데우면 식초 냄새 대신 달콤한 과일 향이 난다.</p>
+      <p class="mt">이때 물은 어떤 역할을 할까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 물이 더해져야 반응한다</div>
+        <div class="opt">㉡ 물이 생겨 빠져나온다</div>
+        <div class="opt">㉢ 물과는 아무 상관이 없다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>진한 황산은 반응을 빠르게 하는 촉매로 조금만 넣습니다. 실험은 교사 시범으로만 하고 냄새는 손으로 부채질해 맡는다는 안전 수칙을 짚어 둡니다.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="c2-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>산화 반응</b><span>−OH → −CHO → −COOH</span></div>
+    <div class="card"><b>에스터화</b><span>물이 빠지며 에스터</span></div>
+    <div class="card"><b>가수 분해</b><span>물을 넣어 되돌리기</span></div>
+    <div class="card"><b>첨가 반응</b><span>2중 결합에 붙이기</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~14번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 반응 = 작용기 변화 -->
+<section class="slide" id="c2-idea" data-title="반응은 작용기의 변화" data-part="① 산화 반응">
+  <p class="kicker">① 탄소 화합물의 반응 · 보는 법</p>
+  <h2>뼈대는 그대로, 바뀌는 곳은 작용기</h2>
+  <table class="tb">
+    <tr><th style="width:24%">반응</th><th>반응 전</th><th>반응 후</th></tr>
+    <tr data-step="2"><th>산화</th><td>알코올 <b class="fg">−OH</b></td><td>알데하이드 <b class="fg">−CHO</b> → 카복실산 <b class="fg">−COOH</b></td></tr>
+    <tr data-step="2"><th>에스터화</th><td>카복실산 <b class="fg">−COOH</b> + 알코올 <b class="fg">−OH</b></td><td>에스터 <b class="fg">−COO−</b> + 물</td></tr>
+    <tr data-step="2"><th>첨가</th><td>탄소 사이 2중 결합 <b class="fg">C=C</b></td><td>단일 결합 <b class="fg">C−C</b></td></tr>
+  </table>
+  <p class="center mt2" data-step="1">탄소 화합물의 반응은 <b class="blank" data-n="1" data-step="1">작용기</b>가 다른 것으로 바뀌는 것으로 설명할 수 있다</p>
+  <aside class="script">
+    <p>지난 시간에 작용기가 성질을 정한다고 했지요. 그렇다면 성질이 바뀌는 반응은 무엇이 바뀌는 걸까요?</p>
+    <p data-at="1">빈칸 1번, 작용기. 탄소 뼈대는 대개 그대로 두고 작용기가 다른 작용기로 바뀝니다. 반응한 뒤에도 작용기가 그대로라면 성질도 그대로겠지요.</p>
+    <p data-at="2">오늘 볼 세 가지 반응의 지도입니다. 지금은 훑어보기만 하고 하나씩 살펴봅니다.</p>
+  </aside>
+</section>
+
+<!-- 5 에탄올의 산화 -->
+<section class="slide soft" id="c2-ox" data-title="에탄올의 산화" data-part="① 산화 반응">
+  <p class="kicker">① 산화 반응 · 두 단계</p>
+  <h2>에탄올 → 아세트알데하이드 → 아세트산</h2>
+  <svg viewBox="0 0 1400 280" width="1400" height="280" aria-label="에탄올이 산화되어 아세트알데하이드가 되고, 아세트알데하이드가 다시 산화되어 아세트산이 된다. 작용기를 가진 탄소의 산화수는 −1, +1, +3 으로 증가한다">
+    <defs><marker id="c2-a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c92a2a"/></marker></defs>
+    <g font-size="30" font-weight="900" text-anchor="middle">
+      <rect x="60" y="60" width="320" height="120" rx="18" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="220" y="110" fill="#1864ab">에탄올</text><text x="220" y="154" fill="#161b28">CH₃CH₂<tspan fill="#c92a2a">OH</tspan></text>
+      <g data-step="1"><rect x="540" y="60" width="320" height="120" rx="18" fill="#fff3bf" stroke="#f08c00" stroke-width="4"/><text x="700" y="110" fill="#e67700" font-size="26">아세트알데하이드</text><text x="700" y="154" fill="#161b28">CH₃<tspan fill="#c92a2a">CHO</tspan></text></g>
+      <g data-step="2"><rect x="1020" y="60" width="320" height="120" rx="18" fill="#ffe3e3" stroke="#f03e3e" stroke-width="4"/><text x="1180" y="110" fill="#c92a2a">아세트산</text><text x="1180" y="154" fill="#161b28">CH₃<tspan fill="#c92a2a">COOH</tspan></text></g>
+    </g>
+    <g data-step="1"><line x1="390" y1="120" x2="530" y2="120" stroke="#c92a2a" stroke-width="6" marker-end="url(#c2-a1)"/><text x="460" y="104" font-size="24" font-weight="900" fill="#c92a2a" text-anchor="middle">산화</text></g>
+    <g data-step="2"><line x1="870" y1="120" x2="1010" y2="120" stroke="#c92a2a" stroke-width="6" marker-end="url(#c2-a1)"/><text x="940" y="104" font-size="24" font-weight="900" fill="#c92a2a" text-anchor="middle">산화</text></g>
+    <g data-step="3" font-size="24" font-weight="900" fill="#495057" text-anchor="middle"><text x="220" y="222">작용기 탄소의 산화수 −1</text><text x="700" y="222">+1</text><text x="1180" y="222">+3</text></g>
+    <text x="1395" y="274" font-size="18" fill="#7b8598" text-anchor="end">⚠ 시성식으로 나타낸 반응 흐름</text>
+  </svg>
+  <p class="center"><span data-step="1">−OH 가 −CHO 로 : <b class="blank" data-n="2" data-step="1">아세트알데하이드</b></span><span data-step="2"> · −CHO 가 −COOH 로 : <b class="blank" data-n="3" data-step="2">아세트산</b></span><span data-step="3"> · 산화수 증가 = <b class="blank" data-n="4" data-step="3">산화</b></span></p>
+  <aside class="script">
+    <p>에탄올에 산화제를 작용시키면 두 단계로 바뀝니다.</p>
+    <p data-at="1">빈칸 2번, 아세트알데하이드. 하이드록시기가 −CHO 로 바뀌어 알데하이드가 됩니다.</p>
+    <p data-at="2">빈칸 3번, 아세트산. 한 번 더 산화되면 −CHO 가 카복실기로 바뀌어 카복실산이 돼요.</p>
+    <p data-at="3">빈칸 4번, 산화. Ⅱ 단원에서 배운 산화수로 확인해 봅시다. 작용기가 붙은 탄소의 산화수가 −1, +1, +3 으로 올라가니 산화가 맞습니다. 탄소 화합물의 반응도 산화 · 환원으로 설명돼요.</p>
+  </aside>
+</section>
+
+<!-- 6 생활 속 에탄올의 산화 -->
+<section class="slide" id="c2-life" data-title="생활 속 에탄올의 산화" data-part="① 산화 반응">
+  <p class="kicker">① 산화 반응 · 몸속과 부엌에서</p>
+  <h2>술이 깨는 과정, 포도주가 시어지는 과정</h2>
+  <div class="cols">
+    <div class="card" data-step="1">
+      <h3>우리 몸 (간)</h3>
+      <p>마신 에탄올은 주로 간에서 효소의 작용으로 아세트알데하이드를 거쳐 아세트산으로 산화된다.</p>
+      <p class="mt small">아세트알데하이드는 얼굴이 붉어지고 머리가 아픈 숙취의 원인 물질로 꼽힌다</p>
+    </div>
+    <div class="card" data-step="2">
+      <h3>부엌</h3>
+      <p>포도주나 막걸리를 공기 중에 오래 두면 초산균이 에탄올을 아세트산으로 산화시켜 신맛이 난다.</p>
+      <p class="mt small">과일 식초를 만드는 원리</p>
+    </div>
+  </div>
+  <p class="center mt2" data-step="2">에탄올이 산화되어 생긴 아세트산 → <b class="blank" data-n="5" data-step="2">식초</b></p>
+  <aside class="script">
+    <p>에탄올의 산화는 생활 가까이에서도 일어납니다.</p>
+    <p data-at="1">몸속에서는 간이 효소로 에탄올을 산화시킵니다. 중간에 생기는 아세트알데하이드가 숙취의 원인 물질로 꼽혀요. 청소년 음주가 해로운 까닭과도 연결할 수 있습니다.</p>
+    <p data-at="2">빈칸 5번, 식초. 술을 공기 중에 두면 초산균이 에탄올을 아세트산으로 바꿉니다. 식초를 만드는 오래된 방법이에요.</p>
+  </aside>
+</section>
+
+<!-- 7 에스터화 -->
+<section class="slide soft" id="c2-ester" data-title="에스터화 반응" data-part="② 에스터화와 가수 분해">
+  <p class="kicker">② 에스터화와 가수 분해 · 첫 추리의 답</p>
+  <h2>카복실산 + 알코올 → 에스터 + 물</h2>
+  <p class="eq">CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O</p>
+  <table class="tb">
+    <tr><th>아세트산</th><th>에탄올</th><th>아세트산 에틸</th><th>물</th></tr>
+    <tr><td>카복실산 (식초 냄새)</td><td>알코올</td><td data-step="1">에스터 (과일 향)</td><td data-step="2" style="color:#c92a2a;font-weight:900">빠져나온다</td></tr>
+  </table>
+  <p class="center mt2"><span data-step="1">카복실산과 알코올이 반응해 에스터가 생기는 <b class="blank" data-n="6" data-step="1">에스터화</b> 반응</span><span data-step="2"> · 이때 <b class="blank" data-n="7" data-step="2">물</b>이 빠진다</span><span data-step="3"> · 첫 추리의 답은 <b>㉡</b></span></p>
+  <aside class="script">
+    <p>도입의 반응식입니다. 진한 황산은 촉매라 식에 쓰지 않아요.</p>
+    <p data-at="1">빈칸 6번, 에스터화. 카복실산과 알코올이 반응해 에스터가 생깁니다. 아세트산 에틸에서 과일 향이 나요.</p>
+    <p data-at="2">빈칸 7번, 물. 반응하면서 물 분자 하나가 빠져나옵니다.</p>
+    <p data-at="3">그래서 첫 추리의 답은 ㉡입니다. 물이 더해지는 것이 아니라 빠지는 반응이에요. 물이 더해지는 반응은 잠시 뒤에 나오는 가수 분해입니다.</p>
+  </aside>
+</section>
+
+<!-- 8 물이 빠지는 자리 -->
+<section class="slide" id="c2-water" data-title="물이 빠지는 자리" data-part="② 에스터화와 가수 분해">
+  <p class="kicker">② 에스터화와 가수 분해 · 어디서 물이 나올까</p>
+  <h2>−OH 와 H 가 만나 물로 빠지고, 둘이 이어진다</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="아세트산의 카복실기에서 OH가, 에탄올의 하이드록시기에서 H가 떨어져 물이 되고, 남은 두 부분이 이어져 에스터 결합을 가진 아세트산 에틸이 된다">
+    <defs><marker id="c2-a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g font-size="34" font-weight="900" fill="#161b28">
+      <text x="40" y="110">CH₃−C−</text><text x="220" y="110" fill="#c92a2a">OH</text>
+      <text x="150" y="52">O</text><line x1="152" y1="62" x2="152" y2="80" stroke="#161b28" stroke-width="3"/><line x1="166" y1="62" x2="166" y2="80" stroke="#161b28" stroke-width="3"/>
+      <text x="310" y="110">+</text>
+      <text x="360" y="110" fill="#c92a2a">H</text><text x="390" y="110">−O−C₂H₅</text>
+    </g>
+    <rect x="210" y="70" width="210" height="56" rx="12" fill="none" stroke="#c92a2a" stroke-width="4" stroke-dasharray="10 6" data-step="1"/>
+    <text x="315" y="160" font-size="24" font-weight="900" fill="#c92a2a" text-anchor="middle" data-step="1">→ H₂O 로 빠진다</text>
+    <line x1="620" y1="100" x2="720" y2="100" stroke="#161b28" stroke-width="5" marker-end="url(#c2-a2)"/>
+    <g data-step="2" font-size="34" font-weight="900" fill="#161b28">
+      <text x="760" y="110">CH₃−</text><text x="856" y="110">C</text><text x="856" y="52">O</text><line x1="862" y1="62" x2="862" y2="80" stroke="#161b28" stroke-width="3"/><line x1="876" y1="62" x2="876" y2="80" stroke="#161b28" stroke-width="3"/>
+      <text x="886" y="110" fill="#c92a2a">−O−</text><text x="1000" y="110">C₂H₅</text><text x="1130" y="110">+ H₂O</text>
+      <rect x="842" y="24" width="144" height="104" rx="12" fill="none" stroke="#c92a2a" stroke-width="4"/>
+      <text x="914" y="168" font-size="24" fill="#c92a2a" text-anchor="middle">에스터 결합 −COO−</text>
+    </g>
+    <text x="1395" y="254" font-size="18" fill="#7b8598" text-anchor="end">⚠ 물이 빠지는 자리만 단순하게 나타낸 그림</text>
+  </svg>
+  <p class="center"><span data-step="2">두 분자를 잇는 새 작용기 <b class="blank" data-n="8" data-step="2">에스터 결합</b>(−COO−)</span><span data-step="3"> · 반응 뒤에는 −COOH 와 −OH 가 사라진다</span></p>
+  <aside class="script">
+    <p>물 분자는 어디에서 나올까요? 카복실산 쪽에서 −OH 가, 알코올 쪽에서 −OH 의 H 가 떨어진다고 알려져 있습니다.</p>
+    <p data-at="1">빨간 점선 안의 OH 와 H 가 만나 물이 되어 빠져나갑니다.</p>
+    <p data-at="2">빈칸 8번, 에스터 결합. 남은 두 부분이 산소를 사이에 두고 이어져 −COO− 를 가진 에스터가 됩니다.</p>
+    <p data-at="3">반응 전의 카복실기와 하이드록시기는 사라지고 새 작용기가 생겼어요. 작용기가 그대로라는 생각은 틀립니다. 이렇게 작은 분자가 빠지면서 둘이 이어지는 방식은 다음 시간 고분자에서 다시 나와요.</p>
+  </aside>
+</section>
+
+<!-- 9 가수 분해 -->
+<section class="slide soft" id="c2-hydro" data-title="가수 분해" data-part="② 에스터화와 가수 분해">
+  <p class="kicker">② 에스터화와 가수 분해 · 물을 넣어 되돌리기</p>
+  <h2>에스터 + 물 → 카복실산 + 알코올</h2>
+  <p class="eq">CH₃COOC₂H₅ + H₂O ⇌ CH₃COOH + C₂H₅OH</p>
+  <div class="cols">
+    <div class="card" data-step="1"><h3>방향만 반대</h3><p>에스터화 반응의 역반응으로, 물 분자가 에스터 결합을 끊으며 첨가된다.</p></div>
+    <div class="card" data-step="3"><h3>생활 속 예</h3><p>기름(지방)을 수산화 나트륨으로 가수 분해하면 비누가 생긴다. 이를 비누화라고 한다.</p></div>
+  </div>
+  <p class="center mt2"><span data-step="1">물과 반응해 분해되는 <b class="blank" data-n="9" data-step="1">가수 분해</b></span><span data-step="2"> · 에스터는 다시 <b class="blank" data-n="10" data-step="2">카복실산</b>과 알코올로</span></p>
+  <aside class="script">
+    <p>에스터화 반응식의 화살표가 양쪽 방향이었지요. 거꾸로도 일어난다는 뜻입니다.</p>
+    <p data-at="1">빈칸 9번, 가수 분해. 물을 더해 나눈다는 뜻이에요. 물 분자가 에스터 결합을 끊습니다.</p>
+    <p data-at="2">빈칸 10번, 카복실산. 에스터는 다시 카복실산과 알코올로 돌아갑니다. 물이 더해지는 반응은 에스터화가 아니라 이쪽이에요.</p>
+    <p data-at="3">기름도 에스터의 한 종류인데, 수산화 나트륨으로 가수 분해하면 비누가 됩니다. 옛날 잿물로 비누를 만들던 원리예요.</p>
+  </aside>
+</section>
+
+<!-- 10 첨가 반응 -->
+<section class="slide" id="c2-add" data-title="첨가 반응" data-part="③ 첨가 반응">
+  <p class="kicker">③ 첨가 반응 · 2중 결합이 열린다</p>
+  <h2>에텐에 수소를 붙이면 에테인</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="에텐 분자의 탄소 사이 2중 결합 가운데 하나가 끊어지면서 수소 분자의 수소 원자 두 개가 양쪽 탄소에 하나씩 붙어 단일 결합만 가진 에테인이 된다">
+    <defs><marker id="c2-a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g stroke="#495057" stroke-width="5">
+      <line x1="150" y1="122" x2="250" y2="122"/><line x1="150" y1="138" x2="250" y2="138"/>
+      <line x1="140" y1="130" x2="90" y2="80"/><line x1="140" y1="130" x2="90" y2="180"/><line x1="260" y1="130" x2="310" y2="80"/><line x1="260" y1="130" x2="310" y2="180"/>
+      <line x1="440" y1="130" x2="520" y2="130"/>
+      <line x1="840" y1="130" x2="960" y2="130"/>
+      <line x1="830" y1="130" x2="780" y2="70"/><line x1="830" y1="130" x2="780" y2="190"/>
+      <line x1="970" y1="130" x2="1020" y2="70"/><line x1="970" y1="130" x2="1020" y2="190"/>
+    </g>
+    <g data-step="1" stroke="#e67700" stroke-width="5"><line x1="830" y1="130" x2="830" y2="60"/><line x1="970" y1="130" x2="970" y2="60"/></g>
+    <g fill="#495057"><circle cx="140" cy="130" r="26"/><circle cx="260" cy="130" r="26"/><circle cx="830" cy="130" r="26"/><circle cx="970" cy="130" r="26"/></g>
+    <g fill="#fff" stroke="#868e96" stroke-width="4"><circle cx="85" cy="75" r="18"/><circle cx="85" cy="185" r="18"/><circle cx="315" cy="75" r="18"/><circle cx="315" cy="185" r="18"/>
+      <circle cx="775" cy="65" r="18"/><circle cx="775" cy="195" r="18"/><circle cx="1025" cy="65" r="18"/><circle cx="1025" cy="195" r="18"/></g>
+    <g fill="#ffe8cc" stroke="#e67700" stroke-width="4"><circle cx="430" cy="130" r="18"/><circle cx="530" cy="130" r="18"/><circle cx="830" cy="52" r="18" data-step="1"/><circle cx="970" cy="52" r="18" data-step="1"/></g>
+    <text x="370" y="142" font-size="40" font-weight="900" fill="#161b28" text-anchor="middle">+</text>
+    <line x1="610" y1="130" x2="700" y2="130" stroke="#161b28" stroke-width="5" marker-end="url(#c2-a3)"/>
+    <g font-size="26" font-weight="900" text-anchor="middle"><text x="200" y="240" fill="#161b28">에텐 C₂H₄ (C=C)</text><text x="480" y="240" fill="#e67700">수소 H₂</text><text x="900" y="240" fill="#161b28">에테인 C₂H₆ (C−C)</text></g>
+    <text x="1395" y="254" font-size="18" fill="#7b8598" text-anchor="end">⚠ 평면에 단순하게 그린 모형</text>
+  </svg>
+  <p class="center"><span data-step="1">2중 결합에 원자가 붙는 <b class="blank" data-n="11" data-step="1">첨가</b> 반응</span><span data-step="2"> · C=C 가 <b class="blank" data-n="12" data-step="2">단일 결합</b> C−C 로 바뀐다</span></p>
+  <aside class="script">
+    <p>에텐은 탄소 사이에 2중 결합이 있습니다. 회색이 탄소, 흰색이 원래 있던 수소, 주황색이 새로 들어오는 수소예요.</p>
+    <p data-at="1">빈칸 11번, 첨가. 2중 결합 가운데 하나가 끊어지면서 수소 원자가 양쪽 탄소에 하나씩 붙습니다. 니켈이나 백금 같은 촉매가 필요해요. 붙기만 하고 떨어져 나가는 것이 없다는 점이 에스터화와 다릅니다.</p>
+    <p data-at="2">빈칸 12번, 단일 결합. 반응 뒤에는 C=C 가 사라지고 단일 결합만 남은 에테인이 됩니다.</p>
+  </aside>
+</section>
+
+<!-- 11 첨가 반응의 쓰임 -->
+<section class="slide soft" id="c2-addlife" data-title="첨가 반응의 쓰임" data-part="③ 첨가 반응">
+  <p class="kicker">③ 첨가 반응 · 확인하고 쓰기</p>
+  <h2>2중 결합을 찾아내고, 기름을 굳힌다</h2>
+  <div class="cols">
+    <div class="card" data-step="1">
+      <h3>2중 결합 확인</h3>
+      <p>적갈색 브로민수에 에텐을 통과시키면 브로민이 2중 결합에 첨가되어 색이 사라진다.</p>
+      <p class="mt" style="font-weight:900">CH₂=CH₂ + Br₂ → CH₂BrCH₂Br</p>
+    </div>
+    <div class="card" data-step="2">
+      <h3>마가린 만들기</h3>
+      <p>2중 결합이 많은 액체 식물성 기름에 수소를 첨가하면 고체에 가까운 기름(경화유)이 된다.</p>
+      <p class="mt small">마가린, 쇼트닝을 만드는 원리</p>
+    </div>
+  </div>
+  <p class="center mt2"><span data-step="1">색이 사라지면 2중 결합이 있다 : <b class="blank" data-n="13" data-step="1">브로민</b> 첨가</span><span data-step="2"> · 식물성 기름에 <b class="blank" data-n="14" data-step="2">수소</b> 첨가</span></p>
+  <aside class="script">
+    <p>첨가 반응은 확인 실험과 식품 산업에 모두 쓰입니다.</p>
+    <p data-at="1">빈칸 13번, 브로민. 브로민이 2중 결합에 첨가되면 적갈색이 사라집니다. 그래서 브로민수는 2중 결합이 있는지 알아보는 데 쓰여요. 에테인을 넣으면 색이 그대로입니다.</p>
+    <p data-at="2">빈칸 14번, 수소. 액체인 식물성 기름에 수소를 첨가하면 굳어서 마가린 같은 고체 지방이 됩니다. 이 과정에서 생길 수 있는 트랜스 지방 이야기는 04 시간의 과학 · 기술 · 사회와 이어 볼 수 있어요.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="c2-check" data-title="확인 — 에스터화" data-part="정리">
+  <p class="kicker">확인</p>
+  <h2>아세트산 + 에탄올의 반응에 대한 설명으로 옳은 것은?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 물이 첨가되어 에스터가 생긴다</div>
+      <div class="opt right" data-step="1">㉡ 물이 빠지며 에스터 결합(−COO−)이 생긴다</div>
+      <div class="opt wrong" data-step="1">㉢ 반응 뒤에도 카복실기와 하이드록시기는 그대로이다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 해요. 오늘의 두 오개념을 그대로 보기로 넣었습니다.</p>
+    <p data-at="1">㉡입니다. 물은 빠지고, 두 작용기는 사라지며 에스터 결합이 새로 생겨요. 물이 첨가되는 것은 가수 분해입니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="c2-summary" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>작용기가 바뀌는 세 가지 반응</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>산화</b>: 에탄올(−OH) → 아세트알데하이드(−CHO) → 아세트산(−COOH)</li>
+    <li data-k="2" data-step="2"><b>에스터화</b>: 카복실산 + 알코올 → 에스터(−COO−) + 물 (물이 빠진다)</li>
+    <li data-k="3" data-step="3"><b>가수 분해</b>: 에스터 + 물 → 카복실산 + 알코올 (물이 더해진다)</li>
+    <li data-k="4" data-step="4"><b>첨가</b>: C=C 에 H₂ · Br₂ 등이 붙어 C−C (에텐 → 에테인)</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">각 반응에서 사라진 작용기와 새로 생긴 작용기를 짝과 말로 확인하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="c2-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 에탄올이 산화되는 차례는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 에탄올 → 아세트산 → 아세트알데하이드</div>
+        <div class="opt right" data-step="1">㉡ 에탄올 → 아세트알데하이드 → 아세트산</div>
+        <div class="opt wrong" data-step="1">㉢ 에탄올 → 에텐 → 에테인</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 에텐(C₂H₄)에 수소를 첨가하면?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 에테인</div>
+        <div class="opt wrong" data-step="2">㉡ 에탄올</div>
+        <div class="opt wrong" data-step="2">㉢ 아세트산</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. 알데하이드를 거쳐 카복실산이 됩니다.</p>
+    <p data-at="2">2번은 ㉠. 2중 결합에 수소가 붙어 C₂H₆ 에테인이 됩니다.</p>
+  </aside>
+</section>
+
+<!-- 15 교실 활동·다음 시간 -->
+<section class="slide dark" id="c2-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>반응 카드 짝 맞추기</h2>
+  <div class="cols">
+    <div class="card"><h3>짝 활동 · 생각해 볼 질문</h3><p>반응물 카드와 생성물 카드를 짝지어 반응의 종류(산화 · 에스터화 · 가수 분해 · 첨가)를 붙이고, 사라진 작용기와 새로 생긴 작용기에 동그라미를 쳐 보세요. 비누는 왜 기름때를 지울 수 있을까요?</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · Ⅲ 03 고분자</h3><p>에텐 분자 수천 개의 2중 결합을 차례로 열어 이으면 무엇이 될까요? 페트병과 나일론은 어떻게 만들어질까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>카드는 오늘 반응식을 잘라 만든 것을 씁니다. 비누 질문은 비누화와 이어지며, 다음 시간 첨가 중합 · 축합 중합의 예고가 됩니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
