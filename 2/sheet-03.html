@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 전기 분해 (화학 반응의 세계 Ⅱ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-03.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-03.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">화학 반응의 세계 · Ⅱ 산화·환원 반응 · 03 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 전기 분해</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~14)</p>
+
+  <h2>① 전기 분해의 원리</h2>
+  <table>
+    <tr><th style="width:22%"></th><th>화학 전지</th><th>전기 분해</th></tr>
+    <tr><td>반응</td><td>저절로 일어나는(자발적) 산화 · 환원</td><td><b class="blank" data-n="1">비자발적</b>인 산화 · 환원</td></tr>
+    <tr><td>에너지</td><td>화학 에너지 → 전기 에너지</td><td>전기 에너지 → 화학 에너지</td></tr>
+  </table>
+  <ul>
+    <li>전기 에너지를 가해 산화 · 환원 반응을 일으키는 것 : <b class="blank" data-n="2">전기 분해</b></li>
+    <li>전원의 (−)극에 연결된 전극 : 전자가 들어와 양이온 등이 <b class="blank" data-n="3">환원</b>된다.</li>
+    <li>전원의 (+)극에 연결된 전극 : 음이온 등이 전자를 내주고 <b class="blank" data-n="4">산화</b>된다.</li>
+  </ul>
+
+  <h2>② 염화 나트륨의 전기 분해</h2>
+  <ul>
+    <li>용융(녹인) NaCl : (−)극 Na⁺ + e⁻ → Na 로 <b class="blank" data-n="5">나트륨</b>, (+)극 2Cl⁻ → Cl₂ + 2e⁻ 로 <b class="blank" data-n="6">염소 기체</b> &nbsp; [2NaCl(l) → 2Na(l) + Cl₂(g)]</li>
+    <li>NaCl 수용액 : E° 가 더 큰 <b class="blank" data-n="7">물</b>이 Na⁺ 대신 환원된다. (Na⁺/Na −2.71 V, H₂O/H₂ −0.83 V)</li>
+    <li>2H₂O + 2e⁻ → H₂ + 2OH⁻ : (−)극에서 <b class="blank" data-n="8">수소 기체</b>가 생기고, (+)극에서는 염소 기체가 생긴다.</li>
+  </ul>
+  <table>
+    <tr><th style="width:26%"></th><th>용융 NaCl</th><th>NaCl 수용액</th></tr>
+    <tr><td>(−)극 생성물</td><td>Na</td><td>H₂</td></tr>
+    <tr><td>(+)극 생성물</td><td>Cl₂</td><td>Cl₂</td></tr>
+    <tr><td>(−)극 주변</td><td>—</td><td>OH⁻ → <b class="blank" data-n="9">염기성</b> (페놀프탈레인 붉게)</td></tr>
+  </table>
+
+  <h2>③ 산업 속 전기 분해</h2>
+  <ul>
+    <li>알루미늄 : 산화 알루미늄을 빙정석과 함께 녹여 용융 전기 분해, (−)극 Al³⁺ + 3e⁻ → Al. 광석에서 금속을 얻는 것 : <b class="blank" data-n="10">제련</b></li>
+    <li>구리 : 불순한 구리를 (+)극, 순수한 구리판을 (−)극에 연결하고 CuSO₄ 수용액에서 전기 분해 → (−)극에 <b class="blank" data-n="11">순수한 구리</b>가 붙는다. 금속의 순도를 높이는 것 : <b class="blank" data-n="12">정련</b></li>
+    <li>도금할 물체는 <b class="blank" data-n="13">(−)극</b>, 입힐 금속은 (+)극에 연결한다. 금속을 얇게 입히는 것 : <b class="blank" data-n="14">전기 도금</b></li>
+  </ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 전기 분해에서 전원의 (+)극에 연결된 전극에서 일어나는 반응은? <span class="ans">→ ㉠</span><br>
+      ㉠ 산화 &nbsp; ㉡ 환원 &nbsp; ㉢ 아무 반응도 없다</p>
+    <p>2. 숟가락에 은을 도금할 때 숟가락을 연결할 곳은? <span class="ans">→ ㉡</span><br>
+      ㉠ (+)극 &nbsp; ㉡ (−)극 &nbsp; ㉢ 어느 쪽이든 같다</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>염화 나트륨 수용액을 전기 분해하면 (−)극에서 나트륨이 생기지 않는 까닭을 오늘 배운 낱말 두 개 이상을 넣어 한 문장으로 쓰세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-03.html · 화학 반응의 세계 Ⅱ 03</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

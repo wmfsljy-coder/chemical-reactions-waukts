@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>형성평가 · 산과 염기 (화학 반응의 세계 Ⅰ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<script>
+/* 형성평가 — 화학 반응의 세계 Ⅰ 01 산과 염기. 값은 칠판 강의 화면(board-01.html)에 맞춘다. ref = 칠판 장면 번호 */
+window.FORMATIVE = {
+  subject: "화학 반응의 세계", unit: "Ⅰ 산 염기 평형", part: "01 산과 염기",
+  std: ["12반응01-01", "12반응01-02"], board: "board-01.html", sheet: "sheet-01.html", time: "10분",
+  items: [
+    { lv: "기본", type: "mc", ref: 5,
+      q: "HCl + H₂O → Cl⁻ + H₃O⁺ 반응에서 브뢴스테드-라우리 염기로 작용한 것은?",
+      opts: ["HCl", "H₂O", "Cl⁻", "H₃O⁺"],
+      a: 1, why: "H₂O가 HCl에게서 H⁺를 받아 H₃O⁺가 되므로 H₂O가 염기입니다." },
+    { lv: "기본", type: "short", ref: 8,
+      q: "물처럼 반응 상대에 따라 산으로도 염기로도 작용하는 물질을 무엇이라고 할까요?",
+      a: ["양쪽성 물질", "양쪽성물질", "양쪽성"], why: "HCl과는 염기로, NH₃와는 산으로 작용하는 물은 양쪽성 물질입니다. HCO₃⁻도 양쪽성 물질입니다." },
+    { lv: "기본", type: "mc", ref: 7,
+      q: "CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺ 에서 CH₃COOH의 짝염기는?",
+      opts: ["H₂O", "CH₃COO⁻", "H₃O⁺", "OH⁻"],
+      a: 1, why: "산이 H⁺를 내놓고 남은 것이 짝염기이므로 CH₃COOH의 짝염기는 CH₃COO⁻입니다." },
+    { lv: "발전", type: "mc", ref: 12,
+      q: "산과 염기에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+      box: "ㄱ. 화학식에 H가 있는 물질은 모두 브뢴스테드-라우리 산이다.<br>ㄴ. Ka가 클수록 강한 산이다.<br>ㄷ. 강한 산의 짝염기는 약한 염기이다.",
+      opts: ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      a: 3, why: "CH₄, NH₃처럼 H가 있어도 H⁺를 내놓지 않는 물질이 있습니다(ㄱ ×). Ka × Kb = Kw이므로 Ka가 큰 강한 산의 짝염기는 Kb가 작습니다(ㄴ ○, ㄷ ○)." },
+    { lv: "발전", type: "mc", ref: 11,
+      q: "25 ℃에서 산 HX, HY, HZ의 Ka가 각각 1.0 × 10⁻³, 1.0 × 10⁻⁵, 1.0 × 10⁻⁹이다. 같은 농도의 수용액에 대한 설명으로 옳은 것은?",
+      opts: ["HZ 수용액의 pH가 가장 작다", "HX가 가장 약한 산이다", "HY의 짝염기가 세 짝염기 중 가장 강하다", "HX 수용액의 [H₃O⁺]가 가장 크다"],
+      a: 3, why: "Ka가 가장 큰 HX가 가장 강한 산이어서 [H₃O⁺]가 가장 크고 pH가 가장 작습니다. 짝염기는 Ka가 가장 작은 HZ의 짝염기 Z⁻가 가장 강합니다." },
+    { lv: "발전", type: "short", ref: 13,
+      q: "25 ℃에서 Ka = 1.0 × 10⁻⁵ 인 약산 HA의 0.10 M 수용액의 pH는? (√(Ka × C) 근사를 쓰고 숫자만)",
+      a: ["3", "3.0"], why: "[H₃O⁺] ≈ √(1.0 × 10⁻⁵ × 0.10) = √(1.0 × 10⁻⁶) = 1.0 × 10⁻³ M이므로 pH = 3.0입니다." },
+    { lv: "심화", type: "essay", ref: 6,
+      q: "아레니우스 정의로는 암모니아(NH₃)가 염기인 까닭을 설명하기 어렵다. 브뢴스테드-라우리 정의를 써서 암모니아 수용액이 염기성을 띠는 까닭을 반응식과 함께 설명하고, 이 반응에서 짝산-짝염기 쌍 두 개를 쓰세요.",
+      model: "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. NH₃가 물에게서 H⁺를 받으므로 브뢴스테드-라우리 염기이고, 물은 H⁺를 내놓는 산으로 작용한다. 물이 H⁺를 잃고 남은 OH⁻가 생기므로 수용액은 염기성을 띤다. 짝산-짝염기 쌍은 NH₄⁺–NH₃, H₂O–OH⁻이다.",
+      rubric: ["NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ 반응식을 바르게 썼다", "NH₃가 H⁺를 받는 염기, 물이 H⁺를 내놓는 산임을 설명했다", "짝산-짝염기 쌍 NH₄⁺–NH₃, H₂O–OH⁻를 모두 썼다"] }
+  ]
+};
+</script>
+<script src="../assets/formative.js"></script>
+</body>
+</html>

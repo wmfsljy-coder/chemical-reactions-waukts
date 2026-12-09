@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 산과 염기 (화학 반응의 세계 Ⅰ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #a1-quiz .opt, #a1-check .opt { font-size: 27px; padding: 14px 22px; }
+  .slide p.eq { font-size: 44px !important; font-weight: 900; text-align: center; letter-spacing: 1px; margin: 10px 0 6px; }
+  .ac { color: #c92a2a; } .ba { color: #1864ab; }
+  .legend { text-align: center; font-size: 24px; font-weight: 800; color: var(--mute); margin: 0 0 14px; }
+  table.ledger.plain td, table.ledger.plain th { text-align: left; }
+  table.ledger.plain td:first-child { font-weight: 900; width: 26%; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="a1-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="염화 수소 분자가 물 분자에게 양성자를 넘겨 주는 모식도">
+      <defs><marker id="a1-ca" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ffd43b"/></marker></defs>
+      <circle cx="560" cy="300" r="110" fill="#ffc9c9" stroke="#ff8787" stroke-width="6"/>
+      <text x="560" y="320" font-size="56" font-weight="900" fill="#5c0a0a" text-anchor="middle">HCl</text>
+      <circle cx="1040" cy="300" r="110" fill="#a5d8ff" stroke="#74c0fc" stroke-width="6"/>
+      <text x="1040" y="320" font-size="56" font-weight="900" fill="#0b3a66" text-anchor="middle">H₂O</text>
+      <path d="M660 220 C 760 110, 860 110, 950 210" fill="none" stroke="#ffd43b" stroke-width="8" marker-end="url(#a1-ca)"/>
+      <circle cx="805" cy="140" r="26" fill="#ffd43b"/><text x="805" y="150" font-size="26" font-weight="900" fill="#5c3c00" text-anchor="middle">H⁺</text>
+      <text x="1560" y="510" fill="#7b8598" font-size="18" text-anchor="end">⚠ 양성자 이동만 나타낸 모식도</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 반응의 세계 · Ⅰ 산 염기 평형 · 01</p>
+    <h1>산과 염기</h1>
+    <p class="sub" data-step="1">산과 염기는 양성자(H⁺)를 주고받는 짝이다</p>
+  </div>
+  <aside class="script">
+    <p>통합과학과 화학에서 산은 H⁺, 염기는 OH⁻를 내놓는 물질로 배웠습니다. 오늘은 이 정의를 넓혀 봅니다.</p>
+    <p data-at="1">학습지 빈칸 번호가 화면 번호와 같다는 것을 알려 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="a1-hook" data-title="첫 추리 — 암모니아는 왜 염기일까" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>OH가 없는 암모니아(NH₃)는 왜 염기성일까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>“염기는 물에 녹아 OH⁻를 내놓는 물질”이라고 배웠다. 그런데 암모니아 분자 NH₃에는 OH가 없다.</p>
+      <p class="mt">그래도 암모니아수에 페놀프탈레인 용액을 떨어뜨리면 붉게 변한다. OH⁻는 어디에서 왔을까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ NH₃ 속에 OH가 숨어 있다</div>
+        <div class="opt">㉡ NH₃가 물 분자에게서 H⁺를 받아 OH⁻가 남는다</div>
+        <div class="opt">㉢ 암모니아는 사실 산이다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>아레니우스 정의를 다시 떠올리게 한 뒤 질문을 던집니다.</p>
+    <p data-at="1">두세 명에게 까닭을 묻고, 답은 주지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="a1-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 다섯 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(5,1fr)">
+    <div class="card"><b>양성자 (H⁺)</b><span>수소 원자에서 전자가 빠진 것</span></div>
+    <div class="card"><b>브뢴스테드-라우리 산·염기</b><span>H⁺를 주고받는 쪽으로 정한다</span></div>
+    <div class="card"><b>짝산·짝염기</b><span>H⁺ 하나 차이의 짝</span></div>
+    <div class="card"><b>양쪽성 물질</b><span>상대에 따라 산도, 염기도 된다</span></div>
+    <div class="card"><b>이온화 상수 Ka</b><span>산의 세기를 수로 나타낸다</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 다섯 개를 읽어 주기만 합니다. 수소 이온 H⁺는 양성자 하나와 같다는 점만 짚습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 정의 -->
+<section class="slide" id="a1-def" data-title="브뢴스테드-라우리 정의" data-part="① 산과 염기의 정의">
+  <p class="kicker">① 산과 염기의 정의 · 브뢴스테드-라우리</p>
+  <h2>H⁺를 주는 쪽이 산, 받는 쪽이 염기</h2>
+  <div class="cols">
+    <div class="card"><h3>아레니우스 정의</h3><p>산: 물에 녹아 H⁺를 내놓는 물질<br>염기: 물에 녹아 OH⁻를 내놓는 물질<br><span class="small">→ 물에 녹은 경우만, OH⁻가 있는 염기만 설명한다</span></p></div>
+    <div class="card yel"><h3>브뢴스테드-라우리 정의</h3>
+      <p data-step="1"><b class="ac">산</b>: 다른 물질에게 양성자(H⁺)를 <b class="blank" data-n="1" data-step="1">내놓는</b> 물질</p>
+      <p data-step="2"><b class="ba">염기</b>: 다른 물질에게서 양성자(H⁺)를 <b class="blank" data-n="2" data-step="2">받는</b> 물질</p></div>
+  </div>
+  <p class="big center mt2" data-step="3">물이 없어도, OH⁻가 없어도 H⁺가 오가기만 하면 산·염기 반응이다</p>
+  <aside class="script">
+    <p>아레니우스 정의는 물에 녹는 경우, OH⁻를 가진 염기만 다룰 수 있다는 한계가 있습니다.</p>
+    <p data-at="1">빈칸 1번, 내놓는. 산은 양성자를 주는 쪽입니다.</p>
+    <p data-at="2">빈칸 2번, 받는. 염기는 양성자를 받는 쪽입니다.</p>
+    <p data-at="3">예를 들어 기체 HCl과 기체 NH₃가 만나 흰 연기 NH₄Cl이 생기는 반응도 산·염기 반응으로 설명됩니다.</p>
+  </aside>
+</section>
+
+<!-- 5 HCl + H2O -->
+<section class="slide" id="a1-hcl" data-title="염화 수소와 물" data-part="① 산과 염기의 정의">
+  <p class="kicker">① 산과 염기의 정의 · 예 1</p>
+  <h2>HCl이 물에 녹으면 누가 산이고 누가 염기일까?</h2>
+  <p class="eq">HCl + H₂O → Cl⁻ + H₃O⁺</p>
+  <p class="legend" data-step="1"><b class="ac">HCl: 산 (H⁺를 줌)</b> &nbsp;·&nbsp; <b class="ba">H₂O: 염기 (H⁺를 받음)</b></p>
+  <p class="big" data-step="1">HCl은 H⁺를 내놓으므로 산, H₂O는 H⁺를 받으므로 염기</p>
+  <p class="big" data-step="2">H₂O가 H⁺를 받아 생긴 H₃O⁺ → <b class="blank" data-n="3" data-step="2">하이드로늄 이온</b></p>
+  <aside class="script">
+    <p>반응식에서 H가 어디서 어디로 갔는지 손가락으로 따라가게 합니다.</p>
+    <p data-at="1">HCl은 H⁺를 잃어 Cl⁻가 되고, 물은 H⁺를 얻어 H₃O⁺가 됩니다.</p>
+    <p data-at="2">빈칸 3번, 하이드로늄 이온. 수용액의 H⁺는 실제로는 물 분자와 결합한 H₃O⁺로 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 6 NH3 + H2O -->
+<section class="slide" id="a1-nh3" data-title="암모니아와 물" data-part="① 산과 염기의 정의">
+  <p class="kicker">① 산과 염기의 정의 · 예 2 · 첫 추리의 답</p>
+  <h2>암모니아는 물에게서 H⁺를 받는다</h2>
+  <p class="eq">NH₃ + H₂O ⇌ NH₄⁺ + OH⁻</p>
+  <p class="legend" data-step="1"><b class="ba">NH₃: 염기 (H⁺를 받음)</b> &nbsp;·&nbsp; <b class="ac">H₂O: 산 (H⁺를 줌)</b></p>
+  <p class="big" data-step="1">이 반응에서 H₂O는 NH₃에게 H⁺를 내놓으므로 <b class="blank" data-n="4" data-step="1">산</b>으로 작용한다</p>
+  <p class="big" data-step="2">물이 H⁺를 잃고 남은 것이 OH⁻ → 첫 추리의 답은 ㉡</p>
+  <aside class="script">
+    <p>이번에는 물의 역할을 봅니다. 앞 장에서 물은 염기였습니다.</p>
+    <p data-at="1">빈칸 4번, 산. 같은 물이 여기서는 H⁺를 내놓습니다.</p>
+    <p data-at="2">NH₃에 OH가 없어도 물에서 H⁺를 빼앗아 OH⁻가 생기므로 염기성입니다. 답은 ㉡.</p>
+  </aside>
+</section>
+
+<!-- 7 짝산 짝염기 -->
+<section class="slide" id="a1-pair" data-title="짝산과 짝염기" data-part="② 짝산·짝염기와 양쪽성">
+  <p class="kicker">② 짝산·짝염기와 양쪽성 · 짝 찾기</p>
+  <h2>H⁺ 하나 차이로 짝을 이룬다</h2>
+  <svg viewBox="0 0 1400 230" width="1400" height="230" aria-label="아세트산과 물의 반응식에서 아세트산과 아세트산 이온, 물과 하이드로늄 이온을 각각 짝산과 짝염기 쌍으로 묶은 그림">
+    <g font-size="44" font-weight="900" text-anchor="middle">
+      <text x="230" y="110" fill="#c92a2a">CH₃COOH</text><text x="430" y="110" fill="#212529">+</text>
+      <text x="560" y="110" fill="#1864ab">H₂O</text><text x="700" y="110" fill="#212529">⇌</text>
+      <text x="900" y="110" fill="#1864ab">CH₃COO⁻</text><text x="1080" y="110" fill="#212529">+</text>
+      <text x="1220" y="110" fill="#c92a2a">H₃O⁺</text>
+    </g>
+    <g font-size="22" font-weight="800" text-anchor="middle"><text x="230" y="40" fill="#c92a2a">산</text><text x="560" y="40" fill="#1864ab">염기</text><text x="900" y="40" fill="#1864ab">염기</text><text x="1220" y="40" fill="#c92a2a">산</text></g>
+    <g data-step="1"><path d="M230 130 L230 170 L900 170 L900 130" fill="none" stroke="#e03131" stroke-width="5"/><text x="565" y="162" font-size="22" font-weight="900" fill="#e03131" text-anchor="middle">짝산 – 짝염기 쌍 ①</text></g>
+    <g data-step="2"><path d="M560 130 L560 210 L1220 210 L1220 130" fill="none" stroke="#1c7ed6" stroke-width="5"/><text x="890" y="202" font-size="22" font-weight="900" fill="#1c7ed6" text-anchor="middle">짝산 – 짝염기 쌍 ②</text></g>
+  </svg>
+  <p class="big" data-step="1">산(CH₃COOH)이 H⁺를 내놓고 남은 CH₃COO⁻ → 그 산의 <b class="blank" data-n="5" data-step="1">짝염기</b></p>
+  <p class="big" data-step="2">염기(H₂O)가 H⁺를 받아 생긴 H₃O⁺ → 그 염기의 <b class="blank" data-n="6" data-step="2">짝산</b></p>
+  <aside class="script">
+    <p>이 반응은 정반응과 역반응이 모두 일어나는 가역 반응입니다. 역반응에서는 H₃O⁺가 산, CH₃COO⁻가 염기가 됩니다.</p>
+    <p data-at="1">빈칸 5번, 짝염기. 산과 그 짝염기는 H⁺ 하나만 차이 납니다.</p>
+    <p data-at="2">빈칸 6번, 짝산. 그래서 반응 하나에 짝산-짝염기 쌍이 두 개 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 8 양쪽성 물질 -->
+<section class="slide soft" id="a1-amph" data-title="양쪽성 물질" data-part="② 짝산·짝염기와 양쪽성">
+  <p class="kicker">② 짝산·짝염기와 양쪽성 · 물의 두 얼굴</p>
+  <h2>물은 상대에 따라 역할이 바뀐다</h2>
+  <div class="cols">
+    <div class="card"><h3>HCl을 만나면</h3><p class="eq" style="font-size:34px !important">HCl + H₂O → Cl⁻ + H₃O⁺</p><p>물은 H⁺를 받음 → <b class="ba">염기</b></p></div>
+    <div class="card"><h3>NH₃를 만나면</h3><p class="eq" style="font-size:34px !important">NH₃ + H₂O ⇌ NH₄⁺ + OH⁻</p><p>물은 H⁺를 내놓음 → <b class="ac">산</b></p></div>
+  </div>
+  <p class="big center mt2" data-step="1">상대에 따라 산으로도, 염기로도 작용하는 물질 → <b class="blank" data-n="7" data-step="1">양쪽성 물질</b></p>
+  <p class="small center" data-step="2">다른 예: 탄산수소 이온 HCO₃⁻ (H⁺를 내놓으면 CO₃²⁻, 받으면 H₂CO₃)</p>
+  <aside class="script">
+    <p>두 반응을 나란히 놓고 물의 역할을 비교합니다.</p>
+    <p data-at="1">빈칸 7번, 양쪽성 물질.</p>
+    <p data-at="2">HCO₃⁻도 양쪽성 물질입니다. 이 단원 끝의 완충 작용에서 다시 만납니다.</p>
+  </aside>
+</section>
+
+<!-- 9 오개념 -->
+<section class="slide soft" id="a1-myth1" data-title="H가 있으면 모두 산?" data-part="② 짝산·짝염기와 양쪽성">
+  <p class="kicker">② 짝산·짝염기와 양쪽성 · 흔한 착각</p>
+  <h2>“H를 가진 물질은 모두 산이다”?</h2>
+  <div class="cols">
+    <div class="card"><h3>× 착각</h3><p>화학식에 H가 있으면 H⁺를 내놓으니 산이다.</p></div>
+    <div class="card yel" data-step="1"><h3>○ 바른 생각</h3><p>메테인 CH₄, 암모니아 NH₃도 H를 가졌지만 물에 녹아 H⁺를 내놓지 않는다. 산인지 염기인지는 화학식이 아니라 <b class="blank" data-n="8" data-step="1">반응</b>에서 H⁺를 주는지 받는지로 정한다.</p></div>
+  </div>
+  <aside class="script">
+    <p>화학식만 보고 산을 고르는 습관을 짚습니다.</p>
+    <p data-at="1">빈칸 8번, 반응. 같은 물도 반응에 따라 산이 되고 염기가 되었던 것을 떠올리게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 10 강산 약산 -->
+<section class="slide" id="a1-strong" data-title="강산과 약산" data-part="③ 산의 세기">
+  <p class="kicker">③ 산의 세기 · 얼마나 이온화하나</p>
+  <h2>같은 농도라도 이온화하는 정도가 다르다</h2>
+  <svg viewBox="0 0 1400 210" width="1400" height="210" aria-label="같은 농도의 염산은 거의 모두 이온화하고 아세트산은 일부만 이온화하는 것을 막대로 비교한 그림">
+    <g font-size="26" font-weight="900">
+      <text x="20" y="60" fill="#212529">HCl (강산)</text>
+      <rect x="260" y="30" width="900" height="44" rx="10" fill="#ffc9c9"/>
+      <text x="1175" y="62" fill="#c92a2a">거의 100 %</text>
+      <text x="20" y="150" fill="#212529">CH₃COOH (약산)</text>
+      <rect x="260" y="120" width="900" height="44" rx="10" fill="#e9ecef"/>
+      <rect x="260" y="120" width="14" height="44" rx="4" fill="#e03131"/>
+      <text x="290" y="152" font-size="22" fill="#495057">이온화한 것은 일부 (0.10 M에서 약 1 %) · 나머지는 분자 상태</text>
+    </g>
+    <text x="1395" y="200" font-size="18" fill="#7b8598" text-anchor="end">⚠ 같은 농도(0.10 M, 25 ℃)에서 이온화한 비율 비교</text>
+  </svg>
+  <p class="big" data-step="1">물에서 거의 모두 이온화하는 산 → 강산 (HCl, HNO₃ 등)</p>
+  <p class="big" data-step="2">일부만 이온화하여 평형을 이루는 산 → <b class="blank" data-n="9" data-step="2">약산</b> (CH₃COOH, HF 등)</p>
+  <aside class="script">
+    <p>같은 0.10 M이라도 염산과 아세트산은 pH가 크게 다릅니다.</p>
+    <p data-at="1">강산은 거의 전부 이온화하므로 [H₃O⁺]가 산의 농도와 같다고 봅니다.</p>
+    <p data-at="2">빈칸 9번, 약산. 대부분 분자 상태로 남고 일부만 이온화해 화학 평형을 이룹니다.</p>
+  </aside>
+</section>
+
+<!-- 11 Ka -->
+<section class="slide" id="a1-ka" data-title="산 이온화 상수" data-part="③ 산의 세기">
+  <p class="kicker">③ 산의 세기 · 수로 나타내기</p>
+  <h2>약산의 이온화 평형에서 평형 상수를 쓴다</h2>
+  <p class="eq">HA + H₂O ⇌ A⁻ + H₃O⁺ &nbsp;&nbsp; Ka = [A⁻][H₃O⁺] / [HA]</p>
+  <p class="big" data-step="1">Ka: 산이 물에서 이온화하는 반응의 평형 상수 → <b class="blank" data-n="10" data-step="1">산 이온화 상수</b> (온도가 같으면 일정)</p>
+  <p class="big" data-step="2">Ka가 클수록 이온화가 잘 되므로 더 <b class="blank" data-n="11" data-step="2">강한</b> 산이다</p>
+  <table class="ledger plain mt" data-step="3">
+    <tr><th>산 (25 ℃)</th><th>Ka</th><th>세기</th></tr>
+    <tr><td>HF</td><td>10⁻⁴ ~ 10⁻³ 사이</td><td>세다 ↑</td></tr>
+    <tr><td>CH₃COOH</td><td>1.8 × 10⁻⁵</td><td></td></tr>
+    <tr><td>HCN</td><td>10⁻⁹보다 작다</td><td>약하다 ↓</td></tr>
+  </table>
+  <aside class="script">
+    <p>평형 상수 식에서 물은 거의 일정하므로 식에 넣지 않는다는 점을 짚습니다.</p>
+    <p data-at="1">빈칸 10번, 산 이온화 상수. 농도가 아니라 온도에 따라서만 달라집니다.</p>
+    <p data-at="2">빈칸 11번, 강한. Ka가 크다는 것은 평형이 오른쪽으로 치우쳐 있다는 뜻입니다.</p>
+    <p data-at="3">세 산을 Ka 크기 순서로 놓으면 세기 순서가 됩니다. 정확한 값보다 지수의 차이를 보게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 12 짝염기의 세기 -->
+<section class="slide soft" id="a1-myth2" data-title="강한 산의 짝염기도 강할까" data-part="③ 산의 세기">
+  <p class="kicker">③ 산의 세기 · 흔한 착각</p>
+  <h2>“강한 산의 짝염기도 강하다”?</h2>
+  <div class="cols">
+    <div class="card"><h3>× 착각</h3><p>HCl이 강한 산이니 짝염기 Cl⁻도 강한 염기일 것이다.</p></div>
+    <div class="card yel" data-step="1"><h3>○ 바른 생각</h3><p>H⁺를 잘 내놓는 산일수록, 그 짝염기는 H⁺를 다시 받으려는 경향이 작다. 강한 산의 짝염기는 <b class="blank" data-n="12" data-step="1">약한</b> 염기이다.</p></div>
+  </div>
+  <p class="big center mt2" data-step="2">짝산-짝염기 쌍: Ka × Kb = Kw = 1.0 × 10⁻¹⁴ (25 ℃) → Ka가 크면 Kb는 작다</p>
+  <aside class="script">
+    <p>강한 산과 강한 짝염기가 동시에 있을 수 없는 까닭을 물어봅니다.</p>
+    <p data-at="1">빈칸 12번, 약한. Cl⁻는 H⁺를 거의 받지 않습니다.</p>
+    <p data-at="2">짝산의 Ka와 짝염기의 Kb를 곱하면 물의 이온화 상수 Kw가 됩니다. 곱이 일정하니 하나가 크면 다른 하나는 작습니다.</p>
+  </aside>
+</section>
+
+<!-- 13 pH 계산 -->
+<section class="slide" id="a1-ph" data-title="약산 수용액의 pH" data-part="③ 산의 세기">
+  <p class="kicker">③ 산의 세기 · 계산해 보기</p>
+  <h2>0.10 M 아세트산 수용액의 pH는?</h2>
+  <table class="ledger plain">
+    <tr><th>단계</th><th>계산 (25 ℃, Ka = 1.8 × 10⁻⁵)</th></tr>
+    <tr><td>평형에서</td><td>[H₃O⁺] = [CH₃COO⁻] = x, [CH₃COOH] = 0.10 − x</td></tr>
+    <tr data-step="1"><td>근사</td><td>약산은 이온화가 아주 작아 0.10 − x ≈ 0.10 → Ka ≈ x² / C</td></tr>
+    <tr data-step="2"><td>[H₃O⁺]</td><td>x ≈ √(Ka × C) = √(1.8 × 10⁻⁵ × 0.10) = √(1.8 × 10⁻⁶) ≈ 1.3 × 10⁻³ M</td></tr>
+    <tr data-step="3"><td>pH</td><td>pH = −log[H₃O⁺] ≈ <b class="blank" data-n="13" data-step="3">2.9</b> (같은 농도 염산은 pH 1.0)</td></tr>
+  </table>
+  <aside class="script">
+    <p>평형 표를 함께 세웁니다. 처음 0.10 M에서 x만큼 이온화합니다.</p>
+    <p data-at="1">x가 0.10에 비해 아주 작으므로 분모의 x를 무시합니다. 이온화한 비율은 약 1.3 %로 근사가 타당합니다.</p>
+    <p data-at="2">근호 안을 계산하면 1.3 × 10⁻³ M입니다.</p>
+    <p data-at="3">빈칸 13번, 2.9. 계산기로 −log(1.34 × 10⁻³)를 구하게 합니다. 같은 농도라도 강산보다 pH가 2 가까이 큽니다.</p>
+  </aside>
+</section>
+
+<!-- 14 확인 -->
+<section class="slide" id="a1-check" data-title="확인 — 짝 찾기" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻ 에서 짝산-짝염기 쌍으로 옳은 것은?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">㉠ HCO₃⁻ 와 H₂O</div>
+    <div class="opt right" data-step="1">㉡ H₂CO₃ 와 HCO₃⁻</div>
+    <div class="opt wrong" data-step="1">㉢ H₂CO₃ 와 OH⁻</div>
+  </div>
+  <aside class="script">
+    <p>H⁺ 하나 차이인 쌍을 찾게 합니다.</p>
+    <p data-at="1">㉡입니다. HCO₃⁻가 H⁺를 받아 H₂CO₃가 되었으니 H₂CO₃는 짝산, HCO₃⁻는 짝염기입니다. 다른 쌍은 H₂O와 OH⁻입니다.</p>
+  </aside>
+</section>
+
+<!-- 15 정리 -->
+<section class="slide soft" id="a1-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>산과 염기는 양성자(H⁺)를 주고받는 짝이다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">산: H⁺를 <b>내놓는</b> 물질 · 염기: H⁺를 <b>받는</b> 물질 · H₃O⁺ = <b>하이드로늄 이온</b> · NH₃와 만나면 물은 <b>산</b></li>
+    <li data-k="2" data-step="2">산이 H⁺를 잃은 것 = <b>짝염기</b>, 염기가 H⁺를 얻은 것 = <b>짝산</b> · 물, HCO₃⁻ = <b>양쪽성 물질</b> · 역할은 <b>반응</b>으로 정한다</li>
+    <li data-k="3" data-step="3"><b>약산</b>은 일부만 이온화 · Ka = <b>산 이온화 상수</b>, 클수록 <b>강한</b> 산 · 강한 산의 짝염기는 <b>약한</b> 염기 (Ka × Kb = Kw)</li>
+    <li data-k="4" data-step="4">약산의 [H₃O⁺] ≈ √(Ka × C) → 0.10 M 아세트산의 pH ≈ <b>2.9</b></li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 16 문제 -->
+<section class="slide" id="a1-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. HF + NH₃ → F⁻ + NH₄⁺ 에서 브뢴스테드-라우리 염기는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ HF</div>
+        <div class="opt right" data-step="1">㉡ NH₃</div>
+        <div class="opt wrong" data-step="1">㉢ F⁻</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 25 ℃에서 여러 약산 중 Ka가 가장 큰 산은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 같은 농도에서 pH가 가장 작은 약산</div>
+        <div class="opt wrong" data-step="2">㉡ 같은 농도에서 pH가 가장 큰 약산</div>
+        <div class="opt wrong" data-step="2">㉢ 농도가 가장 큰 약산</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. NH₃가 H⁺를 받아 NH₄⁺가 됩니다.</p>
+    <p data-at="2">2번은 ㉠. 같은 농도에서 이온화가 잘 될수록 [H₃O⁺]가 커서 pH가 작습니다. Ka는 농도에 따라 바뀌지 않으므로 ㉢은 틀립니다.</p>
+  </aside>
+</section>
+
+<!-- 17 교실에서 해 보기 · 다음 시간 -->
+<section class="slide dark" id="a1-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>같은 농도, 다른 pH</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 실험</h3><p>0.10 M 염산과 0.10 M 아세트산 수용액의 pH를 pH 측정기로 재고, 오늘 계산한 값과 비교해 보자. 차이가 나는 까닭을 이온화 정도와 Ka로 설명해 보자.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 중화 적정 곡선</h3><p>산에 염기를 조금씩 넣으면 pH는 어떻게 변할까요? 중화점 근처에서는 무슨 일이 일어날까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>보안경과 장갑을 갖추게 하고, 측정 전 pH 측정기를 표준 용액으로 보정하게 합니다. 측정값과 계산값이 조금 다른 까닭(온도, 근사, 보정)도 토의하게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
