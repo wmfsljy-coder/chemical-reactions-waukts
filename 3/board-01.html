@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 탄소 화합물 (화학 반응의 세계 Ⅲ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  table.tb { border-collapse: collapse; font-size: 28px; width: 100%; }
+  table.tb td, table.tb th { border: 2px solid var(--line); padding: 12px 18px; text-align: center; line-height: 1.4; }
+  table.tb th { background: var(--soft); }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #c1-quiz .opt, #c1-check .opt { font-size: 27px; padding: 14px 22px; }
+  .fg .card h3 { font-size: 28px; } .fg .card p { font-size: 24px; line-height: 1.45; }
+  .fg .card .f { font-size: 30px; font-weight: 900; color: #c92a2a; margin: 4px 0 8px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="c1-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="탄소 원자 여섯 개가 고리를 이루고 옆으로 사슬이 뻗어 나간 탄소 골격 모식도">
+      <g stroke="#74c0fc" stroke-width="10" fill="none" stroke-linejoin="round">
+        <path d="M560 200 L 640 154 L 720 200 L 720 292 L 640 338 L 560 292 Z"/>
+        <path d="M720 200 L 800 154 L 880 200 L 960 154 L 1040 200"/>
+        <path d="M880 200 L 880 292"/>
+      </g>
+      <g fill="#e7f5ff" stroke="#1c7ed6" stroke-width="5">
+        <circle cx="560" cy="200" r="22"/><circle cx="640" cy="154" r="22"/><circle cx="720" cy="200" r="22"/><circle cx="720" cy="292" r="22"/><circle cx="640" cy="338" r="22"/><circle cx="560" cy="292" r="22"/>
+        <circle cx="800" cy="154" r="22"/><circle cx="880" cy="200" r="22"/><circle cx="960" cy="154" r="22"/><circle cx="1040" cy="200" r="22"/><circle cx="880" cy="292" r="22"/>
+      </g>
+      <circle cx="1040" cy="200" r="30" fill="none" stroke="#ff8787" stroke-width="6"/>
+      <text x="1590" y="510" font-size="18" fill="#c9d4ee" text-anchor="end">⚠ 단순하게 그린 골격 모식도</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 반응의 세계 · Ⅲ 탄소 화합물과 반응 · 01</p>
+    <h1>탄소 화합물</h1>
+    <p class="sub" data-step="1">같은 탄소 뼈대, 끝에 붙은 것이 성질을 바꾼다</p>
+  </div>
+  <aside class="script">
+    <p>새 단원입니다. 포도당, 플라스틱, 휘발유, 약까지 우리 주변 물질 대부분이 탄소를 뼈대로 합니다. 오늘은 탄소 화합물이 왜 이렇게 다양한지, 어떻게 무리 지어 분류하는지 봅니다. 학습지 빈칸 번호가 화면 번호와 같아요.</p>
+    <p data-at="1">표지 그림의 빨간 동그라미 부분이 오늘의 주인공이라고만 말해 둡니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 · 첫 추리 -->
+<section class="slide soft" id="c1-hook" data-title="첫 추리 — 에탄올의 OH" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>에탄올(C₂H₅OH)에도 OH 가 있는데, 염기성일까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>수산화 나트륨(NaOH)은 물에 녹아 OH⁻ 를 내놓아 염기성을 띤다.</p>
+      <p class="mt">소독용 알코올의 주성분인 에탄올도 화학식 끝에 OH 가 붙어 있다.</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ OH 가 있으니 염기성이다</div>
+        <div class="opt">㉡ OH⁻ 를 내놓지 않아 중성</div>
+        <div class="opt">㉢ H 가 있으니 산성이다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>화학식에 같은 글자가 보이면 성질도 같을 거라고 생각하기 쉽습니다. 수산화 나트륨은 이온 결합 물질이라는 점만 짚어 둡니다.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="c1-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>탄소 화합물</b><span>탄소가 뼈대인 화합물</span></div>
+    <div class="card"><b>탄화수소</b><span>탄소와 수소만으로</span></div>
+    <div class="card"><b>작용기</b><span>성질을 정하는 원자 무리</span></div>
+    <div class="card"><b>작용기 무리</b><span>알코올 · 카복실산 · 에스터 …</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~14번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 탄소 화합물이란 -->
+<section class="slide" id="c1-what" data-title="탄소 화합물이란" data-part="① 탄소의 결합">
+  <p class="kicker">① 탄소의 결합 · 생물에서만 만들어질까</p>
+  <h2>탄소를 뼈대로 하는 화합물</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>어디에 있나</h3>
+      <p>포도당 · 단백질 · 지방 같은 몸의 물질, 석유 · 천연가스, 플라스틱 · 합성 섬유 · 의약품</p>
+      <p class="small mt">이산화 탄소, 탄산염 같은 물질은 보통 탄소 화합물에서 뺀다</p>
+    </div>
+    <div class="card" data-step="2" style="border:4px solid #1c7ed6">
+      <h3>생물만 만들 수 있을까?</h3>
+      <p>1828년 뵐러는 생물이 아닌 물질(시안산 암모늄)로부터 오줌 속 성분인 요소를 합성했다.</p>
+      <p class="mt">→ 실험실과 공장에서도 만든다</p>
+    </div>
+  </div>
+  <p class="center mt2" data-step="1">탄소 원자가 수소 · 산소 · 질소 등과 결합해 이루어진 화합물 = <b class="blank" data-n="1" data-step="1">탄소 화합물</b></p>
+  <aside class="script">
+    <p>우리 몸을 이루는 물질부터 연료, 플라스틱까지 탄소가 뼈대입니다.</p>
+    <p data-at="1">빈칸 1번, 탄소 화합물. 탄소를 기본 골격으로 수소, 산소, 질소 등이 결합한 화합물이에요. 알려진 화합물 가운데 매우 큰 몫을 차지합니다.</p>
+    <p data-at="2">예전에는 이런 물질은 생물만 만들 수 있다고 생각했지만, 뵐러가 생물 밖에서 요소를 합성하면서 그 생각이 무너졌습니다. 오늘날 의약품과 플라스틱 대부분은 공장에서 합성해요.</p>
+  </aside>
+</section>
+
+<!-- 5 탄소 원자의 결합 -->
+<section class="slide soft" id="c1-bond" data-title="탄소 원자의 결합" data-part="① 탄소의 결합">
+  <p class="kicker">① 탄소의 결합 · 팔이 네 개</p>
+  <h2>원자가 전자 4개 → 결합 4개</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="탄소 원자는 원자가 전자가 4개이고, 수소 원자 4개와 전자쌍을 하나씩 공유해 메테인을 만든다">
+    <g font-size="44" font-weight="900" text-anchor="middle">
+      <text x="300" y="165" fill="#161b28">C</text>
+      <g fill="#e67700"><circle cx="300" cy="96" r="9"/><circle cx="300" cy="196" r="9"/><circle cx="250" cy="148" r="9"/><circle cx="350" cy="148" r="9"/></g>
+      <text x="300" y="270" font-size="24" fill="#495057">원자가 전자 4개</text>
+    </g>
+    <g data-step="1">
+      <text x="560" y="165" font-size="60" font-weight="900" fill="#868e96" text-anchor="middle">→</text>
+      <g font-size="44" font-weight="900" text-anchor="middle" fill="#161b28"><text x="900" y="165">C</text><text x="900" y="62" fill="#1864ab">H</text><text x="900" y="270" fill="#1864ab">H</text><text x="760" y="165" fill="#1864ab">H</text><text x="1040" y="165" fill="#1864ab">H</text></g>
+      <g fill="#e67700"><circle cx="892" cy="100" r="8"/><circle cx="908" cy="100" r="8"/><circle cx="892" cy="204" r="8"/><circle cx="908" cy="204" r="8"/><circle cx="830" cy="142" r="8"/><circle cx="830" cy="158" r="8"/><circle cx="970" cy="142" r="8"/><circle cx="970" cy="158" r="8"/></g>
+      <text x="1120" y="165" font-size="28" font-weight="900" fill="#161b28">메테인 CH₄</text>
+    </g>
+    <text x="1395" y="296" font-size="18" fill="#7b8598" text-anchor="end">⚠ 원자가 전자만 점으로 나타낸 그림</text>
+  </svg>
+  <p class="center"><span data-step="1">탄소는 최대 <b class="blank" data-n="2" data-step="1">4</b>개의 원자와 결합</span><span data-step="2"> · 전자쌍을 나누는 <b class="blank" data-n="3" data-step="2">공유 결합</b></span></p>
+  <aside class="script">
+    <p>탄소 원자는 원자가 전자가 4개입니다. 바깥 껍질을 채우려면 전자가 4개 더 필요해요.</p>
+    <p data-at="1">빈칸 2번, 4. 그래서 탄소는 최대 4개의 원자와 결합할 수 있습니다. 수소 4개와 결합한 것이 메테인이에요.</p>
+    <p data-at="2">빈칸 3번, 공유 결합. 탄소는 전자를 주거나 받지 않고 전자쌍을 나눠 가집니다. 다른 탄소와도 이렇게 단단히 결합할 수 있다는 것이 핵심이에요.</p>
+  </aside>
+</section>
+
+<!-- 6 다양한 골격 -->
+<section class="slide" id="c1-skeleton" data-title="사슬과 고리" data-part="① 탄소의 결합">
+  <p class="kicker">① 탄소의 결합 · 다양한 뼈대</p>
+  <h2>탄소끼리 길게, 가지 치고, 둥글게</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="탄소 골격의 네 가지 예. 곧은 사슬, 가지 친 사슬, 여섯 개가 둥글게 이어진 고리, 2중 결합과 3중 결합">
+    <g stroke="#1c7ed6" stroke-width="7" fill="none" stroke-linejoin="round">
+      <path d="M60 170 L 120 130 L 180 170 L 240 130 L 300 170"/>
+      <path d="M400 170 L 460 130 L 520 170 L 580 130 L 640 170 M520 170 L 520 240"/>
+      <path d="M800 110 L 860 145 L 860 215 L 800 250 L 740 215 L 740 145 Z"/>
+    </g>
+    <g fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4">
+      <circle cx="60" cy="170" r="14"/><circle cx="120" cy="130" r="14"/><circle cx="180" cy="170" r="14"/><circle cx="240" cy="130" r="14"/><circle cx="300" cy="170" r="14"/>
+      <circle cx="400" cy="170" r="14"/><circle cx="460" cy="130" r="14"/><circle cx="520" cy="170" r="14"/><circle cx="580" cy="130" r="14"/><circle cx="640" cy="170" r="14"/><circle cx="520" cy="240" r="14"/>
+      <circle cx="800" cy="110" r="14"/><circle cx="860" cy="145" r="14"/><circle cx="860" cy="215" r="14"/><circle cx="800" cy="250" r="14"/><circle cx="740" cy="215" r="14"/><circle cx="740" cy="145" r="14"/>
+    </g>
+    <g data-step="3" font-size="40" font-weight="900" fill="#161b28"><text x="980" y="150">C=C</text><text x="1180" y="150">C≡C</text></g>
+    <g font-size="24" font-weight="900" text-anchor="middle">
+      <text x="180" y="60" fill="#1864ab" data-step="1">곧은 사슬</text><text x="520" y="60" fill="#1864ab" data-step="1">가지 친 사슬</text>
+      <text x="800" y="60" fill="#087f5b" data-step="2">고리</text><text x="1150" y="60" fill="#e67700" data-step="3">2중 · 3중 결합</text>
+    </g>
+    <text x="1395" y="296" font-size="18" fill="#7b8598" text-anchor="end">⚠ 탄소(동그라미)만 그리고 수소는 뺀 골격 그림</text>
+  </svg>
+  <p class="center"><span data-step="1">탄소가 줄지어 이어진 <b class="blank" data-n="4" data-step="1">사슬</b></span><span data-step="2"> · 둥글게 이어진 <b class="blank" data-n="5" data-step="2">고리</b></span><span data-step="3"> · 결합 수도 1 · 2 · 3중</span></p>
+  <aside class="script">
+    <p>탄소끼리 결합할 수 있으니 뼈대 모양이 무척 다양해집니다. 동그라미는 탄소, 수소는 그리지 않았어요.</p>
+    <p data-at="1">빈칸 4번, 사슬. 곧게 이어지기도 하고 중간에서 가지를 치기도 합니다. 탄소 수가 같아도 가지 모양이 다르면 다른 물질이에요.</p>
+    <p data-at="2">빈칸 5번, 고리. 탄소 여섯 개가 둥글게 이어진 고리도 흔합니다.</p>
+    <p data-at="3">탄소끼리 전자쌍을 두 개, 세 개 나누는 2중 · 3중 결합도 가능해요. 그래서 탄소 화합물의 종류가 엄청나게 많습니다.</p>
+  </aside>
+</section>
+
+<!-- 7 탄화수소 -->
+<section class="slide soft" id="c1-hc" data-title="탄화수소" data-part="① 탄소의 결합">
+  <p class="kicker">① 탄소의 결합 · 가장 단순한 무리</p>
+  <h2>탄소와 수소만으로 된 화합물</h2>
+  <div class="cols" style="grid-template-columns:1fr 1.15fr;align-items:center">
+    <svg viewBox="0 0 560 320" width="560" height="320" aria-label="메테인 분자 모형. 가운데 탄소 원자에 수소 원자 4개가 정사면체의 꼭짓점 방향으로 결합해 있고 결합각은 약 109.5도이다">
+      <g stroke="#495057" stroke-width="8"><line x1="280" y1="170" x2="280" y2="50"/><line x1="280" y1="170" x2="160" y2="250"/><line x1="280" y1="170" x2="400" y2="250"/></g>
+      <line x1="280" y1="170" x2="330" y2="215" stroke="#495057" stroke-width="8" stroke-dasharray="10 8"/>
+      <circle cx="280" cy="170" r="40" fill="#495057"/><text x="280" y="184" font-size="34" font-weight="900" fill="#fff" text-anchor="middle">C</text>
+      <g fill="#fff" stroke="#868e96" stroke-width="4"><circle cx="280" cy="45" r="28"/><circle cx="155" cy="255" r="28"/><circle cx="405" cy="255" r="28"/><circle cx="335" cy="220" r="22"/></g>
+      <g font-size="24" font-weight="900" fill="#161b28" text-anchor="middle"><text x="280" y="54">H</text><text x="155" y="264">H</text><text x="405" y="264">H</text><text x="335" y="228" font-size="20">H</text></g>
+      <text x="340" y="110" font-size="22" font-weight="900" fill="#e67700">약 109.5°</text>
+      <text x="555" y="316" font-size="16" fill="#7b8598" text-anchor="end">⚠ 정사면체 구조를 단순하게 그린 모형</text>
+    </svg>
+    <table class="tb">
+      <tr><th>이름</th><th>분자식</th><th>쓰임</th></tr>
+      <tr><td>메테인</td><td>CH₄</td><td>천연가스의 주성분</td></tr>
+      <tr data-step="2"><td>프로페인</td><td>C₃H₈</td><td>LPG 연료</td></tr>
+      <tr data-step="2"><td>뷰테인</td><td>C₄H₁₀</td><td>휴대용 가스</td></tr>
+    </table>
+  </div>
+  <p class="center mt2" data-step="1">탄소와 수소만으로 이루어진 탄소 화합물 = <b class="blank" data-n="6" data-step="1">탄화수소</b></p>
+  <aside class="script">
+    <p>메테인 분자 모형입니다. 수소 4개가 서로 가장 멀리 떨어지도록 정사면체의 꼭짓점 방향에 놓여요.</p>
+    <p data-at="1">빈칸 6번, 탄화수소. 탄소와 수소만으로 된 가장 단순한 탄소 화합물 무리입니다.</p>
+    <p data-at="2">탄소 수가 늘어나면 프로페인, 뷰테인이 됩니다. 대부분 연료로 쓰여요. 그런데 탄화수소에 다른 원자 무리가 붙으면 성질이 크게 달라집니다.</p>
+  </aside>
+</section>
+
+<!-- 8 작용기 -->
+<section class="slide" id="c1-fg" data-title="작용기" data-part="② 작용기">
+  <p class="kicker">② 작용기 · 꼬리가 성질을 정한다</p>
+  <h2>탄소 두 개는 같은데, 끝이 다르면</h2>
+  <table class="tb">
+    <tr><th>물질</th><th>에테인</th><th>에탄올</th><th>아세트산</th></tr>
+    <tr><th>시성식</th><td>CH₃CH₃</td><td>CH₃CH₂<b style="color:#c92a2a">OH</b></td><td>CH₃<b style="color:#c92a2a">COOH</b></td></tr>
+    <tr data-step="1"><th>실온 상태</th><td>기체</td><td>액체</td><td>액체</td></tr>
+    <tr data-step="1"><th>물에 녹을 때</th><td>거의 녹지 않음</td><td>잘 녹음 · 중성</td><td>잘 녹음 · 산성</td></tr>
+    <tr data-step="1"><th>쓰임</th><td>연료 · 원료</td><td>소독 · 연료</td><td>식초의 신맛</td></tr>
+  </table>
+  <p class="center mt2" data-step="2">탄소 화합물의 성질을 결정하는 원자나 원자 무리 = <b class="blank" data-n="7" data-step="2">작용기</b></p>
+  <aside class="script">
+    <p>세 물질 모두 탄소가 두 개입니다. 빨간 부분만 다릅니다. 시성식은 작용기가 보이도록 쓴 화학식이에요.</p>
+    <p data-at="1">그런데 상태도, 물에 녹는 정도도, 산성 여부도, 쓰임도 다 다릅니다.</p>
+    <p data-at="2">빈칸 7번, 작용기. 탄소 화합물에서 특정한 성질을 나타내는 원자나 원자 무리입니다. 그래서 탄소 화합물은 작용기에 따라 무리 지어 분류해요.</p>
+  </aside>
+</section>
+
+<!-- 9 알코올 -->
+<section class="slide soft" id="c1-oh" data-title="알코올과 하이드록시기" data-part="② 작용기">
+  <p class="kicker">② 작용기 · 첫 추리의 답</p>
+  <h2>알코올의 −OH 는 OH⁻ 가 아니다</h2>
+  <div class="cols" style="grid-template-columns:1.1fr 1fr;align-items:center">
+    <svg viewBox="0 0 640 260" width="640" height="260" aria-label="에탄올의 구조식. 탄소 두 개에 수소가 붙어 있고, 두 번째 탄소에 산소와 수소로 된 하이드록시기가 공유 결합으로 붙어 있다">
+      <g stroke="#495057" stroke-width="4"><line x1="130" y1="130" x2="250" y2="130"/><line x1="290" y1="130" x2="400" y2="130"/><line x1="440" y1="130" x2="530" y2="130"/>
+        <line x1="110" y1="110" x2="110" y2="60"/><line x1="110" y1="150" x2="110" y2="200"/><line x1="90" y1="130" x2="50" y2="130"/>
+        <line x1="270" y1="110" x2="270" y2="60"/><line x1="270" y1="150" x2="270" y2="200"/></g>
+      <g font-size="36" font-weight="900" text-anchor="middle" fill="#161b28"><text x="110" y="143">C</text><text x="270" y="143">C</text>
+        <text x="110" y="52">H</text><text x="110" y="232">H</text><text x="32" y="143">H</text><text x="270" y="52">H</text><text x="270" y="232">H</text>
+        <text x="420" y="143" fill="#c92a2a">O</text><text x="550" y="143" fill="#c92a2a">H</text></g>
+      <rect x="390" y="90" width="190" height="76" rx="14" fill="none" stroke="#c92a2a" stroke-width="4" stroke-dasharray="10 6"/>
+      <text x="635" y="256" font-size="16" fill="#7b8598" text-anchor="end">⚠ 에탄올 구조식</text>
+    </svg>
+    <div class="card">
+      <h3>알코올 (R−OH)</h3>
+      <p data-step="1">작용기 −OH : <b class="blank" data-n="8" data-step="1">하이드록시기</b></p>
+      <p class="mt" data-step="2">−OH 가 탄소에 공유 결합으로 붙어 있어 물에서 OH⁻ 로 떨어져 나오지 않는다 → 수용액은 <b class="blank" data-n="9" data-step="2">중성</b></p>
+      <p class="small mt" data-step="3">예 : 에탄올(소독용 알코올, 연료), 메탄올</p>
+    </div>
+  </div>
+  <p class="center mt2" data-step="3">첫 추리의 답은 <b>㉡</b> · 같은 OH 라도 결합 방식이 다르다</p>
+  <aside class="script">
+    <p>에탄올의 구조식입니다. 빨간 점선 안이 작용기예요. R 은 탄소 뼈대 부분을 줄여 쓴 기호입니다.</p>
+    <p data-at="1">빈칸 8번, 하이드록시기. −OH 를 가진 탄소 화합물을 알코올이라고 합니다.</p>
+    <p data-at="2">빈칸 9번, 중성. 수산화 나트륨의 OH⁻ 는 이온 결합으로 붙어 있다가 물에서 떨어져 나오지만, 에탄올의 −OH 는 탄소와 전자쌍을 나누는 공유 결합으로 붙어 있어 이온이 되지 않아요.</p>
+    <p data-at="3">그래서 첫 추리의 답은 ㉡입니다. 화학식에 같은 글자가 보여도 결합 방식이 다르면 성질이 다릅니다.</p>
+  </aside>
+</section>
+
+<!-- 10 카복실산 -->
+<section class="slide" id="c1-cooh" data-title="카복실산과 카복실기" data-part="② 작용기">
+  <p class="kicker">② 작용기 · 신맛의 정체</p>
+  <h2>−COOH 는 H⁺ 를 내놓는다</h2>
+  <div class="cols" style="grid-template-columns:1.1fr 1fr;align-items:center">
+    <svg viewBox="0 0 640 260" width="640" height="260" aria-label="아세트산의 구조식. 탄소 두 개 가운데 두 번째 탄소에 산소가 2중 결합으로, 산소와 수소가 단일 결합으로 붙은 카복실기가 있다">
+      <g stroke="#495057" stroke-width="4"><line x1="130" y1="140" x2="250" y2="140"/><line x1="290" y1="140" x2="400" y2="140"/><line x1="440" y1="140" x2="530" y2="140"/>
+        <line x1="110" y1="120" x2="110" y2="70"/><line x1="110" y1="160" x2="110" y2="210"/><line x1="90" y1="140" x2="50" y2="140"/>
+        <line x1="262" y1="118" x2="262" y2="64"/><line x1="278" y1="118" x2="278" y2="64"/></g>
+      <g font-size="36" font-weight="900" text-anchor="middle" fill="#161b28"><text x="110" y="153">C</text><text x="270" y="153">C</text>
+        <text x="110" y="62">H</text><text x="110" y="242">H</text><text x="32" y="153">H</text>
+        <text x="270" y="54" fill="#c92a2a">O</text><text x="420" y="153" fill="#c92a2a">O</text><text x="550" y="153" fill="#c92a2a">H</text></g>
+      <rect x="236" y="18" width="346" height="160" rx="14" fill="none" stroke="#c92a2a" stroke-width="4" stroke-dasharray="10 6"/>
+      <text x="635" y="256" font-size="16" fill="#7b8598" text-anchor="end">⚠ 아세트산 구조식</text>
+    </svg>
+    <div class="card">
+      <h3>카복실산 (R−COOH)</h3>
+      <p data-step="1">작용기 −COOH : <b class="blank" data-n="10" data-step="1">카복실기</b></p>
+      <p class="mt" data-step="2">물에서 일부가 H⁺ 를 내놓는다 → 수용액은 <b class="blank" data-n="11" data-step="2">산성</b></p>
+      <p class="small mt" data-step="2">CH₃COOH ⇌ CH₃COO⁻ + H⁺</p>
+      <p class="mt" data-step="3">아세트산은 <b class="blank" data-n="12" data-step="3">식초</b>의 신맛을 내는 성분</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>아세트산의 구조식입니다. 탄소 하나에 산소가 2중 결합으로, 또 −OH 가 붙은 부분이 하나의 작용기예요.</p>
+    <p data-at="1">빈칸 10번, 카복실기. −COOH 를 가진 탄소 화합물을 카복실산이라고 합니다.</p>
+    <p data-at="2">빈칸 11번, 산성. 에탄올과 달리 카복실기의 수소 일부가 H⁺ 로 떨어져 나와 산성을 띱니다. 푸른 리트머스 종이를 붉게 바꿔요.</p>
+    <p data-at="3">빈칸 12번, 식초. 식초의 신맛이 아세트산 때문입니다. 개미의 폼산, 과일의 시트르산도 카복실산이에요.</p>
+  </aside>
+</section>
+
+<!-- 11 여러 작용기 -->
+<section class="slide soft" id="c1-cards" data-title="여러 가지 작용기" data-part="② 작용기">
+  <p class="kicker">② 작용기 · 작용기 카드</p>
+  <h2>작용기에 따라 이름과 쓰임이 갈린다</h2>
+  <div class="cols fg" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card" data-step="1"><h3>알데하이드</h3><p class="f">−CHO</p><p>폼알데하이드 : 새집 증후군의 원인 물질 중 하나</p></div>
+    <div class="card" data-step="1"><h3>케톤</h3><p class="f">−CO−</p><p>아세톤 : 매니큐어를 지우는 용매</p></div>
+    <div class="card" data-step="2"><h3>에스터</h3><p class="f">−COO−</p><p>과일 향을 내는 물질이 많아 향료로 쓴다</p></div>
+    <div class="card" data-step="3"><h3>아민</h3><p class="f">−NH₂</p><p>생선 비린내를 내는 물질, 단백질을 이루는 아미노산에도 있다</p></div>
+  </div>
+  <p class="center mt2"><span data-step="2">과일 향의 <b class="blank" data-n="13" data-step="2">에스터</b></span><span data-step="3"> · 아민의 작용기 −NH₂ = <b class="blank" data-n="14" data-step="3">아미노기</b></span></p>
+  <aside class="script">
+    <p>지금까지 본 알코올, 카복실산 말고도 자주 만나는 작용기를 카드로 모았습니다. 빨간 글씨가 작용기예요.</p>
+    <p data-at="1">−CHO 를 가진 알데하이드, 탄소 사이에 C=O 가 낀 케톤입니다. 폼알데하이드는 새 가구에서 나와 새집 증후군을 일으키는 물질 가운데 하나이고, 아세톤은 매니큐어 제거제로 씁니다.</p>
+    <p data-at="2">빈칸 13번, 에스터. 바나나, 파인애플 같은 과일 향을 내는 물질이 많아요. 다음 시간에 카복실산과 알코올로 에스터를 만드는 반응을 봅니다.</p>
+    <p data-at="3">빈칸 14번, 아미노기. −NH₂ 를 가진 아민은 생선 비린내의 원인 물질이고, 아미노산에도 들어 있습니다. 비린내를 레몬즙으로 줄이는 것도 산과 아민의 반응이에요.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="c1-check" data-title="확인 — 에탄올 수용액" data-part="정리">
+  <p class="kicker">확인</p>
+  <h2>에탄올 수용액에 대한 설명으로 옳은 것은?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ −OH 가 OH⁻ 로 떨어져 나와 염기성이다</div>
+      <div class="opt right" data-step="1">㉡ 하이드록시기가 이온이 되지 않아 중성이다</div>
+      <div class="opt wrong" data-step="1">㉢ 카복실기가 있어 산성이다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 해요. ㉠을 고른 학생이 많으면 9번 화면으로 돌아갑니다.</p>
+    <p data-at="1">㉡입니다. 에탄올의 작용기는 하이드록시기이고, 공유 결합이라 OH⁻ 를 내놓지 않아요. 산성은 카복실기를 가진 아세트산 쪽입니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="c1-summary" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>탄소 화합물을 읽는 눈</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>탄소</b>: 원자가 전자 4개 → 결합 4개 · 사슬 · 가지 · 고리 · 다중 결합</li>
+    <li data-k="2" data-step="2"><b>탄화수소</b>: 탄소와 수소만 (메테인 · 프로페인 · 뷰테인)</li>
+    <li data-k="3" data-step="3"><b>작용기</b>: 성질을 정하는 원자 무리 → 작용기로 분류</li>
+    <li data-k="4" data-step="4"><b>무리</b>: 알코올 −OH(중성) · 카복실산 −COOH(산성) · 알데하이드 · 케톤 · 에스터 · 아민</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 '끝에 붙은 것이 성질을 바꾼다'를 에탄올과 아세트산으로 설명하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="c1-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. CH₃COOH 의 작용기는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 하이드록시기</div>
+        <div class="opt right" data-step="1">㉡ 카복실기</div>
+        <div class="opt wrong" data-step="1">㉢ 아미노기</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 과일 향을 내는 물질이 많은 무리는?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 에스터</div>
+        <div class="opt wrong" data-step="2">㉡ 아민</div>
+        <div class="opt wrong" data-step="2">㉢ 탄화수소</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. 아세트산은 카복실산입니다.</p>
+    <p data-at="2">2번은 ㉠. 에스터는 향료로 많이 씁니다.</p>
+  </aside>
+</section>
+
+<!-- 15 교실 활동·다음 시간 -->
+<section class="slide dark" id="c1-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>우리 집 물건 속 작용기 찾기</h2>
+  <div class="cols">
+    <div class="card"><h3>짝 활동 · 생각해 볼 질문</h3><p>손 소독제, 식초, 매니큐어 제거제, 과일 향 음료의 성분표에서 탄소 화합물 이름을 찾아 어떤 작용기를 가진 무리인지 분류해 보세요. 같은 '알코올'이라도 마시면 안 되는 것이 있는 까닭은 무엇일까요?</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · Ⅲ 02 탄소 화합물의 반응</h3><p>에탄올과 아세트산을 섞어 진한 황산을 조금 넣고 데우면 과일 향이 납니다. 작용기에 무슨 일이 일어났을까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>성분표 사진을 미리 몇 장 준비해 두면 좋습니다. 알코올 질문은 메탄올처럼 독성이 있는 알코올도 있다는 데로 이어집니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

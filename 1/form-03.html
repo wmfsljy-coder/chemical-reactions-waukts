@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>형성평가 · 염의 가수 분해 (화학 반응의 세계 Ⅰ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<script>
+/* 형성평가 — 화학 반응의 세계 Ⅰ 03 염의 가수 분해. 값은 칠판 강의 화면(board-03.html)에 맞춘다. ref = 칠판 장면 번호 */
+window.FORMATIVE = {
+  subject: "화학 반응의 세계", unit: "Ⅰ 산 염기 평형", part: "03 염의 가수 분해",
+  std: ["12반응01-04"], board: "board-03.html", sheet: "sheet-03.html", time: "10분",
+  items: [
+    { lv: "기본", type: "short", ref: 6,
+      q: "염의 이온이 물과 반응하여 H₃O⁺나 OH⁻를 만드는 것을 무엇이라고 할까요?",
+      a: ["가수 분해", "가수분해", "염의 가수 분해", "염의 가수분해"], why: "CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻처럼 염의 이온이 물과 반응하는 것을 염의 가수 분해라고 합니다." },
+    { lv: "기본", type: "mc", ref: 9,
+      q: "같은 농도의 수용액에 BTB 용액을 넣었을 때 노란색을 띠는 것은?",
+      opts: ["NaCl", "KNO₃", "NH₄Cl", "CH₃COONa"],
+      a: 2, why: "NH₄Cl은 강산과 약염기로 된 염이라 NH₄⁺가 가수 분해하여 산성을 띱니다. NaCl, KNO₃는 중성, CH₃COONa는 염기성입니다." },
+    { lv: "기본", type: "mc", ref: 6,
+      q: "CH₃COONa 수용액이 염기성인 까닭으로 옳은 것은?",
+      opts: ["Na⁺가 물과 반응해 OH⁻를 만들기 때문에", "CH₃COO⁻가 물에게서 H⁺를 받아 OH⁻가 생기기 때문에", "CH₃COONa 속에 NaOH가 섞여 있기 때문에", "CH₃COO⁻가 물에게 H⁺를 내놓기 때문에"],
+      a: 1, why: "약산의 짝염기인 CH₃COO⁻가 물에게서 H⁺를 받아 CH₃COOH가 되고 OH⁻가 남습니다. 염 속에 NaOH가 섞여 있는 것은 아닙니다." },
+    { lv: "발전", type: "mc", ref: 10,
+      q: "염과 그 수용액에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+      box: "ㄱ. 염 수용액은 모두 중성이다.<br>ㄴ. 강산과 강염기로 된 염의 수용액은 중성이다.<br>ㄷ. 약산과 강염기로 된 염의 수용액은 염기성이다.",
+      opts: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      a: 3, why: "염 수용액의 액성은 어미 산과 어미 염기의 세기에 따라 달라집니다(ㄱ ×). ㄴ과 ㄷ은 옳습니다." },
+    { lv: "발전", type: "mc", ref: 11,
+      q: "25 ℃에서 HF의 Ka가 7.0 × 10⁻⁴일 때 F⁻의 Kb는? (Kw = 1.0 × 10⁻¹⁴)",
+      opts: ["7.0 × 10⁻⁴", "1.4 × 10⁻¹¹", "7.0 × 10⁻¹⁸", "1.4 × 10⁻³"],
+      a: 1, why: "Kb = Kw / Ka = 1.0 × 10⁻¹⁴ ÷ 7.0 × 10⁻⁴ ≈ 1.4 × 10⁻¹¹입니다." },
+    { lv: "발전", type: "mc", ref: 13,
+      q: "25 ℃에서 산 HX의 Ka는 1.0 × 10⁻⁴, 산 HY의 Ka는 1.0 × 10⁻⁸이다. 같은 농도의 NaX 수용액과 NaY 수용액에 대한 설명으로 옳은 것은?",
+      opts: ["두 수용액 모두 산성이다", "NaX 수용액의 pH가 더 크다", "NaY 수용액의 pH가 더 크다", "두 수용액의 pH는 같다"],
+      a: 2, why: "HY가 더 약한 산이므로 짝염기 Y⁻의 Kb(= Kw / Ka)가 더 커서 OH⁻를 더 많이 만듭니다. 따라서 NaY 수용액이 더 염기성입니다." },
+    { lv: "심화", type: "essay", ref: 9,
+      q: "NH₄Cl 수용액과 CH₃COONa 수용액에 각각 BTB 용액을 넣었을 때의 색을 예측하고, 각 수용액에서 가수 분해하는 이온과 그 반응식을 써서 까닭을 설명하세요.",
+      model: "NH₄Cl은 강산 HCl과 약염기 NH₃로 된 염이므로 NH₄⁺가 NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺로 가수 분해하여 산성이 되고 BTB는 노란색이 된다. CH₃COONa는 약산 CH₃COOH와 강염기 NaOH로 된 염이므로 CH₃COO⁻가 CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻로 가수 분해하여 염기성이 되고 BTB는 파란색이 된다.",
+      rubric: ["NH₄Cl은 노란색(산성), CH₃COONa는 파란색(염기성)으로 예측했다", "가수 분해하는 이온 NH₄⁺, CH₃COO⁻와 반응식을 바르게 썼다", "어미 산·어미 염기의 세기와 연결해 까닭을 설명했다"] }
+  ]
+};
+</script>
+<script src="../assets/formative.js"></script>
+</body>
+</html>

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 염의 가수 분해 (화학 반응의 세계 Ⅰ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #a3-quiz .opt, #a3-check .opt { font-size: 27px; padding: 14px 22px; }
+  .slide p.eq { font-size: 40px !important; font-weight: 900; text-align: center; letter-spacing: 1px; margin: 10px 0 6px; }
+  .legend { text-align: center; font-size: 24px; font-weight: 800; color: var(--mute); margin: 0 0 14px; }
+  .ac { color: #c92a2a; } .ba { color: #1864ab; }
+  table.ledger.plain td, table.ledger.plain th { text-align: left; }
+  table.ledger.plain td:first-child { font-weight: 900; width: 26%; }
+  table.ledger.num td, table.ledger.num th { text-align: center; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="a3-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="염화 암모늄, 염화 나트륨, 아세트산 나트륨 수용액에 BTB 용액을 넣어 각각 노란색, 초록색, 파란색을 띠는 비커 그림">
+      <path d="M385.0 60 L385.0 286 Q385.0 300 399.0 300 L561.0 300 Q575.0 300 575.0 286 L575.0 60" fill="none" stroke="#adb5bd" stroke-width="5"/>
+      <rect x="389.0" y="144.0" width="182" height="152.0" rx="10" fill="#ffd43b" opacity=".9"/>
+      <text x="480" y="342" font-size="34" font-weight="900" fill="#f1f3f5" text-anchor="middle">NH₄Cl</text>
+      <text x="480" y="382" font-size="27" font-weight="800" fill="#ffd43b" text-anchor="middle">산성</text>
+      <path d="M705.0 60 L705.0 286 Q705.0 300 719.0 300 L881.0 300 Q895.0 300 895.0 286 L895.0 60" fill="none" stroke="#adb5bd" stroke-width="5"/>
+      <rect x="709.0" y="144.0" width="182" height="152.0" rx="10" fill="#51cf66" opacity=".9"/>
+      <text x="800" y="342" font-size="34" font-weight="900" fill="#f1f3f5" text-anchor="middle">NaCl</text>
+      <text x="800" y="382" font-size="27" font-weight="800" fill="#51cf66" text-anchor="middle">중성</text>
+      <path d="M1025.0 60 L1025.0 286 Q1025.0 300 1039.0 300 L1201.0 300 Q1215.0 300 1215.0 286 L1215.0 60" fill="none" stroke="#adb5bd" stroke-width="5"/>
+      <rect x="1029.0" y="144.0" width="182" height="152.0" rx="10" fill="#4dabf7" opacity=".9"/>
+      <text x="1120" y="342" font-size="34" font-weight="900" fill="#f1f3f5" text-anchor="middle">CH₃COONa</text>
+      <text x="1120" y="382" font-size="27" font-weight="800" fill="#4dabf7" text-anchor="middle">염기성</text>
+      <text x="1560" y="510" fill="#7b8598" font-size="18" text-anchor="end">⚠ BTB 용액의 색을 단순하게 나타낸 그림</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 반응의 세계 · Ⅰ 산 염기 평형 · 03</p>
+    <h1>염의 가수 분해</h1>
+    <p class="sub" data-step="1">염 수용액이 늘 중성은 아니다</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간 아세트산을 NaOH로 적정하면 당량점이 pH 8.7, 염기성이었습니다. 오늘은 그 까닭을 염과 물의 반응으로 설명합니다.</p>
+    <p data-at="1">학습지 빈칸 번호가 화면 번호와 같다는 것을 알려 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="a3-hook" data-title="첫 추리 — 세 흰 가루" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>흰 가루 세 가지를 물에 녹이면 액성이 같을까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>염화 나트륨(NaCl), 아세트산 나트륨(CH₃COONa), 염화 암모늄(NH₄Cl)은 모두 산과 염기의 중화 반응으로 만들 수 있는 흰 가루이다.</p>
+      <p class="mt">같은 농도로 물에 녹이고 BTB 용액을 떨어뜨리면 세 용액의 색은 어떨까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 모두 중화로 생겼으니 모두 초록색(중성)이다</div>
+        <div class="opt">㉡ 서로 다른 색이 나올 수 있다</div>
+        <div class="opt">㉢ 모두 소금이니 모두 노란색(산성)이다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>BTB 용액은 산성에서 노란색, 중성에서 초록색, 염기성에서 파란색이라는 것을 먼저 확인합니다.</p>
+    <p data-at="1">두세 명에게 까닭을 묻고, 답은 주지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="a3-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 다섯 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(5,1fr)">
+    <div class="card"><b>염</b><span>중화 반응으로 생기는 이온성 물질</span></div>
+    <div class="card"><b>가수 분해</b><span>염의 이온이 물과 반응함</span></div>
+    <div class="card"><b>어미 산·어미 염기</b><span>그 염을 만든 산과 염기</span></div>
+    <div class="card"><b>염의 액성</b><span>산성·중성·염기성</span></div>
+    <div class="card"><b>Kb</b><span>염기 이온화 상수</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 다섯 개를 읽어 주기만 합니다.</p>
+  </aside>
+</section>
+
+<!-- 4 염 -->
+<section class="slide" id="a3-salt" data-title="염이란" data-part="① 염">
+  <p class="kicker">① 염 · 뜻</p>
+  <h2>중화 반응에서 물과 함께 생기는 물질</h2>
+  <p class="eq">HCl + NaOH → NaCl + H₂O</p>
+  <p class="legend">어미 산 HCl의 음이온 Cl⁻ + 어미 염기 NaOH의 양이온 Na⁺ → NaCl</p>
+  <p class="big" data-step="1">산의 음이온과 염기의 양이온이 결합한 이온성 물질 → <b class="blank" data-n="1" data-step="1">염</b></p>
+  <p class="big" data-step="2">예: CH₃COOH + NaOH → CH₃COONa + H₂O · HCl + NH₃ → NH₄Cl</p>
+  <aside class="script">
+    <p>화학 1에서 중화 반응을 배울 때 물과 함께 생기는 물질을 봤습니다.</p>
+    <p data-at="1">빈칸 1번, 염. 소금(NaCl)은 염의 한 예일 뿐입니다.</p>
+    <p data-at="2">오늘 다룰 세 염이 각각 어떤 산과 염기에서 왔는지 짚어 둡니다. 이것을 어미 산, 어미 염기라고 부르겠습니다.</p>
+  </aside>
+</section>
+
+<!-- 5 오개념 1 -->
+<section class="slide soft" id="a3-myth1" data-title="염은 산과 염기의 혼합물?" data-part="① 염">
+  <p class="kicker">① 염 · 흔한 착각</p>
+  <h2>“염은 산과 염기를 섞어 놓은 혼합물이다”?</h2>
+  <div class="cols">
+    <div class="card"><h3>× 착각</h3><p>NaCl 속에는 HCl과 NaOH가 섞인 채 그대로 들어 있다.</p></div>
+    <div class="card yel" data-step="1"><h3>○ 바른 생각</h3><p>중화 반응에서 H⁺와 OH⁻는 물이 되어 사라지고, 남은 이온들이 이룬 <b class="blank" data-n="2" data-step="1">새로운 물질</b>이 염이다. 염에는 HCl도 NaOH도 남아 있지 않다.</p></div>
+  </div>
+  <p class="big center mt2" data-step="2">염이 물에 녹으면 양이온과 음이온으로 나뉜다 → 이 이온들이 물과 어떻게 반응하는지가 오늘의 핵심</p>
+  <aside class="script">
+    <p>‘산과 염기를 섞으면 염’이라는 말 때문에 생기는 착각입니다.</p>
+    <p data-at="1">빈칸 2번, 새로운 물질. 성질이 어미 산이나 어미 염기와 전혀 다릅니다.</p>
+    <p data-at="2">NaCl은 Na⁺와 Cl⁻로, CH₃COONa는 Na⁺와 CH₃COO⁻로 나뉩니다.</p>
+  </aside>
+</section>
+
+<!-- 6 가수 분해 · 염기성 -->
+<section class="slide" id="a3-base" data-title="아세트산 나트륨 — 염기성" data-part="② 가수 분해">
+  <p class="kicker">② 가수 분해 · CH₃COONa</p>
+  <h2>CH₃COO⁻는 물에게서 H⁺를 받는다</h2>
+  <svg viewBox="0 0 1400 210" width="1400" height="210" aria-label="아세트산 이온이 물 분자에게서 양성자를 받아 아세트산 분자와 수산화 이온이 생기는 입자 모형">
+    <defs><marker id="a3-h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#f59f00"/></marker></defs>
+    <g font-size="30" font-weight="900" text-anchor="middle">
+      <rect x="40" y="60" width="230" height="90" rx="45" fill="#d0ebff" stroke="#1c7ed6" stroke-width="4"/><text x="155" y="116" fill="#1864ab">CH₃COO⁻</text>
+      <rect x="350" y="60" width="160" height="90" rx="45" fill="#f1f3f5" stroke="#868e96" stroke-width="4"/><text x="430" y="116" fill="#495057">H₂O</text>
+      <text x="610" y="118" fill="#212529">⇌</text>
+      <rect x="710" y="60" width="260" height="90" rx="45" fill="#f1f3f5" stroke="#868e96" stroke-width="4"/><text x="840" y="116" fill="#495057">CH₃COOH</text>
+      <rect x="1040" y="60" width="160" height="90" rx="45" fill="#d0ebff" stroke="#1c7ed6" stroke-width="4" data-step="2"/><text x="1120" y="116" fill="#1864ab" data-step="2">OH⁻</text>
+    </g>
+    <path d="M410 55 C 360 0, 230 0, 190 52" fill="none" stroke="#f59f00" stroke-width="6" marker-end="url(#a3-h)"/>
+    <circle cx="300" cy="18" r="18" fill="#ffd43b"/><text x="300" y="26" font-size="20" font-weight="900" fill="#5c3c00" text-anchor="middle">H⁺</text>
+    <text x="1395" y="200" font-size="18" fill="#7b8598" text-anchor="end">⚠ Na⁺는 물과 반응하지 않아 생략</text>
+  </svg>
+  <p class="big" data-step="1">염의 이온이 물과 반응하여 H₃O⁺나 OH⁻를 만드는 것 → 염의 <b class="blank" data-n="3" data-step="1">가수 분해</b></p>
+  <p class="big" data-step="2">OH⁻가 생기므로 CH₃COONa 수용액은 <b class="blank" data-n="4" data-step="2">염기성</b> — 적정 당량점이 pH 8.7이었던 까닭</p>
+  <aside class="script">
+    <p>Na⁺는 강염기 NaOH에서 온 이온이라 물과 거의 반응하지 않습니다. CH₃COO⁻를 봅니다.</p>
+    <p data-at="1">빈칸 3번, 가수 분해. 약산의 짝염기인 CH₃COO⁻는 H⁺를 받아 CH₃COOH로 돌아가려는 경향이 있어 물에게서 H⁺를 빼앗습니다.</p>
+    <p data-at="2">빈칸 4번, 염기성. 지난 시간 적정 곡선의 당량점 pH가 7보다 컸던 수수께끼가 풀립니다.</p>
+  </aside>
+</section>
+
+<!-- 7 가수 분해 · 산성 -->
+<section class="slide" id="a3-acid" data-title="염화 암모늄 — 산성" data-part="② 가수 분해">
+  <p class="kicker">② 가수 분해 · NH₄Cl</p>
+  <h2>NH₄⁺는 물에게 H⁺를 내놓는다</h2>
+  <p class="eq">NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺</p>
+  <p class="legend">Cl⁻는 강산 HCl의 짝염기라 물과 거의 반응하지 않는다</p>
+  <p class="big" data-step="1">NH₄⁺는 약염기 NH₃의 <b class="blank" data-n="5" data-step="1">짝산</b> → H⁺를 내놓아 H₃O⁺가 생긴다</p>
+  <p class="big" data-step="2">그래서 NH₄Cl 수용액은 <b class="blank" data-n="6" data-step="2">산성</b> (0.10 M에서 pH 약 5.1)</p>
+  <aside class="script">
+    <p>이번에는 양이온이 가수 분해하는 경우입니다.</p>
+    <p data-at="1">빈칸 5번, 짝산. 01 소단원에서 NH₃ + H₂O ⇌ NH₄⁺ + OH⁻의 짝을 찾았던 것을 떠올립니다.</p>
+    <p data-at="2">빈칸 6번, 산성. 강산을 약염기로 적정하면 당량점이 산성인 까닭이 이것입니다.</p>
+  </aside>
+</section>
+
+<!-- 8 중성 -->
+<section class="slide" id="a3-neutral" data-title="염화 나트륨 — 중성" data-part="② 가수 분해">
+  <p class="kicker">② 가수 분해 · NaCl</p>
+  <h2>Na⁺도 Cl⁻도 물과 거의 반응하지 않는다</h2>
+  <div class="cols">
+    <div class="card"><h3>Na⁺</h3><p>강염기 NaOH에서 온 양이온 → H⁺를 내놓지도, OH⁻를 만들지도 않는다</p></div>
+    <div class="card"><h3>Cl⁻</h3><p>강산 HCl의 짝염기 → 매우 약한 염기라 물에게서 H⁺를 받지 않는다</p></div>
+  </div>
+  <p class="big center mt2" data-step="1">가수 분해가 일어나지 않으므로 NaCl 수용액은 <b class="blank" data-n="7" data-step="1">중성</b> (pH 7, 25 ℃)</p>
+  <aside class="script">
+    <p>강한 산의 짝염기는 약한 염기라는 01 소단원 내용을 다시 씁니다.</p>
+    <p data-at="1">빈칸 7번, 중성. 강산-강염기 적정의 당량점이 pH 7인 까닭입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 예측 표 + 첫 추리 답 -->
+<section class="slide" id="a3-table" data-title="어미 산·염기로 액성 예측" data-part="③ 액성 예측">
+  <p class="kicker">③ 액성 예측 · 첫 추리의 답</p>
+  <h2>어미 산과 어미 염기의 세기로 액성을 예측한다</h2>
+  <table class="ledger num">
+    <tr><th>어미 산</th><th>어미 염기</th><th>예</th><th>가수 분해하는 이온</th><th>액성 (BTB)</th></tr>
+    <tr><td>강산</td><td>강염기</td><td>NaCl, KNO₃</td><td>없음</td><td>중성 (초록)</td></tr>
+    <tr data-step="1"><td>약산</td><td>강염기</td><td>CH₃COONa, Na₂CO₃</td><td>음이온</td><td>염기성 (파랑)</td></tr>
+    <tr data-step="1"><td>강산</td><td>약염기</td><td>NH₄Cl, NH₄NO₃</td><td>양이온</td><td>산성 (노랑)</td></tr>
+  </table>
+  <p class="big center mt2" data-step="2">어미 산과 어미 염기 중 더 <b class="blank" data-n="8" data-step="2">강한</b> 쪽의 성질을 띤다 → 첫 추리의 답은 ㉡</p>
+  <aside class="script">
+    <p>표의 첫 줄은 이미 확인했습니다.</p>
+    <p data-at="1">나머지 두 줄을 학생이 먼저 채우게 합니다. 약한 쪽에서 온 이온이 가수 분해한다는 규칙이 보입니다.</p>
+    <p data-at="2">빈칸 8번, 강한. 세 가루의 BTB 색은 초록, 파랑, 노랑으로 서로 다릅니다. 답은 ㉡.</p>
+  </aside>
+</section>
+
+<!-- 10 오개념 2 -->
+<section class="slide soft" id="a3-myth2" data-title="염 수용액은 모두 중성?" data-part="③ 액성 예측">
+  <p class="kicker">③ 액성 예측 · 흔한 착각</p>
+  <h2>“염 수용액은 모두 중성이다”?</h2>
+  <svg viewBox="0 0 1400 200" width="1400" height="200" aria-label="같은 농도의 염화 암모늄, 염화 나트륨, 아세트산 나트륨 수용액에 BTB 용액을 넣어 노란색, 초록색, 파란색을 띠는 비커">
+    <path d="M295.0 8 L295.0 104 Q295.0 118 309.0 118 L391.0 118 Q405.0 118 405.0 104 L405.0 8" fill="none" stroke="#868e96" stroke-width="5"/>
+      <rect x="299.0" y="46.5" width="102" height="67.5" rx="10" fill="#ffd43b" opacity=".9"/>
+      <text x="350" y="150" font-size="24" font-weight="900" fill="#212529" text-anchor="middle">NH₄Cl</text>
+      <text x="350" y="180" font-size="19" font-weight="800" fill="#495057" text-anchor="middle">산성</text>
+      <path d="M645.0 8 L645.0 104 Q645.0 118 659.0 118 L741.0 118 Q755.0 118 755.0 104 L755.0 8" fill="none" stroke="#868e96" stroke-width="5"/>
+      <rect x="649.0" y="46.5" width="102" height="67.5" rx="10" fill="#51cf66" opacity=".9"/>
+      <text x="700" y="150" font-size="24" font-weight="900" fill="#212529" text-anchor="middle">NaCl</text>
+      <text x="700" y="180" font-size="19" font-weight="800" fill="#495057" text-anchor="middle">중성</text>
+      <path d="M995.0 8 L995.0 104 Q995.0 118 1009.0 118 L1091.0 118 Q1105.0 118 1105.0 104 L1105.0 8" fill="none" stroke="#868e96" stroke-width="5"/>
+      <rect x="999.0" y="46.5" width="102" height="67.5" rx="10" fill="#4dabf7" opacity=".9"/>
+      <text x="1050" y="150" font-size="24" font-weight="900" fill="#212529" text-anchor="middle">CH₃COONa</text>
+      <text x="1050" y="180" font-size="19" font-weight="800" fill="#495057" text-anchor="middle">염기성</text>
+  </svg>
+  <div class="cols">
+    <div class="card"><h3>× 착각</h3><p>염은 중화 반응으로 생겼으니 녹이면 언제나 중성이다.</p></div>
+    <div class="card yel" data-step="1"><h3>○ 바른 생각</h3><p>염 수용액의 액성은 어미 산과 어미 염기의 <b class="blank" data-n="9" data-step="1">세기</b>에 따라 산성, 중성, 염기성 모두 될 수 있다.</p></div>
+  </div>
+  <aside class="script">
+    <p>세 비커의 색을 보며 착각을 바로잡습니다.</p>
+    <p data-at="1">빈칸 9번, 세기. 중화는 ‘양이 같아짐’이지 ‘중성이 됨’이 아니라는 지난 시간 내용과 같은 이야기입니다.</p>
+  </aside>
+</section>
+
+<!-- 11 Kb -->
+<section class="slide" id="a3-kb" data-title="염기 이온화 상수 Kb" data-part="④ 가수 분해의 정도">
+  <p class="kicker">④ 가수 분해의 정도 · Kb</p>
+  <h2>짝염기가 OH⁻를 얼마나 만드는지 수로 나타낸다</h2>
+  <p class="eq">CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻</p>
+  <p class="eq" style="font-size:34px !important">Kb = [CH₃COOH][OH⁻] / [CH₃COO⁻]</p>
+  <p class="big" data-step="1">Kb: 염기가 물과 반응하는 평형의 평형 상수 → <b class="blank" data-n="10" data-step="1">염기 이온화 상수</b></p>
+  <p class="big" data-step="2">짝산-짝염기 쌍에서 Ka × Kb = Kw 이므로 Kb = <b class="blank" data-n="11" data-step="2">Kw</b> / Ka</p>
+  <aside class="script">
+    <p>가수 분해도 평형이므로 평형 상수로 나타낼 수 있습니다. 물은 식에 넣지 않습니다.</p>
+    <p data-at="1">빈칸 10번, 염기 이온화 상수.</p>
+    <p data-at="2">빈칸 11번, Kw. 아세트산의 Ka 식과 아세트산 이온의 Kb 식을 곱하면 [H₃O⁺][OH⁻], 곧 Kw만 남는다는 것을 칠판에 직접 보여 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 12 계산 -->
+<section class="slide soft" id="a3-calc" data-title="아세트산 나트륨 수용액의 pH" data-part="④ 가수 분해의 정도">
+  <p class="kicker">④ 가수 분해의 정도 · 계산해 보기</p>
+  <h2>0.10 M CH₃COONa 수용액의 pH는?</h2>
+  <table class="ledger plain">
+    <tr><th>단계</th><th>계산 (25 ℃, CH₃COOH의 Ka = 1.8 × 10⁻⁵)</th></tr>
+    <tr data-step="1"><td>Kb</td><td>Kb = 1.0 × 10⁻¹⁴ ÷ 1.8 × 10⁻⁵ ≈ <b class="blank" data-n="12" data-step="1">5.6 × 10⁻¹⁰</b></td></tr>
+    <tr data-step="2"><td>[OH⁻]</td><td>가수 분해가 아주 작아 [OH⁻] ≈ √(Kb × C) = √(5.6 × 10⁻¹¹) ≈ 7.5 × 10⁻⁶ M</td></tr>
+    <tr data-step="3"><td>pH</td><td>pOH ≈ 5.1 → pH = 14.0 − pOH ≈ <b class="blank" data-n="13" data-step="3">8.9</b></td></tr>
+  </table>
+  <p class="small mt" data-step="3">지난 시간 적정의 당량점(pH 8.7)은 용액이 50 mL로 묽어져 [CH₃COO⁻]가 0.050 M이었기 때문에 조금 더 낮다</p>
+  <aside class="script">
+    <p>01 소단원의 약산 pH 계산과 같은 방법입니다. 이번에는 [OH⁻]를 먼저 구합니다.</p>
+    <p data-at="1">빈칸 12번, 5.6 × 10⁻¹⁰. Kb가 아주 작으니 가수 분해는 아주 조금만 일어납니다.</p>
+    <p data-at="2">√(Kb × C) 근사를 씁니다.</p>
+    <p data-at="3">빈칸 13번, 8.9. 적정 곡선의 8.7과 왜 다른지 농도로 설명하게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 13 Ka와 염기성의 관계 -->
+<section class="slide" id="a3-compare" data-title="약한 산일수록 짝염기 염은 더 염기성" data-part="④ 가수 분해의 정도">
+  <p class="kicker">④ 가수 분해의 정도 · 비교하기</p>
+  <h2>어미 산이 약할수록 염 수용액은 더 염기성이다</h2>
+  <table class="ledger num">
+    <tr><th>어미 산의 Ka</th><th>짝염기의 Kb = Kw / Ka</th><th>같은 농도 나트륨염 수용액</th></tr>
+    <tr><td>크다 (덜 약한 산)</td><td>작다</td><td>pH가 7에 가깝다</td></tr>
+    <tr data-step="1"><td>작다 (더 약한 산)</td><td>크다</td><td>pH가 더 크다 (더 염기성)</td></tr>
+  </table>
+  <p class="big center mt2" data-step="2">약염기의 짝산도 같다 — 어미 염기가 약할수록 그 염 수용액은 더 산성이다</p>
+  <aside class="script">
+    <p>Kb = Kw / Ka 식에서 Ka가 분모에 있다는 점을 보게 합니다.</p>
+    <p data-at="1">Ka가 작은 산일수록 짝염기의 Kb가 커서 OH⁻를 더 많이 만듭니다.</p>
+    <p data-at="2">같은 논리를 짝산에도 적용하게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 14 확인 -->
+<section class="slide" id="a3-check" data-title="확인 — 액성 고르기" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>같은 농도의 수용액 중 pH가 가장 큰 것은?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">㉠ NH₄Cl</div>
+    <div class="opt wrong" data-step="1">㉡ NaCl</div>
+    <div class="opt right" data-step="1">㉢ CH₃COONa</div>
+  </div>
+  <aside class="script">
+    <p>어미 산과 어미 염기를 먼저 쓰게 한 다음 고르게 합니다.</p>
+    <p data-at="1">㉢입니다. 약산과 강염기로 된 염이라 염기성입니다. ㉠은 산성, ㉡은 중성입니다.</p>
+  </aside>
+</section>
+
+<!-- 15 정리 -->
+<section class="slide soft" id="a3-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>염 수용액이 늘 중성은 아니다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>염</b>: 산의 음이온 + 염기의 양이온으로 된 <b>새로운 물질</b> · 염의 이온이 물과 반응 = <b>가수 분해</b></li>
+    <li data-k="2" data-step="2">CH₃COO⁻ → OH⁻ 생성, <b>염기성</b> · NH₄⁺(NH₃의 <b>짝산</b>) → H₃O⁺ 생성, <b>산성</b> · NaCl → <b>중성</b></li>
+    <li data-k="3" data-step="3">어미 산·염기 중 더 <b>강한</b> 쪽의 성질 · 염 수용액의 액성은 어미 산·염기의 <b>세기</b>로 정해진다</li>
+    <li data-k="4" data-step="4">Kb = <b>염기 이온화 상수</b> = <b>Kw</b> / Ka · CH₃COO⁻의 Kb ≈ <b>5.6 × 10⁻¹⁰</b> · 0.10 M CH₃COONa의 pH ≈ <b>8.9</b></li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 16 문제 -->
+<section class="slide" id="a3-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 탄산 나트륨(Na₂CO₃) 수용액의 액성은? (어미 산 H₂CO₃는 약산)</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 산성</div>
+        <div class="opt wrong" data-step="1">㉡ 중성</div>
+        <div class="opt right" data-step="1">㉢ 염기성</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. NH₃의 Kb가 1.8 × 10⁻⁵일 때 NH₄⁺의 Ka는? (25 ℃)</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 1.8 × 10⁻⁵</div>
+        <div class="opt right" data-step="2">㉡ 5.6 × 10⁻¹⁰</div>
+        <div class="opt wrong" data-step="2">㉢ 1.0 × 10⁻⁷</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉢. 약산과 강염기 NaOH로 된 염입니다. 세탁용 소다가 미끈거리는 까닭입니다.</p>
+    <p data-at="2">2번은 ㉡. Ka = Kw / Kb = 1.0 × 10⁻¹⁴ ÷ 1.8 × 10⁻⁵입니다. 아세트산과 암모니아의 값이 우연히 같아 숫자도 같습니다.</p>
+  </aside>
+</section>
+
+<!-- 17 교실에서 해 보기 · 다음 시간 -->
+<section class="slide dark" id="a3-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>염 수용액의 액성 예측하고 확인하기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 실험</h3><p>NaCl, CH₃COONa, NH₄Cl, NaHCO₃ 수용액의 액성을 어미 산과 어미 염기로 먼저 예측하고, BTB 용액과 pH 미터로 확인해 보자. 예측과 다른 결과가 있으면 그 까닭을 토의해 보자.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 04 완충 작용</h3><p>약산과 그 짝염기를 함께 넣은 용액은 산이나 염기를 조금 넣어도 pH가 거의 변하지 않습니다. 우리 혈액이 바로 그런 용액입니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>NaHCO₃는 HCO₃⁻가 양쪽성이라 약한 염기성을 띠므로 토의 거리가 됩니다. 시약은 소량만 쓰고 보안경을 쓰게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
