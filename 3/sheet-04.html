@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 탄소 화합물과 과학·기술·사회 (화학 반응의 세계 Ⅲ 04)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-04.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-04.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">화학 반응의 세계 · Ⅲ 탄소 화합물과 반응 · 04 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 탄소 화합물과 과학·기술·사회</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~14)</p>
+
+  <h2>① 생활을 바꾼 탄소 화합물</h2>
+  <ul>
+    <li>버드나무 껍질 → 효과를 내는 성분 <b class="blank" data-n="1">살리실산</b> → 작용기를 바꾸어 만든 <b class="blank" data-n="2">아스피린</b> (하이드록시기를 <b class="blank" data-n="3">에스터</b>로 바꾸어 위 자극을 줄임)</li>
+    <li>나일론 · 폴리에스터 같은 <b class="blank" data-n="4">합성 섬유</b> : 질기고 잘 마르며 값이 싸다.</li>
+    <li>첨가 · 축합 중합으로 만든 <b class="blank" data-n="5">플라스틱</b> : 가볍고 단단하며 모양을 쉽게 만들 수 있다.</li>
+  </ul>
+
+  <h2>② 플라스틱 문제</h2>
+  <ul>
+    <li>원유 → 단위체 → 중합 → 제품 · 사용 → 버림 → 매립(오래 남음) · 소각(CO₂ 배출) · 다시 원료나 제품으로 쓰는 <b class="blank" data-n="6">재활용</b> (같은 종류끼리 분리해야 쉽다)</li>
+    <li>대부분의 플라스틱은 자연에서 잘 <b class="blank" data-n="7">분해</b>되지 않는다 → 햇빛 · 파도에 잘게 부서진 <b class="blank" data-n="8">미세 플라스틱</b> (보통 5 mm 보다 작은 조각)</li>
+  </ul>
+
+  <h2>③ 대안과 판단</h2>
+  <ul>
+    <li>미생물이 분해할 수 있는 <b class="blank" data-n="9">생분해성 플라스틱</b> (예 : PLA) · 원유 대신 식물에서 원료를 얻는 <b class="blank" data-n="10">바이오 기반</b> 원료</li>
+    <li>분해에는 알맞은 <b class="blank" data-n="11">조건</b>(온도 · 습도 · 미생물)이 필요하다 → 바다 · 일반 흙에서는 분해가 훨씬 느리다.</li>
+    <li>안전성은 '<b class="blank" data-n="12">천연</b>인가 합성인가'로 정해지지 않는다 → 물질의 성질과 쓰는 양으로 판단</li>
+    <li>사회에 주는 좋은 점 <b class="blank" data-n="13">편익</b>과 생길 수 있는 해 <b class="blank" data-n="14">위험</b>을 함께 따져 쓰임을 정한다.</li>
+  </ul>
+  <table>
+    <tr><th style="width:30%">놓인 곳</th><th>생분해성 플라스틱(PLA)</th></tr>
+    <tr><td>산업용 퇴비화 시설</td><td>높은 온도 · 습도, 미생물이 많아 비교적 빨리 분해</td></tr>
+    <tr><td>바다 · 일반 흙</td><td>조건이 맞지 않아 분해가 훨씬 느리다</td></tr>
+  </table>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 살리실산 → 아스피린, 바뀐 것은? <span class="ans">→ ㉠</span><br>
+      ㉠ 작용기 &nbsp; ㉡ 탄소 원자의 원자가 전자 수 &nbsp; ㉢ 아무것도 바뀌지 않았다</p>
+    <p>2. 미세 플라스틱이 생기는 까닭은? <span class="ans">→ ㉡</span><br>
+      ㉠ 플라스틱이 물에 녹아서 &nbsp; ㉡ 잘 분해되지 않고 잘게 부서져서 &nbsp; ㉢ 미생물이 빠르게 분해해서</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>일회용 플라스틱 제품 하나를 골라 '편익'과 '위험'이라는 낱말을 넣어 사용 원칙을 한 문장으로 쓰세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-04.html · 화학 반응의 세계 Ⅲ 04</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

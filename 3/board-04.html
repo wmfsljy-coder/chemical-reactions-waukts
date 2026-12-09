@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 탄소 화합물과 과학·기술·사회 (화학 반응의 세계 Ⅲ 04)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  table.tb { border-collapse: collapse; font-size: 28px; width: 100%; }
+  table.tb td, table.tb th { border: 2px solid var(--line); padding: 12px 18px; text-align: center; line-height: 1.4; }
+  table.tb th { background: var(--soft); }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #c4-quiz .opt, #c4-check .opt { font-size: 26px; padding: 14px 22px; }
+  .c3 .card h3 { font-size: 28px; } .c3 .card p { font-size: 24px; line-height: 1.45; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="c4-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="가운데 받침 위에 놓인 저울. 왼쪽 접시에는 알약과 옷, 오른쪽 접시에는 버려진 플라스틱 병이 놓여 있다">
+      <line x1="800" y1="120" x2="800" y2="400" stroke="#dee2e6" stroke-width="10"/><path d="M720 420 L 880 420 L 800 390 Z" fill="#dee2e6"/>
+      <line x1="520" y1="150" x2="1080" y2="150" stroke="#ffd43b" stroke-width="10"/>
+      <path d="M440 260 L 600 260 L 580 290 L 460 290 Z" fill="#74c0fc"/><path d="M1000 260 L 1160 260 L 1140 290 L 1020 290 Z" fill="#ff8787"/>
+      <g stroke="#adb5bd" stroke-width="3"><line x1="520" y1="150" x2="450" y2="260"/><line x1="520" y1="150" x2="590" y2="260"/><line x1="1080" y1="150" x2="1010" y2="260"/><line x1="1080" y1="150" x2="1150" y2="260"/></g>
+      <g><rect x="470" y="225" width="44" height="22" rx="11" fill="#fff"/><rect x="525" y="205" width="50" height="45" rx="6" fill="#ffd43b"/></g>
+      <g><rect x="1050" y="190" width="40" height="66" rx="10" fill="#c9d4ee"/><rect x="1060" y="178" width="20" height="14" fill="#c9d4ee"/><rect x="1100" y="232" width="40" height="24" rx="4" fill="#868e96" transform="rotate(-20 1120 244)"/></g>
+      <text x="1590" y="510" font-size="18" fill="#c9d4ee" text-anchor="end">⚠ 단순하게 그린 모식도</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 반응의 세계 · Ⅲ 탄소 화합물과 반응 · 04</p>
+    <h1>탄소 화합물과 과학·기술·사회</h1>
+    <p class="sub" data-step="1">편리함과 문제를 함께 저울에 올리면</p>
+  </div>
+  <aside class="script">
+    <p>이 과목의 마지막 소단원입니다. 지금까지 배운 탄소 화합물의 반응이 약, 옷, 플라스틱으로 우리 삶을 어떻게 바꾸었는지, 그리고 어떤 숙제를 남겼는지 봅니다. 학습지 빈칸 번호가 화면 번호와 같아요.</p>
+    <p data-at="1">저울 그림을 가리키며, 오늘은 한쪽만 보지 않는 연습을 한다고 말합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 · 첫 추리 -->
+<section class="slide soft" id="c4-hook" data-title="첫 추리 — 생분해성 컵을 바다에 버리면" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>'생분해성' 플라스틱 컵을 바다에 버리면?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>어떤 일회용 컵에 '생분해성 플라스틱'이라고 적혀 있다.</p>
+      <p class="mt">누군가 "어차피 분해되니까 바다에 버려도 괜찮아."라고 말했다.</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 금방 분해되니 괜찮다</div>
+        <div class="opt">㉡ 조건이 맞아야 분해된다</div>
+        <div class="opt">㉢ 전혀 분해되지 않는다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>'생분해성'이라는 말만 보고 판단하기 쉽습니다. 분해가 일어나려면 무엇이 필요할지 생각해 보게 합니다.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="c4-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>의약품</b><span>자연에서 찾고 반응으로 고친다</span></div>
+    <div class="card"><b>플라스틱</b><span>편리함과 쓰레기 문제</span></div>
+    <div class="card"><b>생분해성</b><span>대안과 그 한계 · 재활용</span></div>
+    <div class="card"><b>편익과 위험</b><span>함께 따져 결정하기</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~14번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 아스피린 -->
+<section class="slide" id="c4-aspirin" data-title="버드나무 껍질에서 아스피린까지" data-part="① 생활을 바꾼 탄소 화합물">
+  <p class="kicker">① 생활을 바꾼 탄소 화합물 · 의약품</p>
+  <h2>버드나무 껍질에서 아스피린까지</h2>
+  <svg viewBox="0 0 1400 250" width="1400" height="250" aria-label="버드나무 껍질 속 물질에서 살리실산을 얻었고, 살리실산의 하이드록시기를 에스터로 바꾸어 위를 덜 자극하는 아스피린을 만들었다">
+    <defs><marker id="c4-a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g font-size="28" font-weight="900" text-anchor="middle">
+      <rect x="60" y="50" width="300" height="120" rx="18" fill="#ebfbee" stroke="#2f9e44" stroke-width="4"/><text x="210" y="100" fill="#2b8a3e">버드나무 껍질</text><text x="210" y="140" font-size="22" fill="#495057">예부터 통증 · 열에 썼다</text>
+      <g data-step="1"><rect x="550" y="50" width="300" height="120" rx="18" fill="#fff3bf" stroke="#f08c00" stroke-width="4"/><text x="700" y="100" fill="#e67700">살리실산</text><text x="700" y="140" font-size="22" fill="#495057">효과는 있지만 위를 자극</text></g>
+      <g data-step="2"><rect x="1040" y="50" width="300" height="120" rx="18" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="1190" y="100" fill="#1864ab">아스피린</text><text x="1190" y="140" font-size="22" fill="#495057">작용기를 바꿈</text></g>
+    </g>
+    <g data-step="1"><line x1="370" y1="110" x2="540" y2="110" stroke="#161b28" stroke-width="5" marker-end="url(#c4-a1)"/><text x="455" y="94" font-size="22" font-weight="800" fill="#495057" text-anchor="middle">성분을 찾음</text></g>
+    <g data-step="2"><line x1="860" y1="110" x2="1030" y2="110" stroke="#161b28" stroke-width="5" marker-end="url(#c4-a1)"/><text x="945" y="94" font-size="22" font-weight="800" fill="#495057" text-anchor="middle">화학 반응</text></g>
+    <text x="1395" y="244" font-size="18" fill="#7b8598" text-anchor="end">⚠ 개발 과정을 단순하게 나타낸 흐름도</text>
+  </svg>
+  <p class="center"><span data-step="1">효과를 내는 성분 <b class="blank" data-n="1" data-step="1">살리실산</b></span><span data-step="2"> · 작용기를 바꾸어 만든 <b class="blank" data-n="2" data-step="2">아스피린</b></span><span data-step="3"> · 하이드록시기를 <b class="blank" data-n="3" data-step="3">에스터</b>로 바꿈</span></p>
+  <aside class="script">
+    <p>버드나무 껍질은 오래전부터 통증과 열을 줄이는 데 쓰였습니다.</p>
+    <p data-at="1">빈칸 1번, 살리실산. 껍질 속 물질에서 효과를 내는 살리실산을 얻었지만, 위를 심하게 자극하는 문제가 있었어요.</p>
+    <p data-at="2">빈칸 2번, 아스피린. 19세기 말 살리실산을 화학 반응으로 바꾸어 아스피린을 만들었고, 지금까지 널리 쓰입니다.</p>
+    <p data-at="3">빈칸 3번, 에스터. 살리실산의 하이드록시기를 에스터로 바꾼 것입니다. 지난 시간까지 배운 작용기 변화가 의약품 개발에 그대로 쓰인 예예요. 그래도 아스피린 역시 위장 부작용이 있어 정해진 양을 지켜야 합니다.</p>
+  </aside>
+</section>
+
+<!-- 5 합성 섬유 · 플라스틱 -->
+<section class="slide soft" id="c4-life" data-title="합성 섬유와 플라스틱" data-part="① 생활을 바꾼 탄소 화합물">
+  <p class="kicker">① 생활을 바꾼 탄소 화합물 · 옷과 물건</p>
+  <h2>고분자가 바꾼 옷장과 부엌</h2>
+  <div class="cols c3" style="grid-template-columns:repeat(3,1fr)">
+    <div class="card" data-step="1"><h3>합성 섬유</h3><p>나일론 · 폴리에스터는 질기고 잘 마르며 값이 싸다</p><p class="small mt">운동복, 등산복, 그물, 칫솔모</p></div>
+    <div class="card" data-step="2"><h3>플라스틱</h3><p>가볍고 단단하며 원하는 모양으로 쉽게 만들 수 있다</p><p class="small mt">포장재, 의료용 주사기, 전자 제품</p></div>
+    <div class="card" data-step="3"><h3>무엇이 달라졌나</h3><p>천연 재료가 모자라던 쓰임을 채우고, 일회용 의료 기구로 위생도 나아졌다</p></div>
+  </div>
+  <p class="center mt2"><span data-step="1">나일론 · 폴리에스터 같은 <b class="blank" data-n="4" data-step="1">합성 섬유</b></span><span data-step="2"> · 첨가 · 축합 중합으로 만든 <b class="blank" data-n="5" data-step="2">플라스틱</b></span></p>
+  <aside class="script">
+    <p>지난 시간 중합 반응으로 만든 고분자가 생활에서 어떻게 쓰이는지 봅니다.</p>
+    <p data-at="1">빈칸 4번, 합성 섬유. 나일론과 폴리에스터는 비단이나 면보다 질기고 빨리 마르며 값이 쌉니다.</p>
+    <p data-at="2">빈칸 5번, 플라스틱. 가볍고 단단하며 모양을 마음대로 만들 수 있어 포장재부터 의료 기구까지 쓰여요.</p>
+    <p data-at="3">일회용 주사기처럼 위생과 안전을 높인 쓰임도 많습니다. 이것이 저울의 '편익' 쪽입니다.</p>
+  </aside>
+</section>
+
+<!-- 6 플라스틱의 생애 -->
+<section class="slide" id="c4-cycle" data-title="플라스틱의 생애 주기" data-part="② 플라스틱 문제">
+  <p class="kicker">② 플라스틱 문제 · 어디서 와서 어디로 가나</p>
+  <h2>플라스틱의 한살이</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="원유에서 단위체를 얻고, 중합해 플라스틱 제품을 만들어 쓴 뒤 버린다. 버린 플라스틱은 매립, 소각, 재활용으로 나뉘며 재활용된 것은 다시 제품이 된다">
+    <defs><marker id="c4-a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker>
+      <marker id="c4-a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2f9e44"/></marker></defs>
+    <g font-size="26" font-weight="900" text-anchor="middle">
+      <rect x="20" y="60" width="200" height="80" rx="16" fill="#f1f3f5" stroke="#495057" stroke-width="4"/><text x="120" y="110" fill="#161b28">원유</text>
+      <rect x="300" y="60" width="200" height="80" rx="16" fill="#f1f3f5" stroke="#495057" stroke-width="4"/><text x="400" y="110" fill="#161b28">단위체</text>
+      <rect x="580" y="60" width="220" height="80" rx="16" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="4"/><text x="690" y="110" fill="#1864ab">제품 · 사용</text>
+      <rect x="880" y="60" width="200" height="80" rx="16" fill="#fff3bf" stroke="#f08c00" stroke-width="4"/><text x="980" y="110" fill="#e67700">버림</text>
+      <g data-step="1"><rect x="1160" y="10" width="220" height="60" rx="14" fill="#ffe3e3" stroke="#f03e3e" stroke-width="3"/><text x="1270" y="50" font-size="22" fill="#c92a2a">매립 (오래 남음)</text>
+        <rect x="1160" y="90" width="220" height="60" rx="14" fill="#ffe3e3" stroke="#f03e3e" stroke-width="3"/><text x="1270" y="130" font-size="22" fill="#c92a2a">소각 (CO₂ 배출)</text></g>
+      <g data-step="2"><rect x="880" y="200" width="200" height="70" rx="16" fill="#ebfbee" stroke="#2f9e44" stroke-width="4"/><text x="980" y="245" fill="#2b8a3e">재활용</text></g>
+    </g>
+    <g stroke="#161b28" stroke-width="5"><line x1="222" y1="100" x2="292" y2="100" marker-end="url(#c4-a2)"/><line x1="502" y1="100" x2="572" y2="100" marker-end="url(#c4-a2)"/><line x1="802" y1="100" x2="872" y2="100" marker-end="url(#c4-a2)"/></g>
+    <g data-step="1" stroke="#161b28" stroke-width="4"><line x1="1082" y1="85" x2="1152" y2="45" marker-end="url(#c4-a2)"/><line x1="1082" y1="110" x2="1152" y2="120" marker-end="url(#c4-a2)"/></g>
+    <g data-step="2" stroke="#2f9e44" stroke-width="5" fill="none"><line x1="980" y1="142" x2="980" y2="192" marker-end="url(#c4-a3)"/><path d="M878 235 C 760 235, 690 200, 690 148" marker-end="url(#c4-a3)"/></g>
+    <g font-size="20" font-weight="800" fill="#495057" text-anchor="middle"><text x="260" y="170">분리 · 정제</text><text x="540" y="170">중합</text></g>
+    <text x="1395" y="296" font-size="18" fill="#7b8598" text-anchor="end">⚠ 흐름만 단순하게 나타낸 순환도</text>
+  </svg>
+  <p class="center"><span data-step="2">버린 플라스틱을 다시 원료나 제품으로 쓰는 <b class="blank" data-n="6" data-step="2">재활용</b></span><span data-step="3"> · 같은 종류끼리 분리해야 재활용이 쉽다</span></p>
+  <aside class="script">
+    <p>대부분의 플라스틱은 원유에서 얻은 단위체를 중합해 만듭니다. 제품으로 쓰이다 버려지지요.</p>
+    <p data-at="1">버린 플라스틱은 묻거나 태웁니다. 묻으면 오래 남고, 태우면 이산화 탄소 같은 기체가 나옵니다.</p>
+    <p data-at="2">빈칸 6번, 재활용. 초록색 화살표처럼 다시 원료나 제품으로 돌리면 순환이 생깁니다.</p>
+    <p data-at="3">PE, PP, PET 처럼 고분자 종류가 다르면 성질이 달라 섞이면 재활용이 어렵습니다. 지난 시간 재활용 표시를 찾아본 까닭이에요.</p>
+  </aside>
+</section>
+
+<!-- 7 분해되지 않는 문제 · 미세 플라스틱 -->
+<section class="slide soft" id="c4-micro" data-title="미세 플라스틱" data-part="② 플라스틱 문제">
+  <p class="kicker">② 플라스틱 문제 · 장점이 단점이 되다</p>
+  <h2>튼튼해서 오래 쓰고, 그래서 오래 남는다</h2>
+  <div class="cols">
+    <div class="card" data-step="1">
+      <h3>잘 분해되지 않는다</h3>
+      <p>대부분의 플라스틱은 자연에서 미생물이 쉽게 분해하지 못해 버려진 뒤에도 매우 오랫동안 남는다.</p>
+    </div>
+    <div class="card" data-step="2" style="border:4px solid #f03e3e">
+      <h3>잘게 부서진다</h3>
+      <p>햇빛 · 파도에 부서져 아주 작은 조각이 되고, 바다 생물의 몸속에서도 발견된다.</p>
+      <p class="mt small">보통 지름 5 mm 보다 작은 조각을 미세 플라스틱이라 부른다</p>
+    </div>
+  </div>
+  <p class="center mt2"><span data-step="1">자연에서 잘 <b class="blank" data-n="7" data-step="1">분해</b>되지 않는다</span><span data-step="2"> · 잘게 부서진 <b class="blank" data-n="8" data-step="2">미세 플라스틱</b></span></p>
+  <aside class="script">
+    <p>플라스틱이 튼튼하다는 장점이 버려진 뒤에는 단점이 됩니다.</p>
+    <p data-at="1">빈칸 7번, 분해. 긴 탄소 사슬을 끊는 미생물이 자연에 많지 않아, 쓰레기가 매우 오랫동안 남습니다.</p>
+    <p data-at="2">빈칸 8번, 미세 플라스틱. 사라진 것처럼 보여도 실제로는 눈에 안 보일 만큼 작게 부서진 것이에요. 바다 생물이 먹고, 먹이 사슬을 따라 이동할 수 있다는 우려가 있습니다. 건강 영향은 아직 연구 중이라는 점도 정확히 말해 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 8 대안 -->
+<section class="slide" id="c4-alt" data-title="대안 — 생분해성과 바이오 기반 플라스틱" data-part="③ 대안과 판단">
+  <p class="kicker">③ 대안과 판단 · 새로 만드는 플라스틱</p>
+  <h2>미생물이 분해하는 플라스틱, 식물에서 얻는 원료</h2>
+  <div class="cols">
+    <div class="card" data-step="1">
+      <h3>생분해성 플라스틱</h3>
+      <p>미생물이 분해해 이산화 탄소와 물 등으로 바꿀 수 있도록 만든 플라스틱</p>
+      <p class="mt small">예 : 폴리락트산(PLA) — 에스터 결합으로 이어진 폴리에스터의 한 종류</p>
+    </div>
+    <div class="card" data-step="2">
+      <h3>바이오 기반 원료</h3>
+      <p>원유 대신 옥수수 · 사탕수수 같은 식물의 녹말이나 당에서 단위체를 얻는다</p>
+      <p class="mt small">PLA 는 식물의 녹말에서 얻은 젖산을 단위체로 만든다</p>
+    </div>
+  </div>
+  <p class="center mt2"><span data-step="1">미생물이 분해할 수 있는 <b class="blank" data-n="9" data-step="1">생분해성 플라스틱</b></span><span data-step="2"> · 식물에서 얻는 <b class="blank" data-n="10" data-step="2">바이오 기반</b> 원료</span></p>
+  <aside class="script">
+    <p>과학자들은 문제를 줄이는 새 플라스틱을 연구하고 있습니다.</p>
+    <p data-at="1">빈칸 9번, 생분해성 플라스틱. 미생물이 분해할 수 있도록 만든 것입니다. PLA 는 에스터 결합으로 이어져 있어, 지난 시간에 배운 가수 분해로 사슬이 끊어질 수 있어요.</p>
+    <p data-at="2">빈칸 10번, 바이오 기반. 원유 대신 식물에서 원료를 얻습니다. 다만 원료 작물을 기르는 데 땅과 물이 든다는 점도 함께 따져야 해요.</p>
+  </aside>
+</section>
+
+<!-- 9 생분해성의 조건 · 첫 추리의 답 -->
+<section class="slide soft" id="c4-cond" data-title="생분해성 플라스틱의 한계" data-part="③ 대안과 판단">
+  <p class="kicker">③ 대안과 판단 · 첫 추리의 답</p>
+  <h2>'생분해성'도 아무 데서나 금방 사라지지 않는다</h2>
+  <table class="tb">
+    <tr><th style="width:30%">놓인 곳</th><th>PLA 같은 생분해성 플라스틱</th></tr>
+    <tr data-step="1"><th>산업용 퇴비화 시설</th><td>높은 온도 · 습도, 미생물이 많아 비교적 빨리 분해</td></tr>
+    <tr data-step="2"><th>바다 · 일반 흙</th><td>온도가 낮고 조건이 맞지 않아 분해가 훨씬 느리다</td></tr>
+    <tr data-step="2"><th>일반 쓰레기와 섞이면</th><td>재활용 과정에 섞여 오히려 방해가 될 수 있다</td></tr>
+  </table>
+  <p class="center mt2"><span data-step="1">분해에는 알맞은 <b class="blank" data-n="11" data-step="1">조건</b>(온도 · 습도 · 미생물)이 필요하다</span><span data-step="3"> · 첫 추리의 답은 <b>㉡</b></span></p>
+  <aside class="script">
+    <p>그렇다면 생분해성 컵은 아무 데나 버려도 될까요?</p>
+    <p data-at="1">빈칸 11번, 조건. PLA 는 높은 온도와 습도가 유지되는 산업용 퇴비화 시설에서 비교적 빨리 분해됩니다.</p>
+    <p data-at="2">하지만 차가운 바다나 일반 흙에서는 분해가 훨씬 느리고, 일반 플라스틱과 섞이면 재활용을 방해할 수도 있어요.</p>
+    <p data-at="3">그래서 첫 추리의 답은 ㉡입니다. '생분해성'은 버려도 된다는 뜻이 아니라, 알맞은 조건에서 처리하면 분해된다는 뜻이에요. 대안에도 한계가 있다는 점이 오늘의 핵심입니다.</p>
+  </aside>
+</section>
+
+<!-- 10 천연은 늘 안전할까 -->
+<section class="slide" id="c4-natural" data-title="천연 물질은 늘 안전할까" data-part="③ 대안과 판단">
+  <p class="kicker">③ 대안과 판단 · 출처보다 성질과 양</p>
+  <h2>'천연'이면 안전하고 '합성'이면 위험할까?</h2>
+  <div class="cols">
+    <div class="card" data-step="1" style="border:4px solid #f03e3e">
+      <h3>천연이지만 위험한 것</h3>
+      <p>복어의 독, 독버섯의 독은 모두 자연에서 만들어진 물질이다.</p>
+    </div>
+    <div class="card" data-step="2" style="border:4px solid #1c7ed6">
+      <h3>합성이지만 생명을 지키는 것</h3>
+      <p>합성 의약품은 효과와 부작용을 시험해 알맞은 양을 정해 쓴다.</p>
+    </div>
+  </div>
+  <p class="center mt2"><span data-step="1">안전성은 '<b class="blank" data-n="12" data-step="1">천연</b>인가 합성인가'로 정해지지 않는다</span><span data-step="3"> · 물질의 성질과 쓰는 양으로 판단</span></p>
+  <aside class="script">
+    <p>광고에서 '천연 성분이라 안전하다'는 말을 자주 봅니다.</p>
+    <p data-at="1">빈칸 12번, 천연. 복어 독이나 독버섯 독처럼 자연에서 만들어진 물질도 아주 위험할 수 있어요.</p>
+    <p data-at="2">반대로 아스피린 같은 합성 의약품은 효과와 부작용을 시험해 안전하게 쓸 양을 정합니다.</p>
+    <p data-at="3">그러니 출처만 보고 판단하지 말고, 그 물질이 어떤 성질을 가지는지, 얼마나 쓰는지를 따져야 합니다.</p>
+  </aside>
+</section>
+
+<!-- 11 편익과 위험 -->
+<section class="slide soft" id="c4-balance" data-title="편익과 위험의 저울" data-part="③ 대안과 판단">
+  <p class="kicker">③ 대안과 판단 · 결정하는 법</p>
+  <h2>좋은 점과 위험을 함께 올려 놓기</h2>
+  <svg viewBox="0 0 1400 280" width="1400" height="280" aria-label="저울의 왼쪽 접시에는 편익, 오른쪽 접시에는 위험이 놓여 있다. 일회용 플라스틱 빨대를 예로 편익과 위험을 나열한다">
+    <line x1="700" y1="40" x2="700" y2="250" stroke="#495057" stroke-width="8"/><path d="M640 270 L 760 270 L 700 245 Z" fill="#495057"/>
+    <line x1="360" y1="60" x2="1040" y2="60" stroke="#495057" stroke-width="8"/>
+    <g stroke="#adb5bd" stroke-width="3"><line x1="360" y1="60" x2="250" y2="130"/><line x1="360" y1="60" x2="470" y2="130"/><line x1="1040" y1="60" x2="930" y2="130"/><line x1="1040" y1="60" x2="1150" y2="130"/></g>
+    <path d="M230 130 L 490 130 L 470 160 L 250 160 Z" fill="#74c0fc"/><path d="M910 130 L 1170 130 L 1150 160 L 930 160 Z" fill="#ff8787"/>
+    <g font-size="26" font-weight="900" text-anchor="middle"><text x="360" y="200" fill="#1864ab">편익</text><text x="1040" y="200" fill="#c92a2a">위험</text></g>
+    <g data-step="2" font-size="22" font-weight="800" text-anchor="middle"><text x="360" y="236" fill="#1864ab">값싸고 위생적 · 가볍다</text><text x="1040" y="236" fill="#c92a2a">쓰레기 · 미세 플라스틱</text></g>
+    <text x="700" y="30" font-size="22" font-weight="900" fill="#495057" text-anchor="middle" data-step="2">예 : 일회용 플라스틱 빨대</text>
+    <text x="1395" y="276" font-size="18" fill="#7b8598" text-anchor="end">⚠ 생각을 돕는 그림</text>
+  </svg>
+  <p class="center"><span data-step="1">사회에 주는 좋은 점 <b class="blank" data-n="13" data-step="1">편익</b></span><span data-step="1"> · 생길 수 있는 해 <b class="blank" data-n="14" data-step="1">위험</b></span><span data-step="3"> · 둘을 함께 따져 쓰임을 정한다</span></p>
+  <aside class="script">
+    <p>합성 물질을 쓸지 말지는 어떻게 정할까요?</p>
+    <p data-at="1">빈칸 13번 편익, 14번 위험. 좋은 점과 생길 수 있는 해를 한쪽씩 올려 놓습니다.</p>
+    <p data-at="2">일회용 빨대를 예로 들면, 값싸고 위생적이지만 쓰레기와 미세 플라스틱 문제가 있지요.</p>
+    <p data-at="3">어느 한쪽만 보면 결정이 쉬워 보이지만, 둘을 함께 따지면 '꼭 필요한 곳에만 쓰기', '대체 재료 쓰기' 같은 판단이 나옵니다. 정답이 하나가 아니라는 점을 말해 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="c4-check" data-title="확인 — 생분해성 플라스틱" data-part="정리">
+  <p class="kicker">확인</p>
+  <h2>생분해성 플라스틱에 대한 설명으로 옳은 것은?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 어디에 버려도 몇 주 안에 모두 분해된다</div>
+      <div class="opt right" data-step="1">㉡ 알맞은 온도 · 습도 · 미생물 조건에서 분해가 빨라진다</div>
+      <div class="opt wrong" data-step="1">㉢ 천연 원료로 만들었으니 버려도 해가 전혀 없다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 해요. 오늘의 두 오개념을 그대로 보기로 넣었습니다.</p>
+    <p data-at="1">㉡입니다. 조건이 맞지 않으면 오래 남고, 원료가 천연이라는 것만으로 안전하다고 할 수 없어요.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="c4-summary" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>탄소 화합물과 우리 사회</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>의약품</b>: 살리실산의 작용기를 바꾸어 아스피린 · 자연에서 찾고 반응으로 고친다</li>
+    <li data-k="2" data-step="2"><b>플라스틱</b>: 가볍고 값싸지만 잘 분해되지 않아 쓰레기 · 미세 플라스틱</li>
+    <li data-k="3" data-step="3"><b>대안</b>: 재활용 · 생분해성 · 바이오 기반 — 분해에는 조건이 필요하다</li>
+    <li data-k="4" data-step="4"><b>판단</b>: 천연 · 합성보다 성질과 양 · 편익과 위험을 함께 따진다</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 저울 그림으로 돌아가, 오늘 본 물질 하나를 골라 양쪽에 무엇을 올릴지 말하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="c4-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 살리실산 → 아스피린, 바뀐 것은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="1">㉠ 작용기</div>
+        <div class="opt wrong" data-step="1">㉡ 탄소 원자의 원자가 전자 수</div>
+        <div class="opt wrong" data-step="1">㉢ 아무것도 바뀌지 않았다</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 미세 플라스틱이 생기는 까닭은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 플라스틱이 물에 녹아서</div>
+        <div class="opt right" data-step="2">㉡ 잘 분해되지 않고 잘게 부서져서</div>
+        <div class="opt wrong" data-step="2">㉢ 미생물이 빠르게 분해해서</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉠. 하이드록시기를 에스터로 바꾸었습니다.</p>
+    <p data-at="2">2번은 ㉡. 분해되지 않은 채 햇빛 · 파도에 잘게 부서진 것입니다.</p>
+  </aside>
+</section>
+
+<!-- 15 교실 활동·과목 마무리 -->
+<section class="slide dark" id="c4-next" data-title="교실에서 해 보기 · 과목 마무리" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>합성 물질 하나를 저울에 올려 토의하기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동 · 생각해 볼 질문</h3><p>일회용 컵, 합성 세제, 나일론 그물, 진통제 중 하나를 골라 편익과 위험을 근거와 함께 조사하고, 우리 학교에서 실천할 수 있는 사용 원칙을 한 문장으로 제안해 보세요.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>과목 마무리 · 화학 반응의 세계</h3><p>산 · 염기, 산화 · 환원, 탄소 화합물의 반응을 한 장의 개념도로 이어 보세요. 세 단원에 모두 나온 물질은 무엇일까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>모둠별 제안을 칠판에 모아 서로 다른 근거를 비교하게 합니다. 의견이 달라도 근거로 이야기하도록 안내해요. 마지막 개념도 질문은 과목 전체 복습으로 씁니다. 아세트산처럼 산이면서 탄소 화합물인 물질을 찾게 하면 좋아요.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
