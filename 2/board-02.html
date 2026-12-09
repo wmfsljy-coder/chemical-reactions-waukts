@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 화학 전지 (화학 반응의 세계 Ⅱ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  table.tb { border-collapse: collapse; font-size: 28px; width: 100%; }
+  table.tb td, table.tb th { border: 2px solid var(--line); padding: 12px 18px; text-align: center; line-height: 1.4; }
+  table.tb th { background: var(--soft); }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #r2-quiz .opt, #r2-check .opt { font-size: 27px; padding: 14px 22px; }
+  .eq { font-size: 38px; font-weight: 900; text-align: center; margin: 6px 0 14px; }
+  .ox { color: #c92a2a; } .re { color: #1864ab; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="r2-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="아연판과 구리판이 도선으로 이어지고 도선 가운데에 전압계가 있는 모식도">
+      <path d="M620 140 L 620 70 L 980 70 L 980 140" fill="none" stroke="#dee2e6" stroke-width="6"/>
+      <circle cx="800" cy="70" r="40" fill="#1c2333" stroke="#ffd43b" stroke-width="6"/><text x="800" y="86" font-size="42" font-weight="900" fill="#ffd43b" text-anchor="middle">V</text>
+      <rect x="595" y="140" width="50" height="260" rx="6" fill="#adb5bd"/><text x="620" y="440" font-size="40" font-weight="900" fill="#dee2e6" text-anchor="middle">Zn</text>
+      <rect x="955" y="140" width="50" height="260" rx="6" fill="#e8590c"/><text x="980" y="440" font-size="40" font-weight="900" fill="#ffc9a8" text-anchor="middle">Cu</text>
+      <text x="1590" y="510" font-size="18" fill="#c9d4ee" text-anchor="end">⚠ 단순하게 그린 모식도</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 반응의 세계 · Ⅱ 산화·환원 반응 · 02</p>
+    <h1>화학 전지</h1>
+    <p class="sub" data-step="1">주고받던 전자를 도선으로 돌리면</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에 아연이 구리 이온에게 전자를 넘겨 주는 반응을 봤습니다. 오늘은 그 전자를 도선으로 흐르게 해서 전기를 얻는 장치, 화학 전지를 봅니다. 학습지 빈칸 번호가 화면 번호와 같아요.</p>
+    <p data-at="1">지난 시간 마지막 질문을 다시 꺼내고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 · 첫 추리 -->
+<section class="slide soft" id="r2-hook" data-title="첫 추리 — 염다리를 빼면" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>염다리를 빼면 전압계 바늘이 0으로 떨어진다</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>아연판을 넣은 황산 아연 수용액과 구리판을 넣은 황산 구리(Ⅱ) 수용액을 도선과 전압계로 잇고, 두 용액은 염다리로 이었다.</p>
+      <p class="mt">염다리를 빼는 순간 전압계 바늘이 0으로 떨어졌다.</p>
+    </div>
+    <div class="card yel">
+      <h3>염다리는 무슨 일을 할까?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 전자가 염다리를 지나 한 바퀴 돈다</div>
+        <div class="opt">㉡ 이온이 움직여 두 용액의 전하 균형을 맞춘다</div>
+        <div class="opt">㉢ 구리 이온이 아연 쪽으로 건너간다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>염다리는 질산 칼륨 같은 염의 수용액을 U자관에 채운 것입니다. 전자는 금속과 도선은 지나가지만 용액 속을 떠다니지는 못한다는 힌트를 줄 수 있어요.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="r2-key" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>산화 · 환원 전극</b><span>전자가 나오는 쪽과 들어가는 쪽</span></div>
+    <div class="card"><b>염다리</b><span>두 용액의 전하 균형</span></div>
+    <div class="card"><b>표준 환원 전위</b><span>환원되려는 정도의 눈금</span></div>
+    <div class="card"><b>실용 전지</b><span>건전지 · 리튬 이온 · 연료 전지</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~14번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 화학 전지의 생각 -->
+<section class="slide" id="r2-idea" data-title="화학 전지의 생각" data-part="① 화학 전지의 원리">
+  <p class="kicker">① 화학 전지의 원리 · 같은 반응, 다른 배치</p>
+  <h2>산화와 환원을 떼어 놓고 전자만 도선으로</h2>
+  <p class="eq">Zn + Cu²⁺ → Zn²⁺ + Cu</p>
+  <div class="cols">
+    <div class="card">
+      <h3>한 용액 안에서 바로</h3>
+      <p>아연판을 황산 구리(Ⅱ) 수용액에 넣으면 전자가 아연에서 구리 이온으로 <b>직접</b> 옮겨 간다.</p>
+      <p class="mt">→ 에너지는 주로 열로 나가고, 전기로 쓸 수 없다</p>
+    </div>
+    <div class="card" data-step="1" style="border:4px solid #1c7ed6">
+      <h3>두 용기로 나누면</h3>
+      <p>아연과 구리 이온을 다른 용기에 두고 도선으로 이으면 전자가 <b class="blank" data-n="1" data-step="1">도선</b>을 따라 흐른다.</p>
+      <p class="mt">→ 전류를 꺼내 쓸 수 있다</p>
+    </div>
+  </div>
+  <p class="center mt2" data-step="2">산화 · 환원 반응으로 화학 에너지를 전기 에너지로 바꾸는 장치 = <b class="blank" data-n="2" data-step="2">화학 전지</b></p>
+  <aside class="script">
+    <p>지난 시간 반응입니다. 한 용액 안에서는 아연 표면에서 전자가 바로 구리 이온으로 넘어가서, 반응 에너지가 주로 열로 나갑니다.</p>
+    <p data-at="1">빈칸 1번, 도선. 산화가 일어나는 곳과 환원이 일어나는 곳을 떼어 놓으면, 전자는 도선을 따라 돌아가야만 구리 이온에 닿습니다. 그 흐름이 전류예요.</p>
+    <p data-at="2">빈칸 2번, 화학 전지. 산화 · 환원 반응의 화학 에너지를 전기 에너지로 바꾸는 장치입니다.</p>
+  </aside>
+</section>
+
+<!-- 5 다니엘 전지 -->
+<section class="slide soft" id="r2-daniell" data-title="다니엘 전지의 두 전극" data-part="① 화학 전지의 원리">
+  <p class="kicker">① 화학 전지의 원리 · 다니엘 전지</p>
+  <h2>전자가 나오는 쪽과 들어가는 쪽</h2>
+  <svg viewBox="0 0 1400 340" width="1400" height="340" aria-label="다니엘 전지. 왼쪽 황산 아연 수용액에 아연판, 오른쪽 황산 구리(Ⅱ) 수용액에 구리판이 있고, 두 판은 전압계가 달린 도선으로, 두 용액은 염다리로 이어져 있다. 아연판에서 산화가 일어나 전자가 도선을 따라 구리판으로 간다">
+    <defs><marker id="r2-ae" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e67700"/></marker></defs>
+    <rect x="453" y="170" width="314" height="137" fill="#e9ecef"/>
+    <rect x="843" y="170" width="314" height="137" fill="#a5d8ff"/>
+    <path d="M450 120 L450 310 L770 310 L770 120 M840 120 L840 310 L1160 310 L1160 120" fill="none" stroke="#495057" stroke-width="5"/>
+    <path d="M700 250 L700 100 L900 100 L900 250" fill="none" stroke="#ffe066" stroke-width="34"/>
+    <text x="800" y="108" font-size="20" font-weight="900" fill="#5c3c00" text-anchor="middle">염다리</text>
+    <path d="M530 60 L530 30 L1080 30 L1080 60" fill="none" stroke="#161b28" stroke-width="4"/>
+    <circle cx="805" cy="30" r="24" fill="#fff" stroke="#161b28" stroke-width="4"/><text x="805" y="40" font-size="26" font-weight="900" fill="#161b28" text-anchor="middle">V</text>
+    <rect x="510" y="60" width="40" height="220" rx="4" fill="#adb5bd" stroke="#495057" stroke-width="3"/>
+    <rect x="1060" y="60" width="40" height="220" rx="4" fill="#e8590c" stroke="#a63e00" stroke-width="3"/>
+    <g font-size="22" font-weight="800" fill="#161b28" text-anchor="middle"><text x="610" y="296">ZnSO₄ 수용액</text><text x="980" y="296">CuSO₄ 수용액</text><text x="470" y="90">Zn</text><text x="1135" y="90">Cu</text></g>
+    <g data-step="1" font-size="24" font-weight="900" text-anchor="end" fill="#c92a2a"><text x="430" y="190">산화 전극 (−극)</text><text x="430" y="226" font-size="22">Zn → Zn²⁺ + 2e⁻</text></g>
+    <g data-step="2" font-size="24" font-weight="900" fill="#1864ab"><text x="1180" y="190">환원 전극 (+극)</text><text x="1180" y="226" font-size="22">Cu²⁺ + 2e⁻ → Cu</text></g>
+    <g data-step="3"><line x1="560" y1="14" x2="760" y2="14" stroke="#e67700" stroke-width="5" marker-end="url(#r2-ae)"/><line x1="850" y1="14" x2="1050" y2="14" stroke="#e67700" stroke-width="5" marker-end="url(#r2-ae)"/>
+      <text x="1110" y="22" font-size="22" font-weight="900" fill="#e67700">전자 e⁻</text></g>
+    <text x="1395" y="334" font-size="18" fill="#7b8598" text-anchor="end">⚠ 단순하게 그린 장치 모식도</text>
+  </svg>
+  <p class="center"><span data-step="1">산화가 일어나는 <b class="blank" data-n="3" data-step="1">산화 전극</b>(−극)</span><span data-step="2"> · 환원이 일어나는 <b class="blank" data-n="4" data-step="2">환원 전극</b>(+극)</span></p>
+  <aside class="script">
+    <p>아연판은 황산 아연 수용액에, 구리판은 황산 구리(Ⅱ) 수용액에 넣고 도선과 염다리로 이었습니다. 이것이 다니엘 전지예요.</p>
+    <p data-at="1">빈칸 3번, 산화 전극. 아연판에서 아연이 전자를 내놓고 녹아 나갑니다. 전자가 나오는 쪽이라 (−)극이에요. 아연판은 점점 가벼워집니다.</p>
+    <p data-at="2">빈칸 4번, 환원 전극. 구리판 표면에서 구리 이온이 전자를 받아 구리로 붙습니다. (+)극이고, 구리판은 무거워지고 푸른색은 옅어져요.</p>
+    <p data-at="3">전자는 도선을 따라 아연판에서 구리판 쪽으로 흐릅니다. 전류의 방향은 그 반대라는 점도 짚어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 6 염다리 -->
+<section class="slide" id="r2-bridge" data-title="염다리와 이온의 이동" data-part="① 화학 전지의 원리">
+  <p class="kicker">① 화학 전지의 원리 · 첫 추리의 답</p>
+  <h2>전자는 도선으로, 이온은 염다리로</h2>
+  <svg viewBox="0 0 1400 340" width="1400" height="340" aria-label="다니엘 전지에서 반응이 진행되면 왼쪽 용액에는 아연 이온이 늘어 양전하가 많아지고 오른쪽 용액에는 구리 이온이 줄어 음전하가 많아진다. 염다리의 음이온은 왼쪽으로, 양이온은 오른쪽으로 이동해 전하 균형을 맞춘다">
+    <defs><marker id="r2-ae2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e67700"/></marker>
+      <marker id="r2-an" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#7048e8"/></marker>
+      <marker id="r2-ca" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0ca678"/></marker></defs>
+    <rect x="453" y="170" width="314" height="137" fill="#e9ecef"/>
+    <rect x="843" y="170" width="314" height="137" fill="#a5d8ff"/>
+    <path d="M450 120 L450 310 L770 310 L770 120 M840 120 L840 310 L1160 310 L1160 120" fill="none" stroke="#495057" stroke-width="5"/>
+    <path d="M700 250 L700 100 L900 100 L900 250" fill="none" stroke="#ffe066" stroke-width="34"/>
+    <text x="800" y="108" font-size="20" font-weight="900" fill="#5c3c00" text-anchor="middle">염다리</text>
+    <path d="M530 60 L530 30 L1080 30 L1080 60" fill="none" stroke="#161b28" stroke-width="4"/>
+    <circle cx="805" cy="30" r="24" fill="#fff" stroke="#161b28" stroke-width="4"/><text x="805" y="40" font-size="26" font-weight="900" fill="#161b28" text-anchor="middle">V</text>
+    <rect x="510" y="60" width="40" height="220" rx="4" fill="#adb5bd" stroke="#495057" stroke-width="3"/>
+    <rect x="1060" y="60" width="40" height="220" rx="4" fill="#e8590c" stroke="#a63e00" stroke-width="3"/>
+    <line x1="560" y1="14" x2="760" y2="14" stroke="#e67700" stroke-width="5" marker-end="url(#r2-ae2)"/><line x1="850" y1="14" x2="1050" y2="14" stroke="#e67700" stroke-width="5" marker-end="url(#r2-ae2)"/>
+    <text x="1110" y="22" font-size="22" font-weight="900" fill="#e67700">전자는 도선으로</text>
+    <g data-step="1" font-size="22" font-weight="900" text-anchor="middle"><text x="630" y="298" fill="#c92a2a">Zn²⁺ 증가 (+)</text><text x="985" y="298" fill="#1864ab">Cu²⁺ 감소 (−)</text></g>
+    <g data-step="2"><line x1="664" y1="140" x2="664" y2="240" stroke="#7048e8" stroke-width="6" marker-end="url(#r2-an)"/><text x="652" y="200" font-size="22" font-weight="900" fill="#7048e8" text-anchor="end">음이온</text>
+      <line x1="936" y1="140" x2="936" y2="240" stroke="#0ca678" stroke-width="6" marker-end="url(#r2-ca)"/><text x="948" y="200" font-size="22" font-weight="900" fill="#0ca678">양이온</text></g>
+    <text x="1395" y="334" font-size="18" fill="#7b8598" text-anchor="end">⚠ 단순하게 그린 장치 모식도</text>
+  </svg>
+  <p class="center"><span data-step="2">이온이 움직이는 길 <b class="blank" data-n="5" data-step="2">염다리</b> · 두 용액의 <b class="blank" data-n="6" data-step="2">전하</b> 균형을 맞춘다</span><span data-step="3"> · 첫 추리의 답은 <b>㉡</b></span></p>
+  <aside class="script">
+    <p>반응이 진행되면 두 용액에 무슨 일이 생길까요?</p>
+    <p data-at="1">왼쪽에는 아연 이온이 계속 늘어 양전하가 많아지고, 오른쪽에는 구리 이온이 줄어 황산 이온이 남으니 음전하가 많아집니다. 이대로면 전자가 더는 흐르지 못해요.</p>
+    <p data-at="2">빈칸 5번 염다리, 빈칸 6번 전하. 염다리 속 음이온은 아연 쪽으로, 양이온은 구리 쪽으로 움직여 두 용액이 전기적으로 중성을 유지하게 합니다. 그래서 전류가 계속 흘러요.</p>
+    <p data-at="3">첫 추리의 답은 ㉡입니다. 전자는 염다리를 지나지 않습니다. 전자는 도선으로, 이온은 염다리로 움직여 회로가 닫혀요. 염다리를 빼면 회로가 끊겨 바늘이 0이 됩니다.</p>
+  </aside>
+</section>
+
+<!-- 7 표준 환원 전위 -->
+<section class="slide soft" id="r2-ladder" data-title="표준 환원 전위" data-part="② 표준 환원 전위">
+  <p class="kicker">② 표준 환원 전위 · 환원되려는 정도의 눈금</p>
+  <h2>수소 전극을 0 V 로 두고 줄을 세운다</h2>
+  <div class="cols" style="grid-template-columns:1.5fr 1fr;align-items:center">
+    <svg viewBox="0 0 700 330" width="700" height="330" aria-label="표준 환원 전위 사다리. 위에서부터 은 +0.80 V, 구리 +0.34 V, 수소 0.00 V, 철 −0.44 V, 아연 −0.76 V. 위로 갈수록 환원되기 쉽고 아래로 갈수록 산화되기 쉽다">
+      <line x1="300" y1="40" x2="300" y2="300" stroke="#161b28" stroke-width="5"/>
+      <g font-size="24" font-weight="800" fill="#161b28">
+        <line x1="285" y1="54" x2="315" y2="54" stroke="#161b28" stroke-width="4"/><text x="275" y="62" text-anchor="end">Ag⁺ + e⁻ → Ag</text><text x="330" y="62">+0.80 V</text>
+        <line x1="285" y1="121" x2="315" y2="121" stroke="#161b28" stroke-width="4"/><text x="275" y="129" text-anchor="end">Cu²⁺ + 2e⁻ → Cu</text><text x="330" y="129">+0.34 V</text>
+        <g data-step="1"><line x1="285" y1="170" x2="315" y2="170" stroke="#e67700" stroke-width="5"/><text x="275" y="178" text-anchor="end" fill="#e67700">2H⁺ + 2e⁻ → H₂</text><text x="330" y="178" fill="#e67700">0.00 V (기준)</text></g>
+        <line x1="285" y1="234" x2="315" y2="234" stroke="#161b28" stroke-width="4"/><text x="275" y="242" text-anchor="end">Fe²⁺ + 2e⁻ → Fe</text><text x="330" y="242">−0.44 V</text>
+        <line x1="285" y1="280" x2="315" y2="280" stroke="#161b28" stroke-width="4"/><text x="275" y="288" text-anchor="end">Zn²⁺ + 2e⁻ → Zn</text><text x="330" y="288">−0.76 V</text>
+      </g>
+      <g data-step="3" font-size="22" font-weight="900"><text x="520" y="80" fill="#1864ab">↑ 환원되기 쉽다</text><text x="520" y="290" fill="#c92a2a">↓ 산화되기 쉽다</text></g>
+      <text x="695" y="326" font-size="16" fill="#7b8598" text-anchor="end">⚠ 25 °C, 1 M, 1 기압 기준 값</text>
+    </svg>
+    <div class="card">
+      <h3>표준 환원 전위란</h3>
+      <p data-step="1">기준: <b class="blank" data-n="7" data-step="1">표준 수소 전극</b>의 전위를 0 V 로 정한다</p>
+      <p class="mt" data-step="2">표준 상태에서 반쪽 반응이 환원 쪽으로 일어나려는 정도를 전위로 나타낸 값 = <b class="blank" data-n="8" data-step="2">표준 환원 전위</b> (E°)</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>어떤 금속이 산화 전극이 될지 미리 알 수 있을까요? 반쪽 반응마다 환원되려는 정도를 눈금으로 비교하면 됩니다.</p>
+    <p data-at="1">빈칸 7번, 표준 수소 전극. 전위 하나만 따로 잴 수는 없어서, 수소 이온이 수소로 환원되는 반쪽 반응을 0 V 로 정하고 나머지를 비교해요.</p>
+    <p data-at="2">빈칸 8번, 표준 환원 전위. 25 °C, 1 M, 1 기압의 표준 상태에서 잰 값입니다. 모든 반쪽 반응을 환원 방향으로 씁니다.</p>
+    <p data-at="3">값이 클수록 환원되기 쉽고, 작을수록 거꾸로 산화되기 쉬워요. 이 값들은 외우게 하지 않고 문제에서 주어진다고 안내합니다.</p>
+  </aside>
+</section>
+
+<!-- 8 어느 쪽이 환원 전극 -->
+<section class="slide" id="r2-which" data-title="어느 쪽이 환원 전극일까" data-part="② 표준 환원 전위">
+  <p class="kicker">② 표준 환원 전위 · 자주 하는 실수</p>
+  <h2>표준 환원 전위가 큰 쪽이 환원 전극</h2>
+  <div class="cols">
+    <div class="card" style="border:4px solid #1c7ed6">
+      <h3 class="re">Cu²⁺/Cu : +0.34 V (더 크다)</h3>
+      <p>환원되려는 경향이 더 크다</p>
+      <p class="mt" data-step="1">→ 환원이 일어난다 → <b>환원 전극(+극)</b></p>
+    </div>
+    <div class="card" style="border:4px solid #f03e3e">
+      <h3 class="ox">Zn²⁺/Zn : −0.76 V (더 작다)</h3>
+      <p>상대적으로 산화되려는 경향이 크다</p>
+      <p class="mt" data-step="1">→ 반응이 거꾸로(산화) → <b>산화 전극(−극)</b></p>
+    </div>
+  </div>
+  <p class="center mt2" data-step="2">E° 가 큰 쪽에서는 <b class="blank" data-n="9" data-step="2">환원</b>, 작은 쪽에서는 산화가 일어난다 · 큰 쪽이 산화 전극이라는 생각은 거꾸로!</p>
+  <aside class="script">
+    <p>다니엘 전지의 두 반쪽 반응을 비교합니다.</p>
+    <p data-at="1">구리 쪽 값이 더 크니 구리 이온이 환원되고, 아연 쪽은 반응이 거꾸로 가서 아연이 산화됩니다. 5번 화면에서 본 그대로예요.</p>
+    <p data-at="2">빈칸 9번, 환원. 큰 쪽을 산화 전극으로 착각하는 경우가 많습니다. '크면 환원'을 한 번 소리 내어 말하게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 9 표준 전지 전위 -->
+<section class="slide soft" id="r2-emf" data-title="표준 전지 전위 구하기" data-part="② 표준 환원 전위">
+  <p class="kicker">② 표준 환원 전위 · 전지의 전압 계산</p>
+  <h2>환원 전극 값에서 산화 전극 값을 뺀다</h2>
+  <p class="eq" data-step="1">E°<sub>전지</sub> = E°(<b class="blank" data-n="10" data-step="1">환원 전극</b>) − E°(산화 전극)</p>
+  <div class="card">
+    <p style="font-size:34px;text-align:center" data-step="2">다니엘 전지 : (+0.34 V) − (−0.76 V) = <b class="blank" data-n="11" data-step="2">1.10 V</b></p>
+  </div>
+  <p class="center mt2" data-step="3">E°<sub>전지</sub> 가 <b class="blank" data-n="12" data-step="3">양수</b>이면 그 방향으로 자발적으로 반응이 일어나 전류가 흐른다</p>
+  <aside class="script">
+    <p>두 전극 값의 차이가 전지의 전압이 됩니다.</p>
+    <p data-at="1">빈칸 10번, 환원 전극. 큰 값인 환원 전극에서 작은 값인 산화 전극을 뺍니다.</p>
+    <p data-at="2">빈칸 11번, 1.10 V. 0.34 빼기 −0.76은 1.10. 빼기 음수는 더하기라는 점에서 실수가 많아요.</p>
+    <p data-at="3">빈칸 12번, 양수. 계산값이 양수면 그 방향으로 저절로 반응이 일어납니다. 전극을 바꿔 계산해 음수가 나오면 반응이 그 방향으로는 저절로 일어나지 않는다는 뜻이에요.</p>
+  </aside>
+</section>
+
+<!-- 10 연습: 구리-은 전지 -->
+<section class="slide" id="r2-agcu" data-title="연습 — 구리와 은 전지" data-part="② 표준 환원 전위">
+  <p class="kicker">② 표준 환원 전위 · 한 번 더</p>
+  <h2>구리와 은으로 전지를 만들면</h2>
+  <table class="tb">
+    <tr><th style="width:28%">반쪽 반응</th><th>Cu²⁺ + 2e⁻ → Cu : +0.34 V</th><th>Ag⁺ + e⁻ → Ag : +0.80 V</th></tr>
+    <tr data-step="1"><th>전극</th><td class="ox">산화 전극(−극) : Cu → Cu²⁺ + 2e⁻</td><td class="re">환원 전극(+극) : Ag⁺ + e⁻ → Ag</td></tr>
+    <tr data-step="2"><th>전체 반응</th><td colspan="2" style="font-weight:900">Cu + 2Ag⁺ → Cu²⁺ + 2Ag</td></tr>
+    <tr data-step="3"><th>E°<sub>전지</sub></th><td colspan="2" style="font-weight:900">(+0.80 V) − (+0.34 V) = 0.46 V</td></tr>
+  </table>
+  <p class="center mt2" data-step="4">은 반쪽 반응에 2를 곱해도 E° 는 0.80 V 그대로 · 전위는 계수를 곱하지 않는다</p>
+  <aside class="script">
+    <p>지난 시간에 반응식을 완성했던 구리와 은 반응을 전지로 만들어 봅니다. 먼저 어느 쪽이 환원 전극일지 짝과 정하게 해요.</p>
+    <p data-at="1">은 쪽 값이 더 크니 은 이온이 환원되고, 구리가 산화됩니다. 앞 수업의 구리는 환원 전극이었지만 여기서는 산화 전극이에요. 짝이 누구냐에 따라 달라집니다.</p>
+    <p data-at="2">전자 수를 맞춰 더하면 지난 시간과 같은 식이 나옵니다.</p>
+    <p data-at="3">0.80 빼기 0.34, 0.46 V 입니다.</p>
+    <p data-at="4">반응식에서 은에 2를 곱했다고 0.80 에 2를 곱하면 안 됩니다. 전위는 물질의 양과 상관없는 값이에요.</p>
+  </aside>
+</section>
+
+<!-- 11 전지의 발전과 실용 전지 -->
+<section class="slide soft" id="r2-practical" data-title="전지의 발전과 실용 전지" data-part="③ 실용 전지">
+  <p class="kicker">③ 실용 전지 · 모양은 달라도 구조는 같다</p>
+  <h2>볼타 전지에서 연료 전지까지</h2>
+  <p class="center" data-step="1"><b class="blank" data-n="13" data-step="1">볼타 전지</b>(묽은 황산에 아연판 · 구리판, 전압이 금방 떨어짐) → 다니엘 전지(염다리로 두 용액을 나눔) → 실용 전지</p>
+  <table class="tb" data-step="2">
+    <tr><th style="width:24%">전지</th><th>산화 전극 (−)</th><th>환원 전극 (+)</th><th>전해질</th></tr>
+    <tr><th>망가니즈 건전지</th><td>아연</td><td>이산화 망가니즈</td><td>염화 암모늄 등 반죽</td></tr>
+    <tr><th>리튬 이온 전지 (방전)</th><td>흑연(리튬)</td><td>리튬 금속 산화물</td><td>리튬염이 녹은 유기 용매</td></tr>
+    <tr><th>수소 연료 전지</th><td>수소</td><td>산소</td><td>이온이 지나는 전해질</td></tr>
+  </table>
+  <p class="center mt2" data-step="3">공통 구조 : 산화 전극 + 환원 전극 + 이온이 이동하는 <b class="blank" data-n="14" data-step="3">전해질</b></p>
+  <aside class="script">
+    <p>전지가 어떻게 발전해 왔는지 봅니다.</p>
+    <p data-at="1">빈칸 13번, 볼타 전지. 묽은 황산에 아연판과 구리판을 넣은 최초의 화학 전지 형태로, 구리판에서 수소 기체가 생기면서 전압이 금방 떨어지는 문제가 있었어요. 다니엘 전지는 두 용액을 나누고 염다리로 이어 이 문제를 줄였습니다.</p>
+    <p data-at="2">오늘날의 실용 전지를 표로 봅니다. 재료는 모두 다르지만 칸은 똑같이 채워져요.</p>
+    <p data-at="3">빈칸 14번, 전해질. 어느 전지든 전자를 내놓는 산화 전극, 전자를 받는 환원 전극, 그리고 이온이 이동하는 전해질이 있습니다. 다니엘 전지의 용액과 염다리가 하던 일을 전해질이 합니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="r2-check" data-title="확인 — 다니엘 전지" data-part="정리">
+  <p class="kicker">확인</p>
+  <h2>다니엘 전지에 대한 설명으로 옳은 것은?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 전자는 염다리를 지나 구리 쪽으로 간다</div>
+      <div class="opt right" data-step="1">㉡ 아연판이 산화 전극(−극)이다</div>
+      <div class="opt wrong" data-step="1">㉢ 표준 환원 전위가 큰 구리가 산화 전극이다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 해요. 오늘의 두 가지 오개념을 그대로 보기로 넣었습니다.</p>
+    <p data-at="1">㉡입니다. 전자는 도선으로만 흐르고, 표준 환원 전위가 큰 구리는 환원 전극이에요.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="r2-summary" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>화학 전지를 읽는 눈</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>화학 전지</b>: 산화 · 환원 반응의 전자를 도선으로 흐르게 해 전기 에너지를 얻는다</li>
+    <li data-k="2" data-step="2"><b>두 전극 · 염다리</b>: 산화 전극(−) → 도선 → 환원 전극(+) · 이온은 염다리로</li>
+    <li data-k="3" data-step="3"><b>표준 환원 전위</b>: 큰 쪽이 환원 전극 · E°<sub>전지</sub> = E°(환원) − E°(산화)</li>
+    <li data-k="4" data-step="4"><b>실용 전지</b>: 산화 전극 + 환원 전극 + 전해질</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 질문, 주고받던 전자를 도선으로 돌리면 무엇을 얻는지에 한 문장으로 답하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="r2-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>철(−0.44 V)과 구리(+0.34 V)로 만든 전지</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 이 전지의 산화 전극은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="1">㉠ 철</div>
+        <div class="opt wrong" data-step="1">㉡ 구리</div>
+        <div class="opt wrong" data-step="1">㉢ 염다리</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 표준 전지 전위는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 0.10 V</div>
+        <div class="opt right" data-step="2">㉡ 0.78 V</div>
+        <div class="opt wrong" data-step="2">㉢ −0.78 V</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다. 괄호 안 값은 Fe²⁺/Fe, Cu²⁺/Cu 의 표준 환원 전위입니다.</p>
+    <p data-at="1">1번은 ㉠. 값이 작은 철이 산화됩니다.</p>
+    <p data-at="2">2번은 ㉡. 0.34 − (−0.44) = 0.78 V. ㉠은 빼기 음수를 놓친 경우예요.</p>
+  </aside>
+</section>
+
+<!-- 15 교실 활동·다음 시간 -->
+<section class="slide dark" id="r2-next" data-title="교실에서 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">교실에서 해 보기</p>
+  <h2>내 주변 전지의 세 부분 찾기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동 · 생각해 볼 질문</h3><p>건전지, 휴대 전화 배터리, 수소 연료 전지 자동차 중 하나를 골라 산화 전극 · 환원 전극 · 전해질이 무엇인지 조사해 그림 카드로 만들어 보세요. 리튬 이온 전지는 왜 충전해서 다시 쓸 수 있을까요?</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">칠판모드 목록으로 →</a></p></div>
+    <div class="card"><h3>다음 시간 · Ⅱ 03 전기 분해</h3><p>전지와 거꾸로, 전기를 넣어 저절로는 일어나지 않는 산화 · 환원 반응을 일으키면 무엇을 만들 수 있을까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>모둠별로 전지 하나를 맡아 카드를 만들고, 다른 모둠과 공통 구조를 비교하게 합니다. 충전 질문은 다음 시간 전기 분해와 이어집니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
